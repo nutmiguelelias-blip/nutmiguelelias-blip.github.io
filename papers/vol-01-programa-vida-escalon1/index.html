@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Program V.I.D.A. Stage 1 — Zero-Ancilla Reversible Affine-XOR Towers, Formal Lean 4 Verification (107+ Theorems), FPGA/Quantum/Landauer Closure &amp; Blind Controls — Miguel Elías Flores</title>
+  <link rel="canonical" href="https://nutmiguelelias-blip.github.io/papers/vol-01-programa-vida-escalon1/">
+  <meta name="description" content="Volume 01 of the VIDA Open Science Series (Miguel Elías Flores, independent researcher, Mexico). Master Stage 1 archive uniting Lean 4.36.0 formal proofs (11 completed files, 468 theorem/lemma declarations, 287 #print axioms checks with 0 custom axioms — incl. 35 in...">
+  <meta name="citation_title" content="Program V.I.D.A. Stage 1 — Zero-Ancilla Reversible Affine-XOR Towers, Formal Lean 4 Verification (107+ Theorems), FPGA/Quantum/Landauer Closure &amp; Blind Controls">
+  <meta name="citation_author" content="Flores, Miguel Elías">
+  <meta name="citation_author_orcid" content="0009-0006-6405-8422">
+  <meta name="citation_author_institution" content="Independent researcher, Mexico">
+  <meta name="citation_publication_date" content="2026/12/24">
+  <meta name="citation_online_date" content="2026/12/24">
+  <meta name="citation_pdf_url" content="https://nutmiguelelias-blip.github.io/papers/vol-01-programa-vida-escalon1/00-Paper-Vol-01-programa-vida-escalon1.pdf">
+  <meta name="citation_abstract_html_url" content="https://nutmiguelelias-blip.github.io/papers/vol-01-programa-vida-escalon1/">
+  <meta name="citation_public_url" content="https://nutmiguelelias-blip.github.io/papers/vol-01-programa-vida-escalon1/">
+  <meta name="citation_doi" content="10.5281/zenodo.25606148">
+  <meta name="citation_language" content="en">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_keywords" content="VIDA-Open-Science-Series; reversible-computing; Lean-4; FPGA; Landauer-bound; blind-protocols; reproducible-research; affine-xor">
+  <meta name="citation_abstract" content="Volume 01 of the VIDA Open Science Series (Miguel Elías Flores, independent researcher, Mexico). Master Stage 1 archive uniting Lean 4.36.0 formal proofs (11 completed files, 468 theorem/lemma declarations, 287 #print axioms checks with 0 custom axioms — incl. 35 in ReversibleAffineXor.lean and 72 in ToroideCapas.lean — 0 real sorry/admit), five pre-registered SHA-256 double-blind experiments converging on the infinite zero-ancilla bijective family F(2c+1,c)(h) = (((2c+1)h + c) mod 2^k) XOR (h &gt;&gt; 1), Lattice iCE40-HX8K FPGA synthesis &amp; fault injection (100.00% erroneous-output detection; F(3,1) cuts LUT4 -36.7% at k=8 and -40.3% at k=16 vs DMR), exact complex128 quantum statevector simulations (12 constant peak qubits for F(3,1)), SI Landauer physical accounting, 2,851,115,908-program exhaustive oracle search (exact Q=1.0000 reached at L=4), 2,000,000-sample branching dataset (caja-B-zt.json), five sealed double-blind wagers (reconstruccion, volumen, semilla, sonido-4d, pantalla simulator), interactive visualizations (Returning Flower, 3D Formula Universe, Mandala), and FLOW audio player/manifests (including 03_ObraMaestra_ClairDeLune JSON manifests per DEC-02; audio binaries hosted on GitHub Release v1.1-musica-flow). Preserves all honest failures openly (V5 LUT4 fail vs g, CMOS +62.7%..+138.9% active-cell overhead, Oracle O1 &lt;0.98 fail, Yaglom CV=3.0601 fail, Mechanism D cycle collapse &lt;=0.39%, Pi p_KS=0.5475 null, Patron Onda Naranja 0 gain). No P vs NP claim. Original work licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0; Zenodo ID other-open). Citation note ·...">
+  <meta name="DC.title" content="Program V.I.D.A. Stage 1 — Zero-Ancilla Reversible Affine-XOR Towers, Formal Lean 4 Verification (107+ Theorems), FPGA/Quantum/Landauer Closure &amp; Blind Controls">
+  <meta name="DC.creator" content="Flores, Miguel Elías">
+  <meta name="DC.date" content="2026-12-24">
+  <meta name="DC.identifier" content="doi:10.5281/zenodo.25606148">
+  <meta name="DC.identifier" content="https://nutmiguelelias-blip.github.io/papers/vol-01-programa-vida-escalon1/">
+  <meta name="DC.language" content="en">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.publisher" content="Zenodo">
+  <meta name="DC.format" content="application/pdf">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Program V.I.D.A. Stage 1 — Zero-Ancilla Reversible Affine-XOR Towers, Formal Lean 4 Verification (107+ Theorems), FPGA/Quantum/Landauer Closure & Blind Controls",
+  "name": "Program V.I.D.A. Stage 1 — Zero-Ancilla Reversible Affine-XOR Towers, Formal Lean 4 Verification (107+ Theorems), FPGA/Quantum/Landauer Closure & Blind Controls",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Miguel Elías Flores",
+      "alternateName": "Flores, Miguel Elías",
+      "identifier": "https://orcid.org/0009-0006-6405-8422",
+      "sameAs": "https://orcid.org/0009-0006-6405-8422",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Independent researcher, Mexico"
+      }
+    }
+  ],
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "en",
+  "description": "Volume 01 of the VIDA Open Science Series (Miguel Elías Flores, independent researcher, Mexico). Master Stage 1 archive uniting Lean 4.36.0 formal proofs (11 completed files, 468 theorem/lemma declarations, 287 #print axioms checks with 0 custom axioms — incl. 35 in ReversibleAffineXor.lean and 72 in ToroideCapas.lean — 0 real sorry/admit), five pre-registered SHA-256 double-blind experiments converging on the infinite zero-ancilla bijective family F(2c+1,c)(h) = (((2c+1)h + c) mod 2^k) XOR (h >> 1), Lattice iCE40-HX8K FPGA synthesis & fault injection (100.00% erroneous-output detection; F(3,1) cuts LUT4 -36.7% at k=8 and -40.3% at k=16 vs DMR), exact complex128 quantum statevector simulations (12 constant peak qubits for F(3,1)), SI Landauer physical accounting, 2,851,115,908-program exhaustive oracle search (exact Q=1.0000 reached at L=4), 2,000,000-sample branching dataset (caja-B-zt.json), five sealed double-blind wagers (reconstruccion, volumen, semilla, sonido-4d, pantalla simulator), interactive visualizations (Returning Flower, 3D Formula Universe, Mandala), and FLOW audio player/manifests (including 03_ObraMaestra_ClairDeLune JSON manifests per DEC-02; audio binaries hosted on GitHub Release v1.1-musica-flow). Preserves all honest failures openly (V5 LUT4 fail vs g, CMOS +62.7%..+138.9% active-cell overhead, Oracle O1 <0.98 fail, Yaglom CV=3.0601 fail, Mechanism D cycle collapse <=0.39%, Pi p_KS=0.5475 null, Patron Onda Naranja 0 gain). No P vs NP claim. Original work licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0; Zenodo ID other-open). Citation note ·...",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25606148"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "url": "https://nutmiguelelias-blip.github.io/papers/vol-01-programa-vida-escalon1/",
+  "mainEntityOfPage": "https://nutmiguelelias-blip.github.io/papers/vol-01-programa-vida-escalon1/",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://nutmiguelelias-blip.github.io/papers/vol-01-programa-vida-escalon1/00-Paper-Vol-01-programa-vida-escalon1.pdf",
+    "encodingFormat": "application/pdf",
+    "name": "00-Paper-Vol-01-programa-vida-escalon1.pdf",
+    "contentSize": "2724519"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25606148",
+    "https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25606148",
+    "https://openalex.org/W7254360726",
+    "https://zenodo.org/records/25606148"
+  ],
+  "keywords": [
+    "VIDA-Open-Science-Series",
+    "reversible-computing",
+    "Lean-4",
+    "FPGA",
+    "Landauer-bound",
+    "blind-protocols",
+    "reproducible-research",
+    "affine-xor"
+  ],
+  "version": "1.2.0"
+}
+</script>
+</head>
+<body>
+  <header class="article-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Miga de pan">
+        <a href="../../">← Catálogo de publicaciones (Miguel Elías Flores)</a>
+      </nav>
+      <p class="eyebrow">
+        <span class="badge">Vol. 01</span>
+        <span class="badge badge-license">Other (Open)</span>
+        Preprint · 2026-12-24 · Versión <strong>1.2.0</strong>
+      </p>
+      <h1>Program V.I.D.A. Stage 1 — Zero-Ancilla Reversible Affine-XOR Towers, Formal Lean 4 Verification (107+ Theorems), FPGA/Quantum/Landauer Closure &amp; Blind Controls</h1>
+      <p class="article-byline">
+        <strong>Miguel Elías Flores</strong> (Independent researcher, Mexico) ·
+        ORCID: <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">0009-0006-6405-8422</a>
+      </p>
+      <p class="article-identifiers">
+        DOI: <a href="https://doi.org/10.5281/zenodo.25606148" rel="noopener noreferrer">10.5281/zenodo.25606148</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25606147" rel="noopener noreferrer">10.5281/zenodo.25606147</a><br>OpenAIRE Graph ID: <code>od______2659::7b131a8512f3bb8edb773173b7fa4e18</code> (via <code>10.5281/zenodo.25606148</code>)
+      </p>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="00-Paper-Vol-01-programa-vida-escalon1.pdf">Descargar PDF principal (2.60 MB)</a>
+        
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25606148" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25606148" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254360726" rel="noopener noreferrer">OpenAlex</a> <a class="btn" href="https://github.com/nutmiguelelias-blip/programa-vida-escalon1" rel="noopener noreferrer">Código en GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-card">
+      <h2>Resumen</h2>
+      <div class="abstract-body">
+        <p>Volume 01 of the VIDA Open Science Series (Miguel Elías Flores, independent researcher, Mexico). Master Stage 1 archive uniting Lean 4.36.0 formal proofs (11 completed files, 468 theorem/lemma declarations, 287 #print axioms checks with 0 custom axioms — incl. 35 in ReversibleAffineXor.lean and 72 in ToroideCapas.lean — 0 real sorry/admit), five pre-registered SHA-256 double-blind experiments converging on the infinite zero-ancilla bijective family F(2c+1,c)(h) = (((2c+1)h + c) mod 2^k) XOR (h &gt;&gt; 1), Lattice iCE40-HX8K FPGA synthesis &amp; fault injection (100.00% erroneous-output detection; F(3,1) cuts LUT4 -36.7% at k=8 and -40.3% at k=16 vs DMR), exact complex128 quantum statevector simulations (12 constant peak qubits for F(3,1)), SI Landauer physical accounting, 2,851,115,908-program exhaustive oracle search (exact Q=1.0000 reached at L=4), 2,000,000-sample branching dataset (caja-B-zt.json), five sealed double-blind wagers (reconstruccion, volumen, semilla, sonido-4d, pantalla simulator), interactive visualizations (Returning Flower, 3D Formula Universe, Mandala), and FLOW audio player/manifests (including 03_ObraMaestra_ClairDeLune JSON manifests per DEC-02; audio binaries hosted on GitHub Release v1.1-musica-flow). Preserves all honest failures openly (V5 LUT4 fail vs g, CMOS +62.7%..+138.9% active-cell overhead, Oracle O1 &lt;0.98 fail, Yaglom CV=3.0601 fail, Mechanism D cycle collapse &lt;=0.39%, Pi p_KS=0.5475 null, Patron Onda Naranja 0 gain). No P vs NP claim. Original work licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0; Zenodo ID other-open).</p><p><strong>Citation note · Volume 01.</strong> Please cite this version using DOI <a href="https://doi.org/10.5281/zenodo.25606148" rel="noopener noreferrer">10.5281/zenodo.25606148</a>. The original release used Volume 19 as a link to the series. The revised metadata identify the collection by its name and this volume by its own DOI. The files and scientific results are unchanged.</p>
+      </div>
+      <div class="keywords" aria-label="Palabras clave"><span class="kw">VIDA-Open-Science-Series</span><span class="kw">reversible-computing</span><span class="kw">Lean-4</span><span class="kw">FPGA</span><span class="kw">Landauer-bound</span><span class="kw">blind-protocols</span><span class="kw">reproducible-research</span><span class="kw">affine-xor</span></div>
+    </section>
+
+    <section class="section-card">
+      <h2>Cómo citar</h2>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>APA</span>
+          <button type="button" class="btn btn-sm" data-copy-target="apa-text">Copiar APA</button>
+        </div>
+        <p class="apa-box" id="apa-text">Flores, M. E. (2026). Program V.I.D.A. Stage 1 — Zero-Ancilla Reversible Affine-XOR Towers, Formal Lean 4 Verification (107+ Theorems), FPGA/Quantum/Landauer Closure &amp; Blind Controls (Version 1.2.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25606148</p>
+      </div>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>BibTeX</span>
+          <button type="button" class="btn btn-sm" data-copy-target="bib-text">Copiar BibTeX</button>
+        </div>
+        <pre class="code-box" id="bib-text">@misc{flores2026_vol01programavidaescalon_6148,
+  author       = {Flores, Miguel Elías},
+  title        = {{Program V.I.D.A. Stage 1 — Zero-Ancilla Reversible Affine-XOR Towers, Formal Lean 4 Verification (107+ Theorems), FPGA/Quantum/Landauer Closure &amp; Blind Controls}},
+  year         = {2026},
+  month        = {12},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25606148},
+  url          = {https://nutmiguelelias-blip.github.io/papers/vol-01-programa-vida-escalon1/},
+  howpublished = {Zenodo preprint, \url{https://doi.org/10.5281/zenodo.25606148}},
+  keywords     = {VIDA-Open-Science-Series, reversible-computing, Lean-4, FPGA, Landauer-bound, blind-protocols, reproducible-research, affine-xor},
+  note         = {Preprint archived on Zenodo (record 25606148). version 1.2.0. OpenAIRE pid: 10.5281/zenodo.25606148. OpenAlex: https://openalex.org/W7254360726.}
+}</pre>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Archivos PDF y verificación de integridad</h2>
+      <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">
+        Copias exactas byte a byte del registro maestro en Zenodo. El hash MD5 coincide con el checksum oficial publicado por Zenodo.
+      </p>
+      <div class="table-wrap">
+        <table class="meta-table">
+          <thead>
+            <tr>
+              <th>Archivo</th>
+              <th>Rol</th>
+              <th>Tamaño</th>
+              <th>MD5 (Zenodo)</th>
+              <th>SHA-256</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="00-Paper-Vol-01-programa-vida-escalon1.pdf">00-Paper-Vol-01-programa-vida-escalon1.pdf</a></td><td>Principal (<code>citation_pdf_url</code>)</td><td>2.60 MB</td><td class="hash-cell">7ce90f6ec370144270ad61c5300ac86e</td><td class="hash-cell">ad3bf2df6f24621f0d1fc48f5308e58b7fa599858fd2731dd2bdacf071718d84</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin:0.85rem 0 0;font-size:0.86rem;color:var(--ink-soft);">
+        <strong>Licencia del registro (Other (Open)):</strong> Licencia abierta específica declarada en el registro maestro de Zenodo; consulta el DOI para ver los términos exactos.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Miguel Elías Flores</strong> · Investigador independiente, México · <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">ORCID 0009-0006-6405-8422</a></p>
+      <p>Esta ficha actúa como espejo estático indexable con metadatos Highwire Press, Dublin Core y Schema.org. El archivo maestro inmutable (datos, código, ZIPs y sumas de verificación) reside en <a href="https://doi.org/10.5281/zenodo.25606148" rel="noopener noreferrer">Zenodo</a>.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+    (function () {
+      var toast = document.getElementById("toast");
+      var timer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(timer);
+        timer = setTimeout(function () { toast.classList.remove("show"); }, 1800);
+      }
+      document.querySelectorAll("[data-copy-target]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var el = document.getElementById(btn.getAttribute("data-copy-target"));
+          if (!el) return;
+          var text = el.textContent || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast("Copiado al portapapeles");
+            }).catch(function () { fallback(text); });
+          } else {
+            fallback(text);
+          }
+        });
+      });
+      function fallback(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); showToast("Copiado al portapapeles"); } catch (e) { showToast("No se pudo copiar"); }
+        document.body.removeChild(ta);
+      }
+    })();
+  </script>
+</body>
+</html>

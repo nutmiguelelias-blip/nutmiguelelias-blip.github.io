@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M87* Photon-Sphere Raytracer (rayos.cpp), Physika 0.2.0 73-Rotor FP32 Substep-Drift Audit &amp; EHT 2017 (104/111) / STAY-HZ Pipeline Verification — Miguel Elías Flores</title>
+  <link rel="canonical" href="https://nutmiguelelias-blip.github.io/papers/vol-09-vida-m87-rayos-physika-benchmark/">
+  <meta name="description" content="V.I.D.A. Open Science Series — Volume 09 (Track B standalone, INV-22, v1.0.0). Clean, sanitized archival package for the M87* Schwarzschild photon-sphere raytracer (rayos.cpp), Physika 0.2.0 73-rotor FP32 substep-drift audit (including the honest P3 FALLA: 16 substeps produced...">
+  <meta name="citation_title" content="M87* Photon-Sphere Raytracer (rayos.cpp), Physika 0.2.0 73-Rotor FP32 Substep-Drift Audit &amp; EHT 2017 (104/111) / STAY-HZ Pipeline Verification">
+  <meta name="citation_author" content="Flores, Miguel Elías">
+  <meta name="citation_author_orcid" content="0009-0006-6405-8422">
+  <meta name="citation_author_institution" content="Independent researcher, Mexico">
+  <meta name="citation_publication_date" content="2026/12/24">
+  <meta name="citation_online_date" content="2026/12/24">
+  <meta name="citation_pdf_url" content="https://nutmiguelelias-blip.github.io/papers/vol-09-vida-m87-rayos-physika-benchmark/00-Paper-Vol-09-vida-m87-rayos-physika-benchmark.pdf">
+  <meta name="citation_abstract_html_url" content="https://nutmiguelelias-blip.github.io/papers/vol-09-vida-m87-rayos-physika-benchmark/">
+  <meta name="citation_public_url" content="https://nutmiguelelias-blip.github.io/papers/vol-09-vida-m87-rayos-physika-benchmark/">
+  <meta name="citation_doi" content="10.5281/zenodo.25606924">
+  <meta name="citation_language" content="en">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_keywords" content="VIDA-Open-Science-Series; Schwarzschild-photon-sphere; Physika; numerical-drift; EHT-M87; closure-phase; reproducible-research">
+  <meta name="citation_abstract" content="V.I.D.A. Open Science Series — Volume 09 (Track B standalone, INV-22, v1.0.0). Clean, sanitized archival package for the M87* Schwarzschild photon-sphere raytracer (rayos.cpp), Physika 0.2.0 73-rotor FP32 substep-drift audit (including the honest P3 FALLA: 16 substeps produced 7.86× larger max angular drift than 1 substep, 3.6225e-05 vs 4.6061e-06 rad; Physika explicitly labeled a rigid-body analogy), orbital phase-interpolation adapter fix (555.53× reduction, 0.0 rad anchor error on 70,153 poses), EHT 2017 calibrated Stokes I closure-phase replication (51,119 rows, ODC-PDDL 1.0, doi:10.25739/g85n-f134; 104/111 disjoint scans; honest April 10 band-swap reversal 6/33; synthetic smooth-Gaussian dip 72.316%), Tangherlini D=4..7 controls, and STAY-HZ technical JSON/CSV/TXT verification reports. Strict exclusions: Private artwork, personal/friends video folders, rendered MP4s, third-party audio/music (Hans Zimmer / S.T.A.Y., ElevenLabs, Lyria, UprightPianoKW SFZ/FLAC), native binaries (.exe/.dll/.whl/.pyd/.datos/.vsim), interactive HTML bundles containing artwork, and internal workstation files are strictly excluded. License: MITNC-1.0 (Zenodo: other-open). EHT 2017 tables retain ODC-PDDL 1.0. Citation note · Volume 09. Please cite this version using DOI 10.5281/zenodo.25606924. The original release used Volume 19 as a link to the series. The revised metadata identify the collection by its name and this volume by its own DOI. The files and scientific results are unchanged.">
+  <meta name="DC.title" content="M87* Photon-Sphere Raytracer (rayos.cpp), Physika 0.2.0 73-Rotor FP32 Substep-Drift Audit &amp; EHT 2017 (104/111) / STAY-HZ Pipeline Verification">
+  <meta name="DC.creator" content="Flores, Miguel Elías">
+  <meta name="DC.date" content="2026-12-24">
+  <meta name="DC.identifier" content="doi:10.5281/zenodo.25606924">
+  <meta name="DC.identifier" content="https://nutmiguelelias-blip.github.io/papers/vol-09-vida-m87-rayos-physika-benchmark/">
+  <meta name="DC.language" content="en">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.publisher" content="Zenodo">
+  <meta name="DC.format" content="application/pdf">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "M87* Photon-Sphere Raytracer (rayos.cpp), Physika 0.2.0 73-Rotor FP32 Substep-Drift Audit & EHT 2017 (104/111) / STAY-HZ Pipeline Verification",
+  "name": "M87* Photon-Sphere Raytracer (rayos.cpp), Physika 0.2.0 73-Rotor FP32 Substep-Drift Audit & EHT 2017 (104/111) / STAY-HZ Pipeline Verification",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Miguel Elías Flores",
+      "alternateName": "Flores, Miguel Elías",
+      "identifier": "https://orcid.org/0009-0006-6405-8422",
+      "sameAs": "https://orcid.org/0009-0006-6405-8422",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Independent researcher, Mexico"
+      }
+    }
+  ],
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "en",
+  "description": "V.I.D.A. Open Science Series — Volume 09 (Track B standalone, INV-22, v1.0.0). Clean, sanitized archival package for the M87* Schwarzschild photon-sphere raytracer (rayos.cpp), Physika 0.2.0 73-rotor FP32 substep-drift audit (including the honest P3 FALLA: 16 substeps produced 7.86× larger max angular drift than 1 substep, 3.6225e-05 vs 4.6061e-06 rad; Physika explicitly labeled a rigid-body analogy), orbital phase-interpolation adapter fix (555.53× reduction, 0.0 rad anchor error on 70,153 poses), EHT 2017 calibrated Stokes I closure-phase replication (51,119 rows, ODC-PDDL 1.0, doi:10.25739/g85n-f134; 104/111 disjoint scans; honest April 10 band-swap reversal 6/33; synthetic smooth-Gaussian dip 72.316%), Tangherlini D=4..7 controls, and STAY-HZ technical JSON/CSV/TXT verification reports. Strict exclusions: Private artwork, personal/friends video folders, rendered MP4s, third-party audio/music (Hans Zimmer / S.T.A.Y., ElevenLabs, Lyria, UprightPianoKW SFZ/FLAC), native binaries (.exe/.dll/.whl/.pyd/.datos/.vsim), interactive HTML bundles containing artwork, and internal workstation files are strictly excluded. License: MITNC-1.0 (Zenodo: other-open). EHT 2017 tables retain ODC-PDDL 1.0. Citation note · Volume 09. Please cite this version using DOI 10.5281/zenodo.25606924. The original release used Volume 19 as a link to the series. The revised metadata identify the collection by its name and this volume by its own DOI. The files and scientific results are unchanged.",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25606924"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "url": "https://nutmiguelelias-blip.github.io/papers/vol-09-vida-m87-rayos-physika-benchmark/",
+  "mainEntityOfPage": "https://nutmiguelelias-blip.github.io/papers/vol-09-vida-m87-rayos-physika-benchmark/",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://nutmiguelelias-blip.github.io/papers/vol-09-vida-m87-rayos-physika-benchmark/00-Paper-Vol-09-vida-m87-rayos-physika-benchmark.pdf",
+    "encodingFormat": "application/pdf",
+    "name": "00-Paper-Vol-09-vida-m87-rayos-physika-benchmark.pdf",
+    "contentSize": "2872720"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25606924",
+    "https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25606924",
+    "https://openalex.org/W7254336771",
+    "https://zenodo.org/records/25606924"
+  ],
+  "keywords": [
+    "VIDA-Open-Science-Series",
+    "Schwarzschild-photon-sphere",
+    "Physika",
+    "numerical-drift",
+    "EHT-M87",
+    "closure-phase",
+    "reproducible-research"
+  ],
+  "version": "1.0.0"
+}
+</script>
+</head>
+<body>
+  <header class="article-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Miga de pan">
+        <a href="../../">← Catálogo de publicaciones (Miguel Elías Flores)</a>
+      </nav>
+      <p class="eyebrow">
+        <span class="badge">Vol. 09</span>
+        <span class="badge badge-license">Other (Open)</span>
+        Preprint · 2026-12-24 · Versión <strong>1.0.0</strong>
+      </p>
+      <h1>M87* Photon-Sphere Raytracer (rayos.cpp), Physika 0.2.0 73-Rotor FP32 Substep-Drift Audit &amp; EHT 2017 (104/111) / STAY-HZ Pipeline Verification</h1>
+      <p class="article-byline">
+        <strong>Miguel Elías Flores</strong> (Independent researcher, Mexico) ·
+        ORCID: <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">0009-0006-6405-8422</a>
+      </p>
+      <p class="article-identifiers">
+        DOI: <a href="https://doi.org/10.5281/zenodo.25606924" rel="noopener noreferrer">10.5281/zenodo.25606924</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25606923" rel="noopener noreferrer">10.5281/zenodo.25606923</a><br>OpenAIRE Graph ID: <code>od______2659::fb7684179c03ce71aa6a1bde6394ffcd</code> (via <code>10.5281/zenodo.25606924</code>)
+      </p>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="00-Paper-Vol-09-vida-m87-rayos-physika-benchmark.pdf">Descargar PDF principal (2.74 MB)</a>
+        
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25606924" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25606924" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254336771" rel="noopener noreferrer">OpenAlex</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-card">
+      <h2>Resumen</h2>
+      <div class="abstract-body">
+        <p><strong>V.I.D.A. Open Science Series — Volume 09 (Track B standalone, INV-22, v1.0.0).</strong></p><p>Clean, sanitized archival package for the M87* Schwarzschild photon-sphere raytracer (<code>rayos.cpp</code>), Physika 0.2.0 73-rotor FP32 substep-drift audit (including the honest <strong>P3 FALLA</strong>: 16 substeps produced 7.86× larger max angular drift than 1 substep, 3.6225e-05 vs 4.6061e-06 rad; Physika explicitly labeled a rigid-body analogy), orbital phase-interpolation adapter fix (555.53× reduction, 0.0 rad anchor error on 70,153 poses), EHT 2017 calibrated Stokes I closure-phase replication (51,119 rows, ODC-PDDL 1.0, doi:10.25739/g85n-f134; 104/111 disjoint scans; honest April 10 band-swap reversal 6/33; synthetic smooth-Gaussian dip 72.316%), Tangherlini D=4..7 controls, and STAY-HZ technical JSON/CSV/TXT verification reports.</p><p><strong>Strict exclusions:</strong> Private artwork, personal/friends video folders, rendered MP4s, third-party audio/music (Hans Zimmer / S.T.A.Y., ElevenLabs, Lyria, UprightPianoKW SFZ/FLAC), native binaries (.exe/.dll/.whl/.pyd/.datos/.vsim), interactive HTML bundles containing artwork, and internal workstation files are strictly excluded.</p><p>License: MITNC-1.0 (Zenodo: <code>other-open</code>). EHT 2017 tables retain ODC-PDDL 1.0.</p><p><strong>Citation note · Volume 09.</strong> Please cite this version using DOI <a href="https://doi.org/10.5281/zenodo.25606924" rel="noopener noreferrer">10.5281/zenodo.25606924</a>. The original release used Volume 19 as a link to the series. The revised metadata identify the collection by its name and this volume by its own DOI. The files and scientific results are unchanged.</p>
+      </div>
+      <div class="keywords" aria-label="Palabras clave"><span class="kw">VIDA-Open-Science-Series</span><span class="kw">Schwarzschild-photon-sphere</span><span class="kw">Physika</span><span class="kw">numerical-drift</span><span class="kw">EHT-M87</span><span class="kw">closure-phase</span><span class="kw">reproducible-research</span></div>
+    </section>
+
+    <section class="section-card">
+      <h2>Cómo citar</h2>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>APA</span>
+          <button type="button" class="btn btn-sm" data-copy-target="apa-text">Copiar APA</button>
+        </div>
+        <p class="apa-box" id="apa-text">Flores, M. E. (2026). M87* Photon-Sphere Raytracer (rayos.cpp), Physika 0.2.0 73-Rotor FP32 Substep-Drift Audit &amp; EHT 2017 (104/111) / STAY-HZ Pipeline Verification (Version 1.0.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25606924</p>
+      </div>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>BibTeX</span>
+          <button type="button" class="btn btn-sm" data-copy-target="bib-text">Copiar BibTeX</button>
+        </div>
+        <pre class="code-box" id="bib-text">@misc{flores2026_vol09vidam87rayosphysika_6924,
+  author       = {Flores, Miguel Elías},
+  title        = {{M87* Photon-Sphere Raytracer (rayos.cpp), Physika 0.2.0 73-Rotor FP32 Substep-Drift Audit &amp; EHT 2017 (104/111) / STAY-HZ Pipeline Verification}},
+  year         = {2026},
+  month        = {12},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25606924},
+  url          = {https://nutmiguelelias-blip.github.io/papers/vol-09-vida-m87-rayos-physika-benchmark/},
+  howpublished = {Zenodo preprint, \url{https://doi.org/10.5281/zenodo.25606924}},
+  keywords     = {VIDA-Open-Science-Series, Schwarzschild-photon-sphere, Physika, numerical-drift, EHT-M87, closure-phase, reproducible-research},
+  note         = {Preprint archived on Zenodo (record 25606924). version 1.0.0. OpenAIRE pid: 10.5281/zenodo.25606924. OpenAlex: https://openalex.org/W7254336771.}
+}</pre>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Archivos PDF y verificación de integridad</h2>
+      <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">
+        Copias exactas byte a byte del registro maestro en Zenodo. El hash MD5 coincide con el checksum oficial publicado por Zenodo.
+      </p>
+      <div class="table-wrap">
+        <table class="meta-table">
+          <thead>
+            <tr>
+              <th>Archivo</th>
+              <th>Rol</th>
+              <th>Tamaño</th>
+              <th>MD5 (Zenodo)</th>
+              <th>SHA-256</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="00-Paper-Vol-09-vida-m87-rayos-physika-benchmark.pdf">00-Paper-Vol-09-vida-m87-rayos-physika-benchmark.pdf</a></td><td>Principal (<code>citation_pdf_url</code>)</td><td>2.74 MB</td><td class="hash-cell">fea848692d1d7c7c10dd7980fb4f3800</td><td class="hash-cell">421e69e60a6d16d0f207d0bf8f7f82d0d0d1a78720c8b577400b8964d1ff4ea9</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin:0.85rem 0 0;font-size:0.86rem;color:var(--ink-soft);">
+        <strong>Licencia del registro (Other (Open)):</strong> Licencia abierta específica declarada en el registro maestro de Zenodo; consulta el DOI para ver los términos exactos.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Miguel Elías Flores</strong> · Investigador independiente, México · <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">ORCID 0009-0006-6405-8422</a></p>
+      <p>Esta ficha actúa como espejo estático indexable con metadatos Highwire Press, Dublin Core y Schema.org. El archivo maestro inmutable (datos, código, ZIPs y sumas de verificación) reside en <a href="https://doi.org/10.5281/zenodo.25606924" rel="noopener noreferrer">Zenodo</a>.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+    (function () {
+      var toast = document.getElementById("toast");
+      var timer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(timer);
+        timer = setTimeout(function () { toast.classList.remove("show"); }, 1800);
+      }
+      document.querySelectorAll("[data-copy-target]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var el = document.getElementById(btn.getAttribute("data-copy-target"));
+          if (!el) return;
+          var text = el.textContent || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast("Copiado al portapapeles");
+            }).catch(function () { fallback(text); });
+          } else {
+            fallback(text);
+          }
+        });
+      });
+      function fallback(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); showToast("Copiado al portapapeles"); } catch (e) { showToast("No se pudo copiar"); }
+        document.body.removeChild(ta);
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VIDA Pathfinder Astrometry &amp; Doppler Spectroscopy — JWST/HST Orion Trapezium &amp; T052 (2 Notebooks), SN 1987A Pa-beta Doppler vs. Pattern Advance, l Carinae &amp; DosFrentes.lean — Miguel Elías Flores</title>
+  <link rel="canonical" href="https://nutmiguelelias-blip.github.io/papers/vol-17-doppler-astrometry-orion-sn1987a/">
+  <meta name="description" content="Volume 17 of the VIDA Open Science Series (Miguel Elías Flores, independent researcher, Mexico). Brings together four pre-registered, privacy-sanitized astrophysics studies combining Doppler spectroscopy, multi-epoch astrometry, two reproducible Jupyter notebooks...">
+  <meta name="citation_title" content="VIDA Pathfinder Astrometry &amp; Doppler Spectroscopy — JWST/HST Orion Trapezium &amp; T052 (2 Notebooks), SN 1987A Pa-beta Doppler vs. Pattern Advance, l Carinae &amp; DosFrentes.lean">
+  <meta name="citation_author" content="Flores, Miguel Elías">
+  <meta name="citation_author_orcid" content="0009-0006-6405-8422">
+  <meta name="citation_author_institution" content="Independent researcher, Mexico">
+  <meta name="citation_publication_date" content="2026/12/24">
+  <meta name="citation_online_date" content="2026/12/24">
+  <meta name="citation_pdf_url" content="https://nutmiguelelias-blip.github.io/papers/vol-17-doppler-astrometry-orion-sn1987a/00-Paper-Vol-17-Doppler-Astrometry-Orion-SN1987A.pdf">
+  <meta name="citation_abstract_html_url" content="https://nutmiguelelias-blip.github.io/papers/vol-17-doppler-astrometry-orion-sn1987a/">
+  <meta name="citation_public_url" content="https://nutmiguelelias-blip.github.io/papers/vol-17-doppler-astrometry-orion-sn1987a/">
+  <meta name="citation_doi" content="10.5281/zenodo.25606469">
+  <meta name="citation_language" content="en">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_keywords" content="VIDA-Open-Science-Series; Doppler-Effect; SN-1987A; JWST; Hubble; astrometry; Lean-4; Jupyter-notebooks; Orion-Trapezium; T052; null-results">
+  <meta name="citation_abstract" content="Volume 17 of the VIDA Open Science Series (Miguel Elías Flores, independent researcher, Mexico). Brings together four pre-registered, privacy-sanitized astrophysics studies combining Doppler spectroscopy, multi-epoch astrometry, two reproducible Jupyter notebooks (T052-Hubble.ipynb and T052-Replica.ipynb), and formal Lean 4 proofs (7 unique modules, 11 file copies across 4 sub-studies, 0 sorry/sorryAx): (1) Orion Trapezium 4-epoch test across HST, JWST, and Roman commissioning data (35 combined sources, 0/2,000 simulated recoveries, Lean 4 continuous upper bounds &lt;= 12.18% / 9.46% / 11.89% vs. 20% threshold); (2) T052 (COUP 827 / OW 168-328) HST/JWST centroid separation (36.53 mas East swing flipping curvature cosine +0.890 to -0.9997, unflagged U6C60108R excess masked from +259.17 to +3.75 mas, HSC ImageID grouping bug logged, JWST Pa-alpha saturation 36/36 center pixels, PHOENIX CO-band r = 0.681/0.793); (3) T052 VLT/MUSE 2019-&gt;2014 blind broad-band deficit prediction (12/13 positive, median 9.87%, RMSE -44.4%, while halves split 166.5 mas &gt; 25 mas limit and Na I 2014 failed) plus ALMA 3-epoch checks; (4) SN 1987A Pa-beta gas Doppler (249.6 km/s) vs. brightness pattern (655.0 km/s, 8.85 mas, 2.62x; Pa-gamma failed at 1.85x; coherent 0.90*ERR adversarial shift collapses pattern to 245.4 km/s), l Carinae VELOCE/CORALIE surface-integration control (MAE -90.64%, 0.24054 -&gt; 0.02251 mas), and 142,792-point Misner-Sharp numerical GR audit (DosFrentes.lean; Method F max err 7.63e-5, max C = 0.994587 &lt; 1). Global verdict: zero white holes detected; speed of light c unchanged....">
+  <meta name="DC.title" content="VIDA Pathfinder Astrometry &amp; Doppler Spectroscopy — JWST/HST Orion Trapezium &amp; T052 (2 Notebooks), SN 1987A Pa-beta Doppler vs. Pattern Advance, l Carinae &amp; DosFrentes.lean">
+  <meta name="DC.creator" content="Flores, Miguel Elías">
+  <meta name="DC.date" content="2026-12-24">
+  <meta name="DC.identifier" content="doi:10.5281/zenodo.25606469">
+  <meta name="DC.identifier" content="https://nutmiguelelias-blip.github.io/papers/vol-17-doppler-astrometry-orion-sn1987a/">
+  <meta name="DC.language" content="en">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.publisher" content="Zenodo">
+  <meta name="DC.format" content="application/pdf">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "VIDA Pathfinder Astrometry & Doppler Spectroscopy — JWST/HST Orion Trapezium & T052 (2 Notebooks), SN 1987A Pa-beta Doppler vs. Pattern Advance, l Carinae & DosFrentes.lean",
+  "name": "VIDA Pathfinder Astrometry & Doppler Spectroscopy — JWST/HST Orion Trapezium & T052 (2 Notebooks), SN 1987A Pa-beta Doppler vs. Pattern Advance, l Carinae & DosFrentes.lean",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Miguel Elías Flores",
+      "alternateName": "Flores, Miguel Elías",
+      "identifier": "https://orcid.org/0009-0006-6405-8422",
+      "sameAs": "https://orcid.org/0009-0006-6405-8422",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Independent researcher, Mexico"
+      }
+    }
+  ],
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "en",
+  "description": "Volume 17 of the VIDA Open Science Series (Miguel Elías Flores, independent researcher, Mexico). Brings together four pre-registered, privacy-sanitized astrophysics studies combining Doppler spectroscopy, multi-epoch astrometry, two reproducible Jupyter notebooks (T052-Hubble.ipynb and T052-Replica.ipynb), and formal Lean 4 proofs (7 unique modules, 11 file copies across 4 sub-studies, 0 sorry/sorryAx): (1) Orion Trapezium 4-epoch test across HST, JWST, and Roman commissioning data (35 combined sources, 0/2,000 simulated recoveries, Lean 4 continuous upper bounds <= 12.18% / 9.46% / 11.89% vs. 20% threshold); (2) T052 (COUP 827 / OW 168-328) HST/JWST centroid separation (36.53 mas East swing flipping curvature cosine +0.890 to -0.9997, unflagged U6C60108R excess masked from +259.17 to +3.75 mas, HSC ImageID grouping bug logged, JWST Pa-alpha saturation 36/36 center pixels, PHOENIX CO-band r = 0.681/0.793); (3) T052 VLT/MUSE 2019->2014 blind broad-band deficit prediction (12/13 positive, median 9.87%, RMSE -44.4%, while halves split 166.5 mas > 25 mas limit and Na I 2014 failed) plus ALMA 3-epoch checks; (4) SN 1987A Pa-beta gas Doppler (249.6 km/s) vs. brightness pattern (655.0 km/s, 8.85 mas, 2.62x; Pa-gamma failed at 1.85x; coherent 0.90*ERR adversarial shift collapses pattern to 245.4 km/s), l Carinae VELOCE/CORALIE surface-integration control (MAE -90.64%, 0.24054 -> 0.02251 mas), and 142,792-point Misner-Sharp numerical GR audit (DosFrentes.lean; Method F max err 7.63e-5, max C = 0.994587 < 1). Global verdict: zero white holes detected; speed of light c unchanged....",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25606469"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "url": "https://nutmiguelelias-blip.github.io/papers/vol-17-doppler-astrometry-orion-sn1987a/",
+  "mainEntityOfPage": "https://nutmiguelelias-blip.github.io/papers/vol-17-doppler-astrometry-orion-sn1987a/",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://nutmiguelelias-blip.github.io/papers/vol-17-doppler-astrometry-orion-sn1987a/00-Paper-Vol-17-Doppler-Astrometry-Orion-SN1987A.pdf",
+    "encodingFormat": "application/pdf",
+    "name": "00-Paper-Vol-17-Doppler-Astrometry-Orion-SN1987A.pdf",
+    "contentSize": "2810046"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25606469",
+    "https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25606469",
+    "https://openalex.org/W7254341168",
+    "https://zenodo.org/records/25606469"
+  ],
+  "keywords": [
+    "VIDA-Open-Science-Series",
+    "Doppler-Effect",
+    "SN-1987A",
+    "JWST",
+    "Hubble",
+    "astrometry",
+    "Lean-4",
+    "Jupyter-notebooks",
+    "Orion-Trapezium",
+    "T052",
+    "null-results"
+  ],
+  "version": "1.0.0"
+}
+</script>
+</head>
+<body>
+  <header class="article-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Miga de pan">
+        <a href="../../">← Catálogo de publicaciones (Miguel Elías Flores)</a>
+      </nav>
+      <p class="eyebrow">
+        <span class="badge">Vol. 17</span>
+        <span class="badge badge-license">Other (Open)</span>
+        Preprint · 2026-12-24 · Versión <strong>1.0.0</strong>
+      </p>
+      <h1>VIDA Pathfinder Astrometry &amp; Doppler Spectroscopy — JWST/HST Orion Trapezium &amp; T052 (2 Notebooks), SN 1987A Pa-beta Doppler vs. Pattern Advance, l Carinae &amp; DosFrentes.lean</h1>
+      <p class="article-byline">
+        <strong>Miguel Elías Flores</strong> (Independent researcher, Mexico) ·
+        ORCID: <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">0009-0006-6405-8422</a>
+      </p>
+      <p class="article-identifiers">
+        DOI: <a href="https://doi.org/10.5281/zenodo.25606469" rel="noopener noreferrer">10.5281/zenodo.25606469</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25606468" rel="noopener noreferrer">10.5281/zenodo.25606468</a><br>OpenAIRE Graph ID: <code>od______2659::5d5e90559fa98b02ae8ca0159240bc3b</code> (via <code>10.5281/zenodo.25606469</code>)
+      </p>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="00-Paper-Vol-17-Doppler-Astrometry-Orion-SN1987A.pdf">Descargar PDF principal (2.68 MB)</a>
+        
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25606469" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25606469" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254341168" rel="noopener noreferrer">OpenAlex</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-card">
+      <h2>Resumen</h2>
+      <div class="abstract-body">
+        <p>Volume 17 of the VIDA Open Science Series (Miguel Elías Flores, independent researcher, Mexico). Brings together four pre-registered, privacy-sanitized astrophysics studies combining Doppler spectroscopy, multi-epoch astrometry, two reproducible Jupyter notebooks (T052-Hubble.ipynb and T052-Replica.ipynb), and formal Lean 4 proofs (7 unique modules, 11 file copies across 4 sub-studies, 0 sorry/sorryAx): (1) Orion Trapezium 4-epoch test across HST, JWST, and Roman commissioning data (35 combined sources, 0/2,000 simulated recoveries, Lean 4 continuous upper bounds &lt;= 12.18% / 9.46% / 11.89% vs. 20% threshold); (2) T052 (COUP 827 / OW 168-328) HST/JWST centroid separation (36.53 mas East swing flipping curvature cosine +0.890 to -0.9997, unflagged U6C60108R excess masked from +259.17 to +3.75 mas, HSC ImageID grouping bug logged, JWST Pa-alpha saturation 36/36 center pixels, PHOENIX CO-band r = 0.681/0.793); (3) T052 VLT/MUSE 2019-&gt;2014 blind broad-band deficit prediction (12/13 positive, median 9.87%, RMSE -44.4%, while halves split 166.5 mas &gt; 25 mas limit and Na I 2014 failed) plus ALMA 3-epoch checks; (4) SN 1987A Pa-beta gas Doppler (249.6 km/s) vs. brightness pattern (655.0 km/s, 8.85 mas, 2.62x; Pa-gamma failed at 1.85x; coherent 0.90*ERR adversarial shift collapses pattern to 245.4 km/s), l Carinae VELOCE/CORALIE surface-integration control (MAE -90.64%, 0.24054 -&gt; 0.02251 mas), and 142,792-point Misner-Sharp numerical GR audit (DosFrentes.lean; Method F max err 7.63e-5, max C = 0.994587 &lt; 1). Global verdict: zero white holes detected; speed of light c unchanged. Original work licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0; Zenodo ID other-open); third-party datasets retain their original licenses.</p><p><strong>Citation note · Volume 17.</strong> Please cite this version using DOI <a href="https://doi.org/10.5281/zenodo.25606469" rel="noopener noreferrer">10.5281/zenodo.25606469</a>. This work documents earlier observational studies in the same series. The original listing linked this volume to Volume 19 as a supplement. The revised metadata treat it as a separate work in the series. The files and scientific results are unchanged.</p>
+      </div>
+      <div class="keywords" aria-label="Palabras clave"><span class="kw">VIDA-Open-Science-Series</span><span class="kw">Doppler-Effect</span><span class="kw">SN-1987A</span><span class="kw">JWST</span><span class="kw">Hubble</span><span class="kw">astrometry</span><span class="kw">Lean-4</span><span class="kw">Jupyter-notebooks</span><span class="kw">Orion-Trapezium</span><span class="kw">T052</span><span class="kw">null-results</span></div>
+    </section>
+
+    <section class="section-card">
+      <h2>Cómo citar</h2>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>APA</span>
+          <button type="button" class="btn btn-sm" data-copy-target="apa-text">Copiar APA</button>
+        </div>
+        <p class="apa-box" id="apa-text">Flores, M. E. (2026). VIDA Pathfinder Astrometry &amp; Doppler Spectroscopy — JWST/HST Orion Trapezium &amp; T052 (2 Notebooks), SN 1987A Pa-beta Doppler vs. Pattern Advance, l Carinae &amp; DosFrentes.lean (Version 1.0.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25606469</p>
+      </div>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>BibTeX</span>
+          <button type="button" class="btn btn-sm" data-copy-target="bib-text">Copiar BibTeX</button>
+        </div>
+        <pre class="code-box" id="bib-text">@misc{flores2026_vol17dopplerastrometryor_6469,
+  author       = {Flores, Miguel Elías},
+  title        = {{VIDA Pathfinder Astrometry &amp; Doppler Spectroscopy — JWST/HST Orion Trapezium &amp; T052 (2 Notebooks), SN 1987A Pa-beta Doppler vs. Pattern Advance, l Carinae &amp; DosFrentes.lean}},
+  year         = {2026},
+  month        = {12},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25606469},
+  url          = {https://nutmiguelelias-blip.github.io/papers/vol-17-doppler-astrometry-orion-sn1987a/},
+  howpublished = {Zenodo preprint, \url{https://doi.org/10.5281/zenodo.25606469}},
+  keywords     = {VIDA-Open-Science-Series, Doppler-Effect, SN-1987A, JWST, Hubble, astrometry, Lean-4, Jupyter-notebooks, Orion-Trapezium, T052, null-results},
+  note         = {Preprint archived on Zenodo (record 25606469). version 1.0.0. OpenAIRE pid: 10.5281/zenodo.25606469. OpenAlex: https://openalex.org/W7254341168.}
+}</pre>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Archivos PDF y verificación de integridad</h2>
+      <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">
+        Copias exactas byte a byte del registro maestro en Zenodo. El hash MD5 coincide con el checksum oficial publicado por Zenodo.
+      </p>
+      <div class="table-wrap">
+        <table class="meta-table">
+          <thead>
+            <tr>
+              <th>Archivo</th>
+              <th>Rol</th>
+              <th>Tamaño</th>
+              <th>MD5 (Zenodo)</th>
+              <th>SHA-256</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="00-Paper-Vol-17-Doppler-Astrometry-Orion-SN1987A.pdf">00-Paper-Vol-17-Doppler-Astrometry-Orion-SN1987A.pdf</a></td><td>Principal (<code>citation_pdf_url</code>)</td><td>2.68 MB</td><td class="hash-cell">29b927be4afff3305dddc26e01e17088</td><td class="hash-cell">ce7d6475f9f3339e4a2cef0af86f214b4df2d5893fe462c2ed628bb1537abcef</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin:0.85rem 0 0;font-size:0.86rem;color:var(--ink-soft);">
+        <strong>Licencia del registro (Other (Open)):</strong> Licencia abierta específica declarada en el registro maestro de Zenodo; consulta el DOI para ver los términos exactos.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Miguel Elías Flores</strong> · Investigador independiente, México · <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">ORCID 0009-0006-6405-8422</a></p>
+      <p>Esta ficha actúa como espejo estático indexable con metadatos Highwire Press, Dublin Core y Schema.org. El archivo maestro inmutable (datos, código, ZIPs y sumas de verificación) reside en <a href="https://doi.org/10.5281/zenodo.25606469" rel="noopener noreferrer">Zenodo</a>.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+    (function () {
+      var toast = document.getElementById("toast");
+      var timer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(timer);
+        timer = setTimeout(function () { toast.classList.remove("show"); }, 1800);
+      }
+      document.querySelectorAll("[data-copy-target]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var el = document.getElementById(btn.getAttribute("data-copy-target"));
+          if (!el) return;
+          var text = el.textContent || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast("Copiado al portapapeles");
+            }).catch(function () { fallback(text); });
+          } else {
+            fallback(text);
+          }
+        });
+      });
+      function fallback(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); showToast("Copiado al portapapeles"); } catch (e) { showToast("No se pudo copiar"); }
+        document.body.removeChild(ta);
+      }
+    })();
+  </script>
+</body>
+</html>

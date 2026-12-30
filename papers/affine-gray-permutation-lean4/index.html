@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When is ((ah+c) mod 2^k) ⊕ ⌊h/2⌋ a permutation? An affine variant of the binary reflected Gray code, with a Lean 4 formalisation — Miguel Elías Flores</title>
+  <link rel="canonical" href="https://nutmiguelelias-blip.github.io/papers/affine-gray-permutation-lean4/">
+  <meta name="description" content="Mathematics · Preprint 0.1.0 · Not peer reviewed Which multipliers and offsets let us recover every input from its output? Consider all \(2^k\) binary words of length \(k\). Multiply a word by \(a\), add \(c\), keep the lowest \(k\) bits, and take the bitwise exclusive or with...">
+  <meta name="citation_title" content="When is ((ah+c) mod 2^k) ⊕ ⌊h/2⌋ a permutation? An affine variant of the binary reflected Gray code, with a Lean 4 formalisation">
+  <meta name="citation_author" content="Flores, Miguel Elías">
+  <meta name="citation_author_orcid" content="0009-0006-6405-8422">
+  <meta name="citation_author_institution" content="Independent researcher, Mexico">
+  <meta name="citation_publication_date" content="2026/12/26">
+  <meta name="citation_online_date" content="2026/12/26">
+  <meta name="citation_pdf_url" content="https://nutmiguelelias-blip.github.io/papers/affine-gray-permutation-lean4/affine-gray-permutation-paper.pdf">
+  <meta name="citation_abstract_html_url" content="https://nutmiguelelias-blip.github.io/papers/affine-gray-permutation-lean4/">
+  <meta name="citation_public_url" content="https://nutmiguelelias-blip.github.io/papers/affine-gray-permutation-lean4/">
+  <meta name="citation_doi" content="10.5281/zenodo.25644905">
+  <meta name="citation_language" content="en">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_keywords" content="Gray code; permutation; 2-adic valuation; T-function; Lean 4; formal proof; bijection; modular arithmetic">
+  <meta name="citation_abstract" content="Mathematics · Preprint 0.1.0 · Not peer reviewed Which multipliers and offsets let us recover every input from its output? Consider all \(2^k\) binary words of length \(k\). Multiply a word by \(a\), add \(c\), keep the lowest \(k\) bits, and take the bitwise exclusive or with the same word shifted right by one bit. \[F_{a,c,k}(h)=\big((ah+c)\bmod 2^k\big)\oplus\lfloor h/2\rfloor\] One test for an odd multiplier For \(a\) odd and \(k\geq 1\), the map is a permutation exactly when \[\color{#075C93}{\boxed{a\equiv 2c+1\pmod{2^k}}}\] For instance, take \(a=3,\ c=1,\ k=3\). The input \(h=2\) gives \(A=(3\cdot 2+1)\bmod 8=7\). The shifted input is 1. In binary, \(111\oplus001=110\), so \(F(2)=6\). Eight inputs, two different outcomes Read the inputs \(h\) from 0 to 7 along the bottom. A filled dot in row \(y\) means \(F(h)=y\). In the first plot each row has one filled dot. In the second, four rows have two each. The output sequences appear below the plots. Permutation a = 3, c = 1Collision a = 5, c = 0 \[\small\color{#075C93}{\begin{array}{r|l}7 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\circ} \\ 6 &amp; {\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 5 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\bullet} \\ 4 &amp; {\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 3 &amp; {\circ}\;{\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 2 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ} \\ 1 &amp;...">
+  <meta name="DC.title" content="When is ((ah+c) mod 2^k) ⊕ ⌊h/2⌋ a permutation? An affine variant of the binary reflected Gray code, with a Lean 4 formalisation">
+  <meta name="DC.creator" content="Flores, Miguel Elías">
+  <meta name="DC.date" content="2026-12-26">
+  <meta name="DC.identifier" content="doi:10.5281/zenodo.25644905">
+  <meta name="DC.identifier" content="https://nutmiguelelias-blip.github.io/papers/affine-gray-permutation-lean4/">
+  <meta name="DC.language" content="en">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.publisher" content="Zenodo">
+  <meta name="DC.format" content="application/pdf">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "When is ((ah+c) mod 2^k) ⊕ ⌊h/2⌋ a permutation? An affine variant of the binary reflected Gray code, with a Lean 4 formalisation",
+  "name": "When is ((ah+c) mod 2^k) ⊕ ⌊h/2⌋ a permutation? An affine variant of the binary reflected Gray code, with a Lean 4 formalisation",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Miguel Elías Flores",
+      "alternateName": "Flores, Miguel Elías",
+      "identifier": "https://orcid.org/0009-0006-6405-8422",
+      "sameAs": "https://orcid.org/0009-0006-6405-8422",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Independent researcher, Mexico"
+      }
+    }
+  ],
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "inLanguage": "en",
+  "description": "Mathematics · Preprint 0.1.0 · Not peer reviewed Which multipliers and offsets let us recover every input from its output? Consider all \\(2^k\\) binary words of length \\(k\\). Multiply a word by \\(a\\), add \\(c\\), keep the lowest \\(k\\) bits, and take the bitwise exclusive or with the same word shifted right by one bit. \\[F_{a,c,k}(h)=\\big((ah+c)\\bmod 2^k\\big)\\oplus\\lfloor h/2\\rfloor\\] One test for an odd multiplier For \\(a\\) odd and \\(k\\geq 1\\), the map is a permutation exactly when \\[\\color{#075C93}{\\boxed{a\\equiv 2c+1\\pmod{2^k}}}\\] For instance, take \\(a=3,\\ c=1,\\ k=3\\). The input \\(h=2\\) gives \\(A=(3\\cdot 2+1)\\bmod 8=7\\). The shifted input is 1. In binary, \\(111\\oplus001=110\\), so \\(F(2)=6\\). Eight inputs, two different outcomes Read the inputs \\(h\\) from 0 to 7 along the bottom. A filled dot in row \\(y\\) means \\(F(h)=y\\). In the first plot each row has one filled dot. In the second, four rows have two each. The output sequences appear below the plots. Permutation a = 3, c = 1Collision a = 5, c = 0 \\[\\small\\color{#075C93}{\\begin{array}{r|l}7 & {\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\bullet}\\;{\\circ}\\;{\\circ}\\;{\\circ} \\\\ 6 & {\\circ}\\;{\\circ}\\;{\\bullet}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ} \\\\ 5 & {\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\bullet} \\\\ 4 & {\\circ}\\;{\\bullet}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ} \\\\ 3 & {\\circ}\\;{\\circ}\\;{\\circ}\\;{\\bullet}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ} \\\\ 2 & {\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\bullet}\\;{\\circ}\\;{\\circ} \\\\ 1 &...",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25644905"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "url": "https://nutmiguelelias-blip.github.io/papers/affine-gray-permutation-lean4/",
+  "mainEntityOfPage": "https://nutmiguelelias-blip.github.io/papers/affine-gray-permutation-lean4/",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://nutmiguelelias-blip.github.io/papers/affine-gray-permutation-lean4/affine-gray-permutation-paper.pdf",
+    "encodingFormat": "application/pdf",
+    "name": "affine-gray-permutation-paper.pdf",
+    "contentSize": "551340"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25644905",
+    "https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25644905",
+    "https://openalex.org/W7254782698",
+    "https://zenodo.org/records/25644905"
+  ],
+  "keywords": [
+    "Gray code",
+    "permutation",
+    "2-adic valuation",
+    "T-function",
+    "Lean 4",
+    "formal proof",
+    "bijection",
+    "modular arithmetic"
+  ],
+  "version": "0.1.0"
+}
+</script>
+</head>
+<body>
+  <header class="article-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Miga de pan">
+        <a href="../../">← Catálogo de publicaciones (Miguel Elías Flores)</a>
+      </nav>
+      <p class="eyebrow">
+        <span class="badge">Nota · Lean 4</span>
+        <span class="badge badge-license">CC BY 4.0</span>
+        Preprint · 2026-12-26 · Versión <strong>0.1.0</strong>
+      </p>
+      <h1>When is ((ah+c) mod 2^k) ⊕ ⌊h/2⌋ a permutation? An affine variant of the binary reflected Gray code, with a Lean 4 formalisation</h1>
+      <p class="article-byline">
+        <strong>Miguel Elías Flores</strong> (Independent researcher, Mexico) ·
+        ORCID: <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">0009-0006-6405-8422</a>
+      </p>
+      <p class="article-identifiers">
+        DOI: <a href="https://doi.org/10.5281/zenodo.25644905" rel="noopener noreferrer">10.5281/zenodo.25644905</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25644904" rel="noopener noreferrer">10.5281/zenodo.25644904</a><br>OpenAIRE Graph ID: <code>od______2659::7f2e3fbc505f95e5f397accb1ffa380c</code> (via <code>10.5281/zenodo.25644905</code>)
+      </p>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="affine-gray-permutation-paper.pdf">Descargar PDF principal (538.4 KB)</a>
+        
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25644905" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25644905" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254782698" rel="noopener noreferrer">OpenAlex</a> <a class="btn" href="https://github.com/nutmiguelelias-blip/hz-adaptive-audio" rel="noopener noreferrer">Código en GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-card">
+      <h2>Resumen</h2>
+      <div class="abstract-body">
+        <p><strong>Mathematics · Preprint 0.1.0 · Not peer reviewed</strong></p>
+<p>Which multipliers and offsets let us recover every input from its output? Consider all \(2^k\) binary words of length \(k\). Multiply a word by \(a\), add \(c\), keep the lowest \(k\) bits, and take the bitwise exclusive or with the same word shifted right by one bit.</p>
+<p>\[F_{a,c,k}(h)=\big((ah+c)\bmod 2^k\big)\oplus\lfloor h/2\rfloor\]</p>
+<h3>One test for an odd multiplier</h3>
+<p>For \(a\) odd and \(k\geq 1\), the map is a permutation exactly when</p>
+<p>\[\color{#075C93}{\boxed{a\equiv 2c+1\pmod{2^k}}}\]</p>
+<p>For instance, take \(a=3,\ c=1,\ k=3\). The input \(h=2\) gives \(A=(3\cdot 2+1)\bmod 8=7\). The shifted input is 1. In binary, \(111\oplus001=110\), so \(F(2)=6\).</p>
+<h3>Eight inputs, two different outcomes</h3>
+<p>Read the inputs \(h\) from 0 to 7 along the bottom. A filled dot in row \(y\) means \(F(h)=y\). In the first plot each row has one filled dot. In the second, four rows have two each. The output sequences appear below the plots.</p>
+<table><tbody><tr><th><strong>Permutation</strong><br>a = 3, c = 1</th><th><strong>Collision</strong><br>a = 5, c = 0</th></tr></tbody><tbody><tr><td>\[\small\color{#075C93}{\begin{array}{r|l}7 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\circ} \\ 6 &amp; {\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 5 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\bullet} \\ 4 &amp; {\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 3 &amp; {\circ}\;{\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 2 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ} \\ 1 &amp; {\bullet}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 0 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\bullet}\;{\circ} \\ \hline h &amp; 0\;1\;2\;3\;4\;5\;6\;7\end{array}}\]</td><td>\[\small\color{#AE440F}{\begin{array}{r|l}7 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 6 &amp; {\circ}\;{\circ}\;{\circ}\;{\bullet}\;{\bullet}\;{\circ}\;{\circ}\;{\circ} \\ 5 &amp; {\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\bullet}\;{\circ} \\ 4 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 3 &amp; {\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ} \\ 2 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 1 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 0 &amp; {\bullet}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\bullet} \\ \hline h &amp; 0\;1\;2\;3\;4\;5\;6\;7\end{array}}\]</td></tr><tr><td><strong>1 4 6 3 7 2 0 5</strong></td><td><strong>0 5 3 6 6 3 5 0</strong></td></tr><tr><td>8 distinct outputs</td><td>4 distinct outputs</td></tr></tbody></table>
+<p><strong>Why the distinction matters.</strong> The multiplier 5 is odd, so its affine part alone is invertible modulo 8. Yet combining it with a shift of the same input makes 2 and 5 collide. Theorem 16 explains exactly when this happens at a fixed width. Even multipliers require different reasoning.</p>
+<p><strong>Scope.</strong> The results below include the proof steps, an inverse calculation, the exhaustive counts and the correspondence with Lean 4. The classification for general even multipliers remains open in this paper.</p>
+<p><strong>Research and AI disclosure.</strong> The author set the research question and directed the study. The family and the criterion across all widths build on his earlier deposits. As reported in §9, Antigravity wrote the initial Lean file. Claude wrote the two later Lean files, obtained results including Theorem 16 and Proposition 18 and prepared the first draft, literature search and comparisons. AI agents reviewed drafts. The author reported that his personal review of §§3–6 was unfinished at the date of the preprint. OpenAI Codex assisted with this record description, the Spanish synopsis and the diagrams calculated from the paper. No AI tool is an author.</p>
+      </div>
+      <div class="keywords" aria-label="Palabras clave"><span class="kw">Gray code</span><span class="kw">permutation</span><span class="kw">2-adic valuation</span><span class="kw">T-function</span><span class="kw">Lean 4</span><span class="kw">formal proof</span><span class="kw">bijection</span><span class="kw">modular arithmetic</span></div>
+    </section>
+
+    <section class="section-card">
+      <h2>Cómo citar</h2>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>APA</span>
+          <button type="button" class="btn btn-sm" data-copy-target="apa-text">Copiar APA</button>
+        </div>
+        <p class="apa-box" id="apa-text">Flores, M. E. (2026). When is ((ah+c) mod 2^k) ⊕ ⌊h/2⌋ a permutation? An affine variant of the binary reflected Gray code, with a Lean 4 formalisation (Version 0.1.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25644905</p>
+      </div>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>BibTeX</span>
+          <button type="button" class="btn btn-sm" data-copy-target="bib-text">Copiar BibTeX</button>
+        </div>
+        <pre class="code-box" id="bib-text">@misc{flores2026_affinegraypermutationlea_4905,
+  author       = {Flores, Miguel Elías},
+  title        = {{When is ((ah+c) mod 2^k) ⊕ ⌊h/2⌋ a permutation? An affine variant of the binary reflected Gray code, with a Lean 4 formalisation}},
+  year         = {2026},
+  month        = {12},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25644905},
+  url          = {https://nutmiguelelias-blip.github.io/papers/affine-gray-permutation-lean4/},
+  howpublished = {Zenodo preprint, \url{https://doi.org/10.5281/zenodo.25644905}},
+  keywords     = {Gray code, permutation, 2-adic valuation, T-function, Lean 4, formal proof, bijection, modular arithmetic},
+  note         = {Preprint archived on Zenodo (record 25644905). version 0.1.0. OpenAIRE pid: 10.5281/zenodo.25644905. OpenAlex: https://openalex.org/W7254782698.}
+}</pre>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Archivos PDF y verificación de integridad</h2>
+      <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">
+        Copias exactas byte a byte del registro maestro en Zenodo. El hash MD5 coincide con el checksum oficial publicado por Zenodo.
+      </p>
+      <div class="table-wrap">
+        <table class="meta-table">
+          <thead>
+            <tr>
+              <th>Archivo</th>
+              <th>Rol</th>
+              <th>Tamaño</th>
+              <th>MD5 (Zenodo)</th>
+              <th>SHA-256</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="affine-gray-permutation-paper.pdf">affine-gray-permutation-paper.pdf</a></td><td>Principal (<code>citation_pdf_url</code>)</td><td>538.4 KB</td><td class="hash-cell">4c795b249ad2d2b51a380c38e179afe5</td><td class="hash-cell">727f1c15049d76f402fd65315fb6c7bc232eaee1ecdf5f55b78e94396b11602e</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin:0.85rem 0 0;font-size:0.86rem;color:var(--ink-soft);">
+        <strong>Licencia del registro (CC BY 4.0):</strong> Creative Commons Attribution 4.0 International — reutilización permitida con atribución.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Miguel Elías Flores</strong> · Investigador independiente, México · <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">ORCID 0009-0006-6405-8422</a></p>
+      <p>Esta ficha actúa como espejo estático indexable con metadatos Highwire Press, Dublin Core y Schema.org. El archivo maestro inmutable (datos, código, ZIPs y sumas de verificación) reside en <a href="https://doi.org/10.5281/zenodo.25644905" rel="noopener noreferrer">Zenodo</a>.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+    (function () {
+      var toast = document.getElementById("toast");
+      var timer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(timer);
+        timer = setTimeout(function () { toast.classList.remove("show"); }, 1800);
+      }
+      document.querySelectorAll("[data-copy-target]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var el = document.getElementById(btn.getAttribute("data-copy-target"));
+          if (!el) return;
+          var text = el.textContent || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast("Copiado al portapapeles");
+            }).catch(function () { fallback(text); });
+          } else {
+            fallback(text);
+          }
+        });
+      });
+      function fallback(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); showToast("Copiado al portapapeles"); } catch (e) { showToast("No se pudo copiar"); }
+        document.body.removeChild(ta);
+      }
+    })();
+  </script>
+</body>
+</html>

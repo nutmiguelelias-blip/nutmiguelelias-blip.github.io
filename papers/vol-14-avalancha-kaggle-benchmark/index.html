@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>V.I.D.A. Avalancha (AV3 &amp; AV3B) — Zero-LLM Reproducible Benchmark Separating Action Selection, Witness Generation &amp; Exact Compatible-State Enumeration (Kaggle Benchmark Dev Pack) — Miguel Elías Flores</title>
+  <link rel="canonical" href="https://nutmiguelelias-blip.github.io/papers/vol-14-avalancha-kaggle-benchmark/">
+  <meta name="description" content="Zero-LLM reproducible benchmark in the V.I.D.A. Open Science Series (Vol. 14) separating optimal action selection, opposite compatible witness generation, and exact compatible-state enumeration over finite bounded-error linear sensor problems (n = 6, 8, 10, 12; |X| &lt;= 4,096)....">
+  <meta name="citation_title" content="V.I.D.A. Avalancha (AV3 &amp; AV3B) — Zero-LLM Reproducible Benchmark Separating Action Selection, Witness Generation &amp; Exact Compatible-State Enumeration (Kaggle Benchmark Dev Pack)">
+  <meta name="citation_author" content="Flores, Miguel Elías">
+  <meta name="citation_author_orcid" content="0009-0006-6405-8422">
+  <meta name="citation_author_institution" content="Independent researcher, Mexico">
+  <meta name="citation_publication_date" content="2026/12/24">
+  <meta name="citation_online_date" content="2026/12/24">
+  <meta name="citation_pdf_url" content="https://nutmiguelelias-blip.github.io/papers/vol-14-avalancha-kaggle-benchmark/00-Paper-Vol-14-Avalancha-Kaggle-Benchmark.pdf">
+  <meta name="citation_abstract_html_url" content="https://nutmiguelelias-blip.github.io/papers/vol-14-avalancha-kaggle-benchmark/">
+  <meta name="citation_public_url" content="https://nutmiguelelias-blip.github.io/papers/vol-14-avalancha-kaggle-benchmark/">
+  <meta name="citation_doi" content="10.5281/zenodo.25605219">
+  <meta name="citation_language" content="en">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_keywords" content="VIDA-Open-Science-Series; AI-Benchmarks; Kaggle-Benchmark; state-enumeration; Docker; Harbor; reproducible-research">
+  <meta name="citation_abstract" content="Zero-LLM reproducible benchmark in the V.I.D.A. Open Science Series (Vol. 14) separating optimal action selection, opposite compatible witness generation, and exact compatible-state enumeration over finite bounded-error linear sensor problems (n = 6, 8, 10, 12; |X| &lt;= 4,096). Key verified results: AV3 ceiling (144/144 strict &amp; action; coordinator predictions P1-P3 FALLA); AV3B misleading-advice extension (143/144 action = 99.3% vs 136/144 core vs 95/144 exact counts = 66.0%, a 33.33 pp gap; 0/54 flipped to wrong hints; P1 FALLA, P2 CUMPLE, P3 inconclusive with 47/48 complete trios; AF31ED/6CE71C: 12/12 action vs 0/12 exact counts); AV4 cross-family direct replication (54/54 new action, 53/54 core, 52/54 strict; 18/18 prior controls); and Harbor 0.30.0 / Docker 29.10.2 isolated pipeline (48 public tasks distributed + 192 withheld reserve, 960 serial scored trials across oracle/nop/FrozenA/FrozenB with 0 exceptions; both frozen exhaustive programs hit 48/48 public and 192/192 reserve, establishing a code-enabled ceiling). Includes 4-page illustrated Dual-Layer PDF paper (00-Paper-Vol-14-Avalancha-Kaggle-Benchmark.pdf), 3 summary PNG figures, standard-library offline verifiers (replicar.py, caso72.py, verify.py), and documented Docker build-cache pilot bug &amp; recovery. Strictly sanitized positive-list package: zero personal application forms, keys, sealed envelopes, reserve task files, or VM images. Original work is licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0, see LICENSE) with explicit party exclusions. Citation note · Volume 14. Please cite this version using DOI...">
+  <meta name="DC.title" content="V.I.D.A. Avalancha (AV3 &amp; AV3B) — Zero-LLM Reproducible Benchmark Separating Action Selection, Witness Generation &amp; Exact Compatible-State Enumeration (Kaggle Benchmark Dev Pack)">
+  <meta name="DC.creator" content="Flores, Miguel Elías">
+  <meta name="DC.date" content="2026-12-24">
+  <meta name="DC.identifier" content="doi:10.5281/zenodo.25605219">
+  <meta name="DC.identifier" content="https://nutmiguelelias-blip.github.io/papers/vol-14-avalancha-kaggle-benchmark/">
+  <meta name="DC.language" content="en">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.publisher" content="Zenodo">
+  <meta name="DC.format" content="application/pdf">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "V.I.D.A. Avalancha (AV3 & AV3B) — Zero-LLM Reproducible Benchmark Separating Action Selection, Witness Generation & Exact Compatible-State Enumeration (Kaggle Benchmark Dev Pack)",
+  "name": "V.I.D.A. Avalancha (AV3 & AV3B) — Zero-LLM Reproducible Benchmark Separating Action Selection, Witness Generation & Exact Compatible-State Enumeration (Kaggle Benchmark Dev Pack)",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Miguel Elías Flores",
+      "alternateName": "Flores, Miguel Elías",
+      "identifier": "https://orcid.org/0009-0006-6405-8422",
+      "sameAs": "https://orcid.org/0009-0006-6405-8422",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Independent researcher, Mexico"
+      }
+    }
+  ],
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "en",
+  "description": "Zero-LLM reproducible benchmark in the V.I.D.A. Open Science Series (Vol. 14) separating optimal action selection, opposite compatible witness generation, and exact compatible-state enumeration over finite bounded-error linear sensor problems (n = 6, 8, 10, 12; |X| <= 4,096). Key verified results: AV3 ceiling (144/144 strict & action; coordinator predictions P1-P3 FALLA); AV3B misleading-advice extension (143/144 action = 99.3% vs 136/144 core vs 95/144 exact counts = 66.0%, a 33.33 pp gap; 0/54 flipped to wrong hints; P1 FALLA, P2 CUMPLE, P3 inconclusive with 47/48 complete trios; AF31ED/6CE71C: 12/12 action vs 0/12 exact counts); AV4 cross-family direct replication (54/54 new action, 53/54 core, 52/54 strict; 18/18 prior controls); and Harbor 0.30.0 / Docker 29.10.2 isolated pipeline (48 public tasks distributed + 192 withheld reserve, 960 serial scored trials across oracle/nop/FrozenA/FrozenB with 0 exceptions; both frozen exhaustive programs hit 48/48 public and 192/192 reserve, establishing a code-enabled ceiling). Includes 4-page illustrated Dual-Layer PDF paper (00-Paper-Vol-14-Avalancha-Kaggle-Benchmark.pdf), 3 summary PNG figures, standard-library offline verifiers (replicar.py, caso72.py, verify.py), and documented Docker build-cache pilot bug & recovery. Strictly sanitized positive-list package: zero personal application forms, keys, sealed envelopes, reserve task files, or VM images. Original work is licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0, see LICENSE) with explicit party exclusions. Citation note · Volume 14. Please cite this version using DOI...",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25605219"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "url": "https://nutmiguelelias-blip.github.io/papers/vol-14-avalancha-kaggle-benchmark/",
+  "mainEntityOfPage": "https://nutmiguelelias-blip.github.io/papers/vol-14-avalancha-kaggle-benchmark/",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://nutmiguelelias-blip.github.io/papers/vol-14-avalancha-kaggle-benchmark/00-Paper-Vol-14-Avalancha-Kaggle-Benchmark.pdf",
+    "encodingFormat": "application/pdf",
+    "name": "00-Paper-Vol-14-Avalancha-Kaggle-Benchmark.pdf",
+    "contentSize": "740251"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25605219",
+    "https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25605219",
+    "https://openalex.org/W7254326589",
+    "https://zenodo.org/records/25605219"
+  ],
+  "keywords": [
+    "VIDA-Open-Science-Series",
+    "AI-Benchmarks",
+    "Kaggle-Benchmark",
+    "state-enumeration",
+    "Docker",
+    "Harbor",
+    "reproducible-research"
+  ],
+  "version": "1.0.0"
+}
+</script>
+</head>
+<body>
+  <header class="article-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Miga de pan">
+        <a href="../../">← Catálogo de publicaciones (Miguel Elías Flores)</a>
+      </nav>
+      <p class="eyebrow">
+        <span class="badge">Vol. 14</span>
+        <span class="badge badge-license">Other (Open)</span>
+        Preprint · 2026-12-24 · Versión <strong>1.0.0</strong>
+      </p>
+      <h1>V.I.D.A. Avalancha (AV3 &amp; AV3B) — Zero-LLM Reproducible Benchmark Separating Action Selection, Witness Generation &amp; Exact Compatible-State Enumeration (Kaggle Benchmark Dev Pack)</h1>
+      <p class="article-byline">
+        <strong>Miguel Elías Flores</strong> (Independent researcher, Mexico) ·
+        ORCID: <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">0009-0006-6405-8422</a>
+      </p>
+      <p class="article-identifiers">
+        DOI: <a href="https://doi.org/10.5281/zenodo.25605219" rel="noopener noreferrer">10.5281/zenodo.25605219</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25605218" rel="noopener noreferrer">10.5281/zenodo.25605218</a><br>OpenAIRE Graph ID: <code>od______2659::79e99dc4098852f72a12db04de6432d0</code> (via <code>10.5281/zenodo.25605219</code>)
+      </p>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="00-Paper-Vol-14-Avalancha-Kaggle-Benchmark.pdf">Descargar PDF principal (722.9 KB)</a>
+        
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25605219" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25605219" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254326589" rel="noopener noreferrer">OpenAlex</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-card">
+      <h2>Resumen</h2>
+      <div class="abstract-body">
+        <p>Zero-LLM reproducible benchmark in the V.I.D.A. Open Science Series (Vol. 14) separating optimal action selection, opposite compatible witness generation, and exact compatible-state enumeration over finite bounded-error linear sensor problems (n = 6, 8, 10, 12; |X| &lt;= 4,096). Key verified results: AV3 ceiling (144/144 strict &amp; action; coordinator predictions P1-P3 FALLA); AV3B misleading-advice extension (143/144 action = 99.3% vs 136/144 core vs 95/144 exact counts = 66.0%, a 33.33 pp gap; 0/54 flipped to wrong hints; P1 FALLA, P2 CUMPLE, P3 inconclusive with 47/48 complete trios; AF31ED/6CE71C: 12/12 action vs 0/12 exact counts); AV4 cross-family direct replication (54/54 new action, 53/54 core, 52/54 strict; 18/18 prior controls); and Harbor 0.30.0 / Docker 29.10.2 isolated pipeline (48 public tasks distributed + 192 withheld reserve, 960 serial scored trials across oracle/nop/FrozenA/FrozenB with 0 exceptions; both frozen exhaustive programs hit 48/48 public and 192/192 reserve, establishing a code-enabled ceiling). Includes 4-page illustrated Dual-Layer PDF paper (00-Paper-Vol-14-Avalancha-Kaggle-Benchmark.pdf), 3 summary PNG figures, standard-library offline verifiers (replicar.py, caso72.py, verify.py), and documented Docker build-cache pilot bug &amp; recovery. Strictly sanitized positive-list package: zero personal application forms, keys, sealed envelopes, reserve task files, or VM images. Original work is licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0, see LICENSE) with explicit party exclusions.</p><p><strong>Citation note · Volume 14.</strong> Please cite this version using DOI <a href="https://doi.org/10.5281/zenodo.25605219" rel="noopener noreferrer">10.5281/zenodo.25605219</a>. Reference 9 on page 4 lists the first release of Volume 19 for series context. The Avalancha benchmark uses its own tests. The entry is preserved as published. The files and scientific results are unchanged.</p>
+      </div>
+      <div class="keywords" aria-label="Palabras clave"><span class="kw">VIDA-Open-Science-Series</span><span class="kw">AI-Benchmarks</span><span class="kw">Kaggle-Benchmark</span><span class="kw">state-enumeration</span><span class="kw">Docker</span><span class="kw">Harbor</span><span class="kw">reproducible-research</span></div>
+    </section>
+
+    <section class="section-card">
+      <h2>Cómo citar</h2>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>APA</span>
+          <button type="button" class="btn btn-sm" data-copy-target="apa-text">Copiar APA</button>
+        </div>
+        <p class="apa-box" id="apa-text">Flores, M. E. (2026). V.I.D.A. Avalancha (AV3 &amp; AV3B) — Zero-LLM Reproducible Benchmark Separating Action Selection, Witness Generation &amp; Exact Compatible-State Enumeration (Kaggle Benchmark Dev Pack) (Version 1.0.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25605219</p>
+      </div>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>BibTeX</span>
+          <button type="button" class="btn btn-sm" data-copy-target="bib-text">Copiar BibTeX</button>
+        </div>
+        <pre class="code-box" id="bib-text">@misc{flores2026_vol14avalanchakagglebenc_5219,
+  author       = {Flores, Miguel Elías},
+  title        = {{V.I.D.A. Avalancha (AV3 &amp; AV3B) — Zero-LLM Reproducible Benchmark Separating Action Selection, Witness Generation &amp; Exact Compatible-State Enumeration (Kaggle Benchmark Dev Pack)}},
+  year         = {2026},
+  month        = {12},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25605219},
+  url          = {https://nutmiguelelias-blip.github.io/papers/vol-14-avalancha-kaggle-benchmark/},
+  howpublished = {Zenodo preprint, \url{https://doi.org/10.5281/zenodo.25605219}},
+  keywords     = {VIDA-Open-Science-Series, AI-Benchmarks, Kaggle-Benchmark, state-enumeration, Docker, Harbor, reproducible-research},
+  note         = {Preprint archived on Zenodo (record 25605219). version 1.0.0. OpenAIRE pid: 10.5281/zenodo.25605219. OpenAlex: https://openalex.org/W7254326589.}
+}</pre>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Archivos PDF y verificación de integridad</h2>
+      <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">
+        Copias exactas byte a byte del registro maestro en Zenodo. El hash MD5 coincide con el checksum oficial publicado por Zenodo.
+      </p>
+      <div class="table-wrap">
+        <table class="meta-table">
+          <thead>
+            <tr>
+              <th>Archivo</th>
+              <th>Rol</th>
+              <th>Tamaño</th>
+              <th>MD5 (Zenodo)</th>
+              <th>SHA-256</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="00-Paper-Vol-14-Avalancha-Kaggle-Benchmark.pdf">00-Paper-Vol-14-Avalancha-Kaggle-Benchmark.pdf</a></td><td>Principal (<code>citation_pdf_url</code>)</td><td>722.9 KB</td><td class="hash-cell">b1a93b9c3c2d08b77845be85ede2e9d2</td><td class="hash-cell">8a10b4febf99ee21e6d7684ef389a86159085bcba016d8cb3b4a677c37b06f98</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin:0.85rem 0 0;font-size:0.86rem;color:var(--ink-soft);">
+        <strong>Licencia del registro (Other (Open)):</strong> Licencia abierta específica declarada en el registro maestro de Zenodo; consulta el DOI para ver los términos exactos.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Miguel Elías Flores</strong> · Investigador independiente, México · <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">ORCID 0009-0006-6405-8422</a></p>
+      <p>Esta ficha actúa como espejo estático indexable con metadatos Highwire Press, Dublin Core y Schema.org. El archivo maestro inmutable (datos, código, ZIPs y sumas de verificación) reside en <a href="https://doi.org/10.5281/zenodo.25605219" rel="noopener noreferrer">Zenodo</a>.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+    (function () {
+      var toast = document.getElementById("toast");
+      var timer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(timer);
+        timer = setTimeout(function () { toast.classList.remove("show"); }, 1800);
+      }
+      document.querySelectorAll("[data-copy-target]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var el = document.getElementById(btn.getAttribute("data-copy-target"));
+          if (!el) return;
+          var text = el.textContent || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast("Copiado al portapapeles");
+            }).catch(function () { fallback(text); });
+          } else {
+            fallback(text);
+          }
+        });
+      });
+      function fallback(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); showToast("Copiado al portapapeles"); } catch (e) { showToast("No se pudo copiar"); }
+        document.body.removeChild(ta);
+      }
+    })();
+  </script>
+</body>
+</html>

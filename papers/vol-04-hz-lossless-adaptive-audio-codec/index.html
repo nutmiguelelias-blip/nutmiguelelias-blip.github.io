@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HZ / HZ2 Adaptive Lossless Audio Codec (C11 + CRC-32) — Low-Latency Packetized Lossless Compression, Fuzz Audits &amp; FLOW Audio Engine — Miguel Elías Flores</title>
+  <link rel="canonical" href="https://nutmiguelelias-blip.github.io/papers/vol-04-hz-lossless-adaptive-audio-codec/">
+  <meta name="description" content="VIDA Open Science Series — Volume 04. Lead 4-page Dual-Layer (Child + PhD) visual paper PDF (00-Paper-Vol-04-HZ-Lossless-Adaptive-Audio-Codec.pdf) accompanied by the sanitized, binary-free reproducible source bundle for HZ1 (sealed Python reference), HZ2 (C11 lossless audio...">
+  <meta name="citation_title" content="HZ / HZ2 Adaptive Lossless Audio Codec (C11 + CRC-32) — Low-Latency Packetized Lossless Compression, Fuzz Audits &amp; FLOW Audio Engine">
+  <meta name="citation_author" content="Flores, Miguel Elías">
+  <meta name="citation_author_orcid" content="0009-0006-6405-8422">
+  <meta name="citation_author_institution" content="Independent researcher, Mexico">
+  <meta name="citation_publication_date" content="2026/12/24">
+  <meta name="citation_online_date" content="2026/12/24">
+  <meta name="citation_pdf_url" content="https://nutmiguelelias-blip.github.io/papers/vol-04-hz-lossless-adaptive-audio-codec/00-Paper-Vol-04-HZ-Lossless-Adaptive-Audio-Codec.pdf">
+  <meta name="citation_abstract_html_url" content="https://nutmiguelelias-blip.github.io/papers/vol-04-hz-lossless-adaptive-audio-codec/">
+  <meta name="citation_public_url" content="https://nutmiguelelias-blip.github.io/papers/vol-04-hz-lossless-adaptive-audio-codec/">
+  <meta name="citation_doi" content="10.5281/zenodo.25605264">
+  <meta name="citation_language" content="en">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_keywords" content="VIDA-Open-Science-Series; lossless-audio-codec; HZ2; CRC-32; low-latency-audio; C11; reproducible-research">
+  <meta name="citation_abstract" content="VIDA Open Science Series — Volume 04. Lead 4-page Dual-Layer (Child + PhD) visual paper PDF (00-Paper-Vol-04-HZ-Lossless-Adaptive-Audio-Codec.pdf) accompanied by the sanitized, binary-free reproducible source bundle for HZ1 (sealed Python reference), HZ2 (C11 lossless audio codec with IEEE 802.3 CRC-32 trailer 0xEDB88320), low-latency packetized benchmarks (N=16..4096: -57.03% vs FLAC-8 across 8 WAVs, -64.25% on real music, +27.23% framing overhead vs continuous .hz, 128/128 bit-exact, 0 B over-read), 2,500-file HZ2 fuzz audit (0 silent failures, 0 crashes), MP3-Master M1 (500/500) &amp; M3 Round 1 (30 silent fails caught) / Round 2 (0 silent fails), vintage audio restorer with honest 0/14 exact master SHA-256 recoveries, and the MIT user-space WinMM FLOW Audio Engine. Zero copyrighted/AI audio files and zero compiled binaries are distributed. License: PolyForm Noncommercial 1.0.0 + MITNC-1.0 (Zenodo: other-nc). Citation note · Volume 04. Please cite this version using DOI 10.5281/zenodo.25605264. The original release used Volume 19 as a link to the series. The revised metadata identify the collection by its name and this volume by its own DOI. The files and scientific results are unchanged.">
+  <meta name="DC.title" content="HZ / HZ2 Adaptive Lossless Audio Codec (C11 + CRC-32) — Low-Latency Packetized Lossless Compression, Fuzz Audits &amp; FLOW Audio Engine">
+  <meta name="DC.creator" content="Flores, Miguel Elías">
+  <meta name="DC.date" content="2026-12-24">
+  <meta name="DC.identifier" content="doi:10.5281/zenodo.25605264">
+  <meta name="DC.identifier" content="https://nutmiguelelias-blip.github.io/papers/vol-04-hz-lossless-adaptive-audio-codec/">
+  <meta name="DC.language" content="en">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.publisher" content="Zenodo">
+  <meta name="DC.format" content="application/pdf">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "HZ / HZ2 Adaptive Lossless Audio Codec (C11 + CRC-32) — Low-Latency Packetized Lossless Compression, Fuzz Audits & FLOW Audio Engine",
+  "name": "HZ / HZ2 Adaptive Lossless Audio Codec (C11 + CRC-32) — Low-Latency Packetized Lossless Compression, Fuzz Audits & FLOW Audio Engine",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Miguel Elías Flores",
+      "alternateName": "Flores, Miguel Elías",
+      "identifier": "https://orcid.org/0009-0006-6405-8422",
+      "sameAs": "https://orcid.org/0009-0006-6405-8422",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Independent researcher, Mexico"
+      }
+    }
+  ],
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "en",
+  "description": "VIDA Open Science Series — Volume 04. Lead 4-page Dual-Layer (Child + PhD) visual paper PDF (00-Paper-Vol-04-HZ-Lossless-Adaptive-Audio-Codec.pdf) accompanied by the sanitized, binary-free reproducible source bundle for HZ1 (sealed Python reference), HZ2 (C11 lossless audio codec with IEEE 802.3 CRC-32 trailer 0xEDB88320), low-latency packetized benchmarks (N=16..4096: -57.03% vs FLAC-8 across 8 WAVs, -64.25% on real music, +27.23% framing overhead vs continuous .hz, 128/128 bit-exact, 0 B over-read), 2,500-file HZ2 fuzz audit (0 silent failures, 0 crashes), MP3-Master M1 (500/500) & M3 Round 1 (30 silent fails caught) / Round 2 (0 silent fails), vintage audio restorer with honest 0/14 exact master SHA-256 recoveries, and the MIT user-space WinMM FLOW Audio Engine. Zero copyrighted/AI audio files and zero compiled binaries are distributed. License: PolyForm Noncommercial 1.0.0 + MITNC-1.0 (Zenodo: other-nc). Citation note · Volume 04. Please cite this version using DOI 10.5281/zenodo.25605264. The original release used Volume 19 as a link to the series. The revised metadata identify the collection by its name and this volume by its own DOI. The files and scientific results are unchanged.",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25605264"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "url": "https://nutmiguelelias-blip.github.io/papers/vol-04-hz-lossless-adaptive-audio-codec/",
+  "mainEntityOfPage": "https://nutmiguelelias-blip.github.io/papers/vol-04-hz-lossless-adaptive-audio-codec/",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://nutmiguelelias-blip.github.io/papers/vol-04-hz-lossless-adaptive-audio-codec/00-Paper-Vol-04-HZ-Lossless-Adaptive-Audio-Codec.pdf",
+    "encodingFormat": "application/pdf",
+    "name": "00-Paper-Vol-04-HZ-Lossless-Adaptive-Audio-Codec.pdf",
+    "contentSize": "2773833"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25605264",
+    "https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25605264",
+    "https://openalex.org/W7254269465",
+    "https://zenodo.org/records/25605264"
+  ],
+  "keywords": [
+    "VIDA-Open-Science-Series",
+    "lossless-audio-codec",
+    "HZ2",
+    "CRC-32",
+    "low-latency-audio",
+    "C11",
+    "reproducible-research"
+  ],
+  "version": "1.0.0"
+}
+</script>
+</head>
+<body>
+  <header class="article-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Miga de pan">
+        <a href="../../">← Catálogo de publicaciones (Miguel Elías Flores)</a>
+      </nav>
+      <p class="eyebrow">
+        <span class="badge">Vol. 04</span>
+        <span class="badge badge-license">Other (Non-Commercial)</span>
+        Preprint · 2026-12-24 · Versión <strong>1.0.0</strong>
+      </p>
+      <h1>HZ / HZ2 Adaptive Lossless Audio Codec (C11 + CRC-32) — Low-Latency Packetized Lossless Compression, Fuzz Audits &amp; FLOW Audio Engine</h1>
+      <p class="article-byline">
+        <strong>Miguel Elías Flores</strong> (Independent researcher, Mexico) ·
+        ORCID: <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">0009-0006-6405-8422</a>
+      </p>
+      <p class="article-identifiers">
+        DOI: <a href="https://doi.org/10.5281/zenodo.25605264" rel="noopener noreferrer">10.5281/zenodo.25605264</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25605263" rel="noopener noreferrer">10.5281/zenodo.25605263</a><br>OpenAIRE Graph ID: <code>od______2659::fe8b5ccbf19b43c23a51dbc8259e09b2</code> (via <code>10.5281/zenodo.25605264</code>)
+      </p>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="00-Paper-Vol-04-HZ-Lossless-Adaptive-Audio-Codec.pdf">Descargar PDF principal (2.65 MB)</a>
+        
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25605264" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25605264" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254269465" rel="noopener noreferrer">OpenAlex</a> <a class="btn" href="https://github.com/nutmiguelelias-blip/hz-adaptive-audio" rel="noopener noreferrer">Código en GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-card">
+      <h2>Resumen</h2>
+      <div class="abstract-body">
+        <p>VIDA Open Science Series — Volume 04. Lead 4-page Dual-Layer (Child + PhD) visual paper PDF (00-Paper-Vol-04-HZ-Lossless-Adaptive-Audio-Codec.pdf) accompanied by the sanitized, binary-free reproducible source bundle for HZ1 (sealed Python reference), HZ2 (C11 lossless audio codec with IEEE 802.3 CRC-32 trailer 0xEDB88320), low-latency packetized benchmarks (N=16..4096: -57.03% vs FLAC-8 across 8 WAVs, -64.25% on real music, +27.23% framing overhead vs continuous .hz, 128/128 bit-exact, 0 B over-read), 2,500-file HZ2 fuzz audit (0 silent failures, 0 crashes), MP3-Master M1 (500/500) &amp; M3 Round 1 (30 silent fails caught) / Round 2 (0 silent fails), vintage audio restorer with honest 0/14 exact master SHA-256 recoveries, and the MIT user-space WinMM FLOW Audio Engine. Zero copyrighted/AI audio files and zero compiled binaries are distributed. License: PolyForm Noncommercial 1.0.0 + MITNC-1.0 (Zenodo: other-nc).</p><p><strong>Citation note · Volume 04.</strong> Please cite this version using DOI <a href="https://doi.org/10.5281/zenodo.25605264" rel="noopener noreferrer">10.5281/zenodo.25605264</a>. The original release used Volume 19 as a link to the series. The revised metadata identify the collection by its name and this volume by its own DOI. The files and scientific results are unchanged.</p>
+      </div>
+      <div class="keywords" aria-label="Palabras clave"><span class="kw">VIDA-Open-Science-Series</span><span class="kw">lossless-audio-codec</span><span class="kw">HZ2</span><span class="kw">CRC-32</span><span class="kw">low-latency-audio</span><span class="kw">C11</span><span class="kw">reproducible-research</span></div>
+    </section>
+
+    <section class="section-card">
+      <h2>Cómo citar</h2>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>APA</span>
+          <button type="button" class="btn btn-sm" data-copy-target="apa-text">Copiar APA</button>
+        </div>
+        <p class="apa-box" id="apa-text">Flores, M. E. (2026). HZ / HZ2 Adaptive Lossless Audio Codec (C11 + CRC-32) — Low-Latency Packetized Lossless Compression, Fuzz Audits &amp; FLOW Audio Engine (Version 1.0.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25605264</p>
+      </div>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>BibTeX</span>
+          <button type="button" class="btn btn-sm" data-copy-target="bib-text">Copiar BibTeX</button>
+        </div>
+        <pre class="code-box" id="bib-text">@misc{flores2026_vol04hzlosslessadaptivea_5264,
+  author       = {Flores, Miguel Elías},
+  title        = {{HZ / HZ2 Adaptive Lossless Audio Codec (C11 + CRC-32) — Low-Latency Packetized Lossless Compression, Fuzz Audits &amp; FLOW Audio Engine}},
+  year         = {2026},
+  month        = {12},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25605264},
+  url          = {https://nutmiguelelias-blip.github.io/papers/vol-04-hz-lossless-adaptive-audio-codec/},
+  howpublished = {Zenodo preprint, \url{https://doi.org/10.5281/zenodo.25605264}},
+  keywords     = {VIDA-Open-Science-Series, lossless-audio-codec, HZ2, CRC-32, low-latency-audio, C11, reproducible-research},
+  note         = {Preprint archived on Zenodo (record 25605264). version 1.0.0. OpenAIRE pid: 10.5281/zenodo.25605264. OpenAlex: https://openalex.org/W7254269465.}
+}</pre>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Archivos PDF y verificación de integridad</h2>
+      <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">
+        Copias exactas byte a byte del registro maestro en Zenodo. El hash MD5 coincide con el checksum oficial publicado por Zenodo.
+      </p>
+      <div class="table-wrap">
+        <table class="meta-table">
+          <thead>
+            <tr>
+              <th>Archivo</th>
+              <th>Rol</th>
+              <th>Tamaño</th>
+              <th>MD5 (Zenodo)</th>
+              <th>SHA-256</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="00-Paper-Vol-04-HZ-Lossless-Adaptive-Audio-Codec.pdf">00-Paper-Vol-04-HZ-Lossless-Adaptive-Audio-Codec.pdf</a></td><td>Principal (<code>citation_pdf_url</code>)</td><td>2.65 MB</td><td class="hash-cell">43764b00b74ed9ab2b00046b243ca557</td><td class="hash-cell">23a4d912539f12d0d1b8152c2621779b5a892b7c84b22db4dd7d21c0f55dd007</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin:0.85rem 0 0;font-size:0.86rem;color:var(--ink-soft);">
+        <strong>Licencia del registro (Other (Non-Commercial)):</strong> Licencia abierta no comercial declarada en el registro maestro de Zenodo; consulta el DOI para ver los términos exactos.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Miguel Elías Flores</strong> · Investigador independiente, México · <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">ORCID 0009-0006-6405-8422</a></p>
+      <p>Esta ficha actúa como espejo estático indexable con metadatos Highwire Press, Dublin Core y Schema.org. El archivo maestro inmutable (datos, código, ZIPs y sumas de verificación) reside en <a href="https://doi.org/10.5281/zenodo.25605264" rel="noopener noreferrer">Zenodo</a>.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+    (function () {
+      var toast = document.getElementById("toast");
+      var timer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(timer);
+        timer = setTimeout(function () { toast.classList.remove("show"); }, 1800);
+      }
+      document.querySelectorAll("[data-copy-target]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var el = document.getElementById(btn.getAttribute("data-copy-target"));
+          if (!el) return;
+          var text = el.textContent || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast("Copiado al portapapeles");
+            }).catch(function () { fallback(text); });
+          } else {
+            fallback(text);
+          }
+        });
+      });
+      function fallback(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); showToast("Copiado al portapapeles"); } catch (e) { showToast("No se pudo copiar"); }
+        document.body.removeChild(ta);
+      }
+    })();
+  </script>
+</body>
+</html>

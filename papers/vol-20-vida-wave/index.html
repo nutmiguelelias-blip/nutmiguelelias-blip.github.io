@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VIDA-Wave — Lossless Waveform Codec with a Mirror-Symmetry Self-Test: Freestanding C11 Kernel, Lean 4 Proof of the a = 2c + 1 Criterion &amp; Sealed Preregistration — Miguel Elías Flores</title>
+  <link rel="canonical" href="https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/">
+  <meta name="description" content="Volume 20 · V.I.D.A. Open Science Series EN. VIDA-Wave stores sound and sensor signals without losing a single bit, and watches its own last step while undoing it. It guesses each sample, keeps only the small error of the guess, and passes the result through a mixing step that...">
+  <meta name="citation_title" content="VIDA-Wave — Lossless Waveform Codec with a Mirror-Symmetry Self-Test: Freestanding C11 Kernel, Lean 4 Proof of the a = 2c + 1 Criterion &amp; Sealed Preregistration">
+  <meta name="citation_author" content="Flores, Miguel Elías">
+  <meta name="citation_author_orcid" content="0009-0006-6405-8422">
+  <meta name="citation_author_institution" content="Independent researcher, Mexico">
+  <meta name="citation_publication_date" content="2026/12/25">
+  <meta name="citation_online_date" content="2026/12/25">
+  <meta name="citation_pdf_url" content="https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/00-Paper-Vol-20-VIDA-Wave.pdf">
+  <meta name="citation_abstract_html_url" content="https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/">
+  <meta name="citation_public_url" content="https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/">
+  <meta name="citation_doi" content="10.5281/zenodo.25641513">
+  <meta name="citation_language" content="es">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_keywords" content="VIDA-Open-Science-Series; lossless compression; compresión sin pérdida; Lean 4; formal verification; freestanding C11; built-in self-test; Gray code; Rice coding; 2-adic bijection; preregistration; open science">
+  <meta name="citation_abstract" content="Volume 20 · V.I.D.A. Open Science Series EN. VIDA-Wave stores sound and sensor signals without losing a single bit, and watches its own last step while undoing it. It guesses each sample, keeps only the small error of the guess, and passes the result through a mixing step that can always be undone. What is new. Volume 01 defined the family F(h) = ((a·h + c) mod 2^k) XOR (h &gt;&gt; 1) and proved that a = 2c + 1 is enough for it to be reversible. Here it is proved, in Lean 4 with zero sorry, that for natural a and c the condition is also necessary: F is a bijection for every width k if and only if a = 2c + 1. Volume 01 also proved that a number and its complement then always land at a fixed distance; here that relation becomes a per-frame self-test that needs no reference signal. Evidence. A freestanding C11 kernel (no libc, no dynamic memory, no floating point), six predictions sealed with SHA-256 and graded without moving any threshold (six of six held), 576 configurations rebuilt bit for bit, 256 of 256 canary faults located in each of three fault modes, raw CSV data, and an auditor that recomputes every figure in the text. Limits. A flipped payload bit goes unnoticed in 4 % to 63 % of cases, depending on the signal. The arithmetic syndrome does not see a permanent fault in the unit that computes a·h + c; the canary sees it when only the inverse is affected, but misses a flipped bit when the same unit also computes F. It is not encryption or error correction, and it has not been compared with FLAC. Signals are synthetic and faults are software models. Independent human peer...">
+  <meta name="DC.title" content="VIDA-Wave — Lossless Waveform Codec with a Mirror-Symmetry Self-Test: Freestanding C11 Kernel, Lean 4 Proof of the a = 2c + 1 Criterion &amp; Sealed Preregistration">
+  <meta name="DC.creator" content="Flores, Miguel Elías">
+  <meta name="DC.date" content="2026-12-25">
+  <meta name="DC.identifier" content="doi:10.5281/zenodo.25641513">
+  <meta name="DC.identifier" content="https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/">
+  <meta name="DC.language" content="es">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.publisher" content="Zenodo">
+  <meta name="DC.format" content="application/pdf">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "VIDA-Wave — Lossless Waveform Codec with a Mirror-Symmetry Self-Test: Freestanding C11 Kernel, Lean 4 Proof of the a = 2c + 1 Criterion & Sealed Preregistration",
+  "name": "VIDA-Wave — Lossless Waveform Codec with a Mirror-Symmetry Self-Test: Freestanding C11 Kernel, Lean 4 Proof of the a = 2c + 1 Criterion & Sealed Preregistration",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Miguel Elías Flores",
+      "alternateName": "Flores, Miguel Elías",
+      "identifier": "https://orcid.org/0009-0006-6405-8422",
+      "sameAs": "https://orcid.org/0009-0006-6405-8422",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Independent researcher, Mexico"
+      }
+    }
+  ],
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "inLanguage": "es",
+  "description": "Volume 20 · V.I.D.A. Open Science Series EN. VIDA-Wave stores sound and sensor signals without losing a single bit, and watches its own last step while undoing it. It guesses each sample, keeps only the small error of the guess, and passes the result through a mixing step that can always be undone. What is new. Volume 01 defined the family F(h) = ((a·h + c) mod 2^k) XOR (h >> 1) and proved that a = 2c + 1 is enough for it to be reversible. Here it is proved, in Lean 4 with zero sorry, that for natural a and c the condition is also necessary: F is a bijection for every width k if and only if a = 2c + 1. Volume 01 also proved that a number and its complement then always land at a fixed distance; here that relation becomes a per-frame self-test that needs no reference signal. Evidence. A freestanding C11 kernel (no libc, no dynamic memory, no floating point), six predictions sealed with SHA-256 and graded without moving any threshold (six of six held), 576 configurations rebuilt bit for bit, 256 of 256 canary faults located in each of three fault modes, raw CSV data, and an auditor that recomputes every figure in the text. Limits. A flipped payload bit goes unnoticed in 4 % to 63 % of cases, depending on the signal. The arithmetic syndrome does not see a permanent fault in the unit that computes a·h + c; the canary sees it when only the inverse is affected, but misses a flipped bit when the same unit also computes F. It is not encryption or error correction, and it has not been compared with FLAC. Signals are synthetic and faults are software models. Independent human peer...",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25641513"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "url": "https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/",
+  "mainEntityOfPage": "https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/00-Paper-Vol-20-VIDA-Wave.pdf",
+    "encodingFormat": "application/pdf",
+    "name": "00-Paper-Vol-20-VIDA-Wave.pdf",
+    "contentSize": "264296"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25641513",
+    "https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25641513",
+    "https://openalex.org/W7254776454",
+    "https://zenodo.org/records/25641513"
+  ],
+  "keywords": [
+    "VIDA-Open-Science-Series",
+    "lossless compression",
+    "compresión sin pérdida",
+    "Lean 4",
+    "formal verification",
+    "freestanding C11",
+    "built-in self-test",
+    "Gray code",
+    "Rice coding",
+    "2-adic bijection",
+    "preregistration",
+    "open science"
+  ],
+  "version": "1.0.0"
+}
+</script>
+</head>
+<body>
+  <header class="article-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Miga de pan">
+        <a href="../../">← Catálogo de publicaciones (Miguel Elías Flores)</a>
+      </nav>
+      <p class="eyebrow">
+        <span class="badge">Vol. 20</span>
+        <span class="badge badge-license">CC BY 4.0</span>
+        Preprint · 2026-12-25 · Versión <strong>1.0.0</strong>
+      </p>
+      <h1>VIDA-Wave — Lossless Waveform Codec with a Mirror-Symmetry Self-Test: Freestanding C11 Kernel, Lean 4 Proof of the a = 2c + 1 Criterion &amp; Sealed Preregistration</h1>
+      <p class="article-byline">
+        <strong>Miguel Elías Flores</strong> (Independent researcher, Mexico) ·
+        ORCID: <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">0009-0006-6405-8422</a>
+      </p>
+      <p class="article-identifiers">
+        DOI: <a href="https://doi.org/10.5281/zenodo.25641513" rel="noopener noreferrer">10.5281/zenodo.25641513</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25641512" rel="noopener noreferrer">10.5281/zenodo.25641512</a><br>OpenAIRE Graph ID: <code>od______2659::803fec2df2184ac8d970c8a355bacf44</code> (via <code>10.5281/zenodo.25641513</code>)
+      </p>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="00-Paper-Vol-20-VIDA-Wave.pdf">Descargar PDF principal (258.1 KB)</a>
+        <a class="btn" href="01-Manuscrito-Completo-Vol-20-VIDA-Wave.pdf">Manuscrito completo (PDF) · 603.6 KB</a>
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25641513" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25641513" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254776454" rel="noopener noreferrer">OpenAlex</a> <a class="btn" href="https://github.com/nutmiguelelias-blip/hz-adaptive-audio" rel="noopener noreferrer">Código en GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-card">
+      <h2>Resumen</h2>
+      <div class="abstract-body">
+        <p><strong>Volume 20 · V.I.D.A. Open Science Series</strong></p><p><strong>EN.</strong> VIDA-Wave stores sound and sensor signals without losing a single bit, and watches its own last step while undoing it. It guesses each sample, keeps only the small error of the guess, and passes the result through a mixing step that can always be undone.</p><p><strong>What is new.</strong> Volume 01 defined the family F(h) = ((a·h + c) mod 2^k) XOR (h &gt;&gt; 1) and proved that a = 2c + 1 is enough for it to be reversible. Here it is proved, in Lean 4 with zero sorry, that for natural a and c the condition is also necessary: F is a bijection for every width k if and only if a = 2c + 1. Volume 01 also proved that a number and its complement then always land at a fixed distance; here that relation becomes a per-frame self-test that needs no reference signal.</p><p><strong>Evidence.</strong> A freestanding C11 kernel (no libc, no dynamic memory, no floating point), six predictions sealed with SHA-256 and graded without moving any threshold (six of six held), 576 configurations rebuilt bit for bit, 256 of 256 canary faults located in each of three fault modes, raw CSV data, and an auditor that recomputes every figure in the text.</p><p><strong>Limits.</strong> A flipped payload bit goes unnoticed in 4 % to 63 % of cases, depending on the signal. The arithmetic syndrome does not see a permanent fault in the unit that computes a·h + c; the canary sees it when only the inverse is affected, but misses a flipped bit when the same unit also computes F. It is not encryption or error correction, and it has not been compared with FLAC. Signals are synthetic and faults are software models. Independent human peer review is pending.</p><p><strong>ES.</strong> VIDA-Wave comprime audio y señales de sensores sin perder un solo bit, y vigila su último paso al deshacerlo. El Volumen 01 probó que a = 2c + 1 basta para que la receta F se pueda deshacer; aquí se prueba, en Lean 4, que para a y c naturales también es necesario. Un número y su espejo caen siempre a la misma distancia, y esa relación sirve de alarma sin necesitar una señal conocida. Incluye núcleo C11 freestanding, prerregistro sellado, datos crudos y auditoría de cada cifra. No detecta datos corruptos en la carga útil, no es cifrado y no se ha comparado con FLAC. La revisión por pares humanos independientes está pendiente.</p><p><strong>Files / Archivos.</strong> 00: 4-page paper. 01: full manuscript in Spanish, with a hand-checkable example, tables, errors found and glossary. VOL-20: source code, Lean proofs, data, figures and tests.</p><p><strong>Licences / Licencias.</strong> Code: Apache-2.0. Text, data and figures: CC-BY-4.0. Prepared with the assistance of AI models under the author&#x27;s direction; see the transparency section.</p>
+      </div>
+      <div class="keywords" aria-label="Palabras clave"><span class="kw">VIDA-Open-Science-Series</span><span class="kw">lossless compression</span><span class="kw">compresión sin pérdida</span><span class="kw">Lean 4</span><span class="kw">formal verification</span><span class="kw">freestanding C11</span><span class="kw">built-in self-test</span><span class="kw">Gray code</span><span class="kw">Rice coding</span><span class="kw">2-adic bijection</span><span class="kw">preregistration</span><span class="kw">open science</span></div>
+    </section>
+
+    <section class="section-card">
+      <h2>Cómo citar</h2>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>APA</span>
+          <button type="button" class="btn btn-sm" data-copy-target="apa-text">Copiar APA</button>
+        </div>
+        <p class="apa-box" id="apa-text">Flores, M. E. (2026). VIDA-Wave — Lossless Waveform Codec with a Mirror-Symmetry Self-Test: Freestanding C11 Kernel, Lean 4 Proof of the a = 2c + 1 Criterion &amp; Sealed Preregistration (Version 1.0.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25641513</p>
+      </div>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>BibTeX</span>
+          <button type="button" class="btn btn-sm" data-copy-target="bib-text">Copiar BibTeX</button>
+        </div>
+        <pre class="code-box" id="bib-text">@misc{flores2026_vol20vidawave_1513,
+  author       = {Flores, Miguel Elías},
+  title        = {{VIDA-Wave — Lossless Waveform Codec with a Mirror-Symmetry Self-Test: Freestanding C11 Kernel, Lean 4 Proof of the a = 2c + 1 Criterion &amp; Sealed Preregistration}},
+  year         = {2026},
+  month        = {12},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25641513},
+  url          = {https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/},
+  howpublished = {Zenodo preprint, \url{https://doi.org/10.5281/zenodo.25641513}},
+  keywords     = {VIDA-Open-Science-Series, lossless compression, compresión sin pérdida, Lean 4, formal verification, freestanding C11, built-in self-test, Gray code, Rice coding, 2-adic bijection, preregistration, open science},
+  note         = {Preprint archived on Zenodo (record 25641513). version 1.0.0. OpenAIRE pid: 10.5281/zenodo.25641513. OpenAlex: https://openalex.org/W7254776454.}
+}</pre>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Archivos PDF y verificación de integridad</h2>
+      <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">
+        Copias exactas byte a byte del registro maestro en Zenodo. El hash MD5 coincide con el checksum oficial publicado por Zenodo.
+      </p>
+      <div class="table-wrap">
+        <table class="meta-table">
+          <thead>
+            <tr>
+              <th>Archivo</th>
+              <th>Rol</th>
+              <th>Tamaño</th>
+              <th>MD5 (Zenodo)</th>
+              <th>SHA-256</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="00-Paper-Vol-20-VIDA-Wave.pdf">00-Paper-Vol-20-VIDA-Wave.pdf</a></td><td>Principal (<code>citation_pdf_url</code>)</td><td>258.1 KB</td><td class="hash-cell">be4bbf1792572ab6eccb225dd5cad771</td><td class="hash-cell">ad8367ac7ff7cb8ba32d7050ee058efb7a1dddc996bfc689c4bf24c8f620dc59</td></tr><tr><td><a href="01-Manuscrito-Completo-Vol-20-VIDA-Wave.pdf">01-Manuscrito-Completo-Vol-20-VIDA-Wave.pdf</a></td><td>Secundario</td><td>603.6 KB</td><td class="hash-cell">72c9d4515d4af98d7116192308c16b53</td><td class="hash-cell">87852f714bd85ff199e8156c41cea82032bc09d7837143bf31a0634929016e8f</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin:0.85rem 0 0;font-size:0.86rem;color:var(--ink-soft);">
+        <strong>Licencia del registro (CC BY 4.0):</strong> Creative Commons Attribution 4.0 International — reutilización permitida con atribución.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Miguel Elías Flores</strong> · Investigador independiente, México · <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">ORCID 0009-0006-6405-8422</a></p>
+      <p>Esta ficha actúa como espejo estático indexable con metadatos Highwire Press, Dublin Core y Schema.org. El archivo maestro inmutable (datos, código, ZIPs y sumas de verificación) reside en <a href="https://doi.org/10.5281/zenodo.25641513" rel="noopener noreferrer">Zenodo</a>.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+    (function () {
+      var toast = document.getElementById("toast");
+      var timer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(timer);
+        timer = setTimeout(function () { toast.classList.remove("show"); }, 1800);
+      }
+      document.querySelectorAll("[data-copy-target]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var el = document.getElementById(btn.getAttribute("data-copy-target"));
+          if (!el) return;
+          var text = el.textContent || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast("Copiado al portapapeles");
+            }).catch(function () { fallback(text); });
+          } else {
+            fallback(text);
+          }
+        });
+      });
+      function fallback(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); showToast("Copiado al portapapeles"); } catch (e) { showToast("No se pudo copiar"); }
+        document.body.removeChild(ta);
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VIDA-Turing (sm_75–sm_90) — FWHT-256 + Schur-CD Zero-Byte LLM Quantization, Lean 4 Hadamard Duality Proof &amp; Native C11/CUDA Qwen3.5-4B Engine on 4 GB GTX 1650 — Miguel Elías Flores</title>
+  <link rel="canonical" href="https://nutmiguelelias-blip.github.io/papers/vol-12-vida-turing-sm75/">
+  <meta name="description" content="Volume 12 of the VIDA Open Science Series (Miguel Elías Flores, independent researcher, Mexico). Archives the source code, formal proofs, CUDA kernels, and verified benchmark JSONs of VIDA-Turing v0.5.0/v0.5.1: fitting the 32 text layers of Qwen3.5-4B (8.68 GB BF16) into exactly...">
+  <meta name="citation_title" content="VIDA-Turing (sm_75–sm_90) — FWHT-256 + Schur-CD Zero-Byte LLM Quantization, Lean 4 Hadamard Duality Proof &amp; Native C11/CUDA Qwen3.5-4B Engine on 4 GB GTX 1650">
+  <meta name="citation_author" content="Flores, Miguel Elías">
+  <meta name="citation_author_orcid" content="0009-0006-6405-8422">
+  <meta name="citation_author_institution" content="Independent researcher, Mexico">
+  <meta name="citation_publication_date" content="2026/12/24">
+  <meta name="citation_online_date" content="2026/12/24">
+  <meta name="citation_pdf_url" content="https://nutmiguelelias-blip.github.io/papers/vol-12-vida-turing-sm75/00-Paper-Vol-12-vida-turing-sm75.pdf">
+  <meta name="citation_abstract_html_url" content="https://nutmiguelelias-blip.github.io/papers/vol-12-vida-turing-sm75/">
+  <meta name="citation_public_url" content="https://nutmiguelelias-blip.github.io/papers/vol-12-vida-turing-sm75/">
+  <meta name="citation_doi" content="10.5281/zenodo.25606390">
+  <meta name="citation_language" content="en">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_keywords" content="VIDA-Open-Science-Series; LLM-quantization; CUDA; Turing-sm75; C11; Lean-4; Walsh-Hadamard; formal-verification; reproducible-research">
+  <meta name="citation_abstract" content="Volume 12 of the VIDA Open Science Series (Miguel Elías Flores, independent researcher, Mexico). Archives the source code, formal proofs, CUDA kernels, and verified benchmark JSONs of VIDA-Turing v0.5.0/v0.5.1: fitting the 32 text layers of Qwen3.5-4B (8.68 GB BF16) into exactly 1,774,961,776 bytes (1.6531 GiB, 3.3763 bpw text / 3.2207 bpw layers) and running inference natively on a 4 GB NVIDIA GeForce GTX 1650 (TU117, 50 W, sm_75) in pure C11 + Win32 mmap + CUDA Graphs (zero Python/PyTorch/cuBLAS at runtime). Across 3 benchmark runs (original + repeat + clean clang rebuild), decode reached 36.32-36.71 tok/s at 1,806 MiB allocated VRAM (1,470 MiB free), 1.353-1.548 s warm load, 16/16 exact BPE tokenization, mean last-logit cosine 0.999997, and 4/4 argmax parity. Zero-byte quantization progression on TEST-A (prompt-averaged PPL, BF16 ref 39.3609): RTN 174.6203 -&gt; v1 85.6289 -&gt; v3 FWHT_256+E2b 49.2071 -&gt; v4 ANTIVIDA-B256 44.5155 -&gt; v4.1 Schur-CD 41.2135 (C11: 41.2050; 81.2% of v3-&gt;BF16 gap closed; KL 0.07681; 100% Top-1). Held-out 16 passages: 9.6968 vs. 9.0068 BF16 (71.2% gap closed). Includes 13/13 sm_75 kernels verified 0 stack frame / 0 register spills (ptxas 12.9.86), 36/36 multi-arch zero-spill builds (sm_75/86/89/90), and Lean 4.36.0 proof antivida_hadamard_duality.lean (22 theorems, live verified in 2.8 s, 0 sorryAx, standard axioms only). Honest limits preserved: lossy quantization (never MSE=0/KL=0; token-weighted TEST-A PPL 47.6542), diagonal AW-E2b gave only +2.00% (+1.996%) post-FWHT_256 vs. ANTIVIDA-B256 +54.91% geomean MSE_Y reduction (7/7 B256 dual paradox...">
+  <meta name="DC.title" content="VIDA-Turing (sm_75–sm_90) — FWHT-256 + Schur-CD Zero-Byte LLM Quantization, Lean 4 Hadamard Duality Proof &amp; Native C11/CUDA Qwen3.5-4B Engine on 4 GB GTX 1650">
+  <meta name="DC.creator" content="Flores, Miguel Elías">
+  <meta name="DC.date" content="2026-12-24">
+  <meta name="DC.identifier" content="doi:10.5281/zenodo.25606390">
+  <meta name="DC.identifier" content="https://nutmiguelelias-blip.github.io/papers/vol-12-vida-turing-sm75/">
+  <meta name="DC.language" content="en">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.publisher" content="Zenodo">
+  <meta name="DC.format" content="application/pdf">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "VIDA-Turing (sm_75–sm_90) — FWHT-256 + Schur-CD Zero-Byte LLM Quantization, Lean 4 Hadamard Duality Proof & Native C11/CUDA Qwen3.5-4B Engine on 4 GB GTX 1650",
+  "name": "VIDA-Turing (sm_75–sm_90) — FWHT-256 + Schur-CD Zero-Byte LLM Quantization, Lean 4 Hadamard Duality Proof & Native C11/CUDA Qwen3.5-4B Engine on 4 GB GTX 1650",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Miguel Elías Flores",
+      "alternateName": "Flores, Miguel Elías",
+      "identifier": "https://orcid.org/0009-0006-6405-8422",
+      "sameAs": "https://orcid.org/0009-0006-6405-8422",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Independent researcher, Mexico"
+      }
+    }
+  ],
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "en",
+  "description": "Volume 12 of the VIDA Open Science Series (Miguel Elías Flores, independent researcher, Mexico). Archives the source code, formal proofs, CUDA kernels, and verified benchmark JSONs of VIDA-Turing v0.5.0/v0.5.1: fitting the 32 text layers of Qwen3.5-4B (8.68 GB BF16) into exactly 1,774,961,776 bytes (1.6531 GiB, 3.3763 bpw text / 3.2207 bpw layers) and running inference natively on a 4 GB NVIDIA GeForce GTX 1650 (TU117, 50 W, sm_75) in pure C11 + Win32 mmap + CUDA Graphs (zero Python/PyTorch/cuBLAS at runtime). Across 3 benchmark runs (original + repeat + clean clang rebuild), decode reached 36.32-36.71 tok/s at 1,806 MiB allocated VRAM (1,470 MiB free), 1.353-1.548 s warm load, 16/16 exact BPE tokenization, mean last-logit cosine 0.999997, and 4/4 argmax parity. Zero-byte quantization progression on TEST-A (prompt-averaged PPL, BF16 ref 39.3609): RTN 174.6203 -> v1 85.6289 -> v3 FWHT_256+E2b 49.2071 -> v4 ANTIVIDA-B256 44.5155 -> v4.1 Schur-CD 41.2135 (C11: 41.2050; 81.2% of v3->BF16 gap closed; KL 0.07681; 100% Top-1). Held-out 16 passages: 9.6968 vs. 9.0068 BF16 (71.2% gap closed). Includes 13/13 sm_75 kernels verified 0 stack frame / 0 register spills (ptxas 12.9.86), 36/36 multi-arch zero-spill builds (sm_75/86/89/90), and Lean 4.36.0 proof antivida_hadamard_duality.lean (22 theorems, live verified in 2.8 s, 0 sorryAx, standard axioms only). Honest limits preserved: lossy quantization (never MSE=0/KL=0; token-weighted TEST-A PPL 47.6542), diagonal AW-E2b gave only +2.00% (+1.996%) post-FWHT_256 vs. ANTIVIDA-B256 +54.91% geomean MSE_Y reduction (7/7 B256 dual paradox...",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25606390"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "url": "https://nutmiguelelias-blip.github.io/papers/vol-12-vida-turing-sm75/",
+  "mainEntityOfPage": "https://nutmiguelelias-blip.github.io/papers/vol-12-vida-turing-sm75/",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://nutmiguelelias-blip.github.io/papers/vol-12-vida-turing-sm75/00-Paper-Vol-12-vida-turing-sm75.pdf",
+    "encodingFormat": "application/pdf",
+    "name": "00-Paper-Vol-12-vida-turing-sm75.pdf",
+    "contentSize": "661749"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25606390",
+    "https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25606390",
+    "https://openalex.org/W7254267909",
+    "https://zenodo.org/records/25606390"
+  ],
+  "keywords": [
+    "VIDA-Open-Science-Series",
+    "LLM-quantization",
+    "CUDA",
+    "Turing-sm75",
+    "C11",
+    "Lean-4",
+    "Walsh-Hadamard",
+    "formal-verification",
+    "reproducible-research"
+  ],
+  "version": "0.5.1"
+}
+</script>
+</head>
+<body>
+  <header class="article-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Miga de pan">
+        <a href="../../">← Catálogo de publicaciones (Miguel Elías Flores)</a>
+      </nav>
+      <p class="eyebrow">
+        <span class="badge">Vol. 12</span>
+        <span class="badge badge-license">Other (Open)</span>
+        Preprint · 2026-12-24 · Versión <strong>0.5.1</strong>
+      </p>
+      <h1>VIDA-Turing (sm_75–sm_90) — FWHT-256 + Schur-CD Zero-Byte LLM Quantization, Lean 4 Hadamard Duality Proof &amp; Native C11/CUDA Qwen3.5-4B Engine on 4 GB GTX 1650</h1>
+      <p class="article-byline">
+        <strong>Miguel Elías Flores</strong> (Independent researcher, Mexico) ·
+        ORCID: <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">0009-0006-6405-8422</a>
+      </p>
+      <p class="article-identifiers">
+        DOI: <a href="https://doi.org/10.5281/zenodo.25606390" rel="noopener noreferrer">10.5281/zenodo.25606390</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25606389" rel="noopener noreferrer">10.5281/zenodo.25606389</a><br>OpenAIRE Graph ID: <code>od______2659::62bda224425e3de882c6f0c864f17d4e</code> (via <code>10.5281/zenodo.25606390</code>)
+      </p>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="00-Paper-Vol-12-vida-turing-sm75.pdf">Descargar PDF principal (646.2 KB)</a>
+        
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25606390" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25606390" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254267909" rel="noopener noreferrer">OpenAlex</a> <a class="btn" href="https://github.com/nutmiguelelias-blip/vida-turing-sm75" rel="noopener noreferrer">Código en GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-card">
+      <h2>Resumen</h2>
+      <div class="abstract-body">
+        <p>Volume 12 of the VIDA Open Science Series (Miguel Elías Flores, independent researcher, Mexico). Archives the source code, formal proofs, CUDA kernels, and verified benchmark JSONs of VIDA-Turing v0.5.0/v0.5.1: fitting the 32 text layers of Qwen3.5-4B (8.68 GB BF16) into exactly 1,774,961,776 bytes (1.6531 GiB, 3.3763 bpw text / 3.2207 bpw layers) and running inference natively on a 4 GB NVIDIA GeForce GTX 1650 (TU117, 50 W, sm_75) in pure C11 + Win32 mmap + CUDA Graphs (zero Python/PyTorch/cuBLAS at runtime). Across 3 benchmark runs (original + repeat + clean clang rebuild), decode reached 36.32-36.71 tok/s at 1,806 MiB allocated VRAM (1,470 MiB free), 1.353-1.548 s warm load, 16/16 exact BPE tokenization, mean last-logit cosine 0.999997, and 4/4 argmax parity. Zero-byte quantization progression on TEST-A (prompt-averaged PPL, BF16 ref 39.3609): RTN 174.6203 -&gt; v1 85.6289 -&gt; v3 FWHT_256+E2b 49.2071 -&gt; v4 ANTIVIDA-B256 44.5155 -&gt; v4.1 Schur-CD 41.2135 (C11: 41.2050; 81.2% of v3-&gt;BF16 gap closed; KL 0.07681; 100% Top-1). Held-out 16 passages: 9.6968 vs. 9.0068 BF16 (71.2% gap closed). Includes 13/13 sm_75 kernels verified 0 stack frame / 0 register spills (ptxas 12.9.86), 36/36 multi-arch zero-spill builds (sm_75/86/89/90), and Lean 4.36.0 proof antivida_hadamard_duality.lean (22 theorems, live verified in 2.8 s, 0 sorryAx, standard axioms only). Honest limits preserved: lossy quantization (never MSE=0/KL=0; token-weighted TEST-A PPL 47.6542), diagonal AW-E2b gave only +2.00% (+1.996%) post-FWHT_256 vs. ANTIVIDA-B256 +54.91% geomean MSE_Y reduction (7/7 B256 dual paradox; 6/7 full). Heavy weights (.vidac/.pt/.vidatok) and binaries (.exe/.cubin/.ptx) are excluded. Original code licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0; prior Apache-2.0 text preserved in LICENSE-Apache-2.0-previous.txt).</p><p><strong>Citation note · Volume 12.</strong> Please cite this version using DOI <a href="https://doi.org/10.5281/zenodo.25606390" rel="noopener noreferrer">10.5281/zenodo.25606390</a>. The original release used Volume 19 as a link to the series. The revised metadata identify the collection by its name and this volume by its own DOI. The files and scientific results are unchanged.</p>
+      </div>
+      <div class="keywords" aria-label="Palabras clave"><span class="kw">VIDA-Open-Science-Series</span><span class="kw">LLM-quantization</span><span class="kw">CUDA</span><span class="kw">Turing-sm75</span><span class="kw">C11</span><span class="kw">Lean-4</span><span class="kw">Walsh-Hadamard</span><span class="kw">formal-verification</span><span class="kw">reproducible-research</span></div>
+    </section>
+
+    <section class="section-card">
+      <h2>Cómo citar</h2>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>APA</span>
+          <button type="button" class="btn btn-sm" data-copy-target="apa-text">Copiar APA</button>
+        </div>
+        <p class="apa-box" id="apa-text">Flores, M. E. (2026). VIDA-Turing (sm_75–sm_90) — FWHT-256 + Schur-CD Zero-Byte LLM Quantization, Lean 4 Hadamard Duality Proof &amp; Native C11/CUDA Qwen3.5-4B Engine on 4 GB GTX 1650 (Version 0.5.1) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25606390</p>
+      </div>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>BibTeX</span>
+          <button type="button" class="btn btn-sm" data-copy-target="bib-text">Copiar BibTeX</button>
+        </div>
+        <pre class="code-box" id="bib-text">@misc{flores2026_vol12vidaturingsm75_6390,
+  author       = {Flores, Miguel Elías},
+  title        = {{VIDA-Turing (sm_75–sm_90) — FWHT-256 + Schur-CD Zero-Byte LLM Quantization, Lean 4 Hadamard Duality Proof &amp; Native C11/CUDA Qwen3.5-4B Engine on 4 GB GTX 1650}},
+  year         = {2026},
+  month        = {12},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25606390},
+  url          = {https://nutmiguelelias-blip.github.io/papers/vol-12-vida-turing-sm75/},
+  howpublished = {Zenodo preprint, \url{https://doi.org/10.5281/zenodo.25606390}},
+  keywords     = {VIDA-Open-Science-Series, LLM-quantization, CUDA, Turing-sm75, C11, Lean-4, Walsh-Hadamard, formal-verification, reproducible-research},
+  note         = {Preprint archived on Zenodo (record 25606390). version 0.5.1. OpenAIRE pid: 10.5281/zenodo.25606390. OpenAlex: https://openalex.org/W7254267909.}
+}</pre>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Archivos PDF y verificación de integridad</h2>
+      <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">
+        Copias exactas byte a byte del registro maestro en Zenodo. El hash MD5 coincide con el checksum oficial publicado por Zenodo.
+      </p>
+      <div class="table-wrap">
+        <table class="meta-table">
+          <thead>
+            <tr>
+              <th>Archivo</th>
+              <th>Rol</th>
+              <th>Tamaño</th>
+              <th>MD5 (Zenodo)</th>
+              <th>SHA-256</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="00-Paper-Vol-12-vida-turing-sm75.pdf">00-Paper-Vol-12-vida-turing-sm75.pdf</a></td><td>Principal (<code>citation_pdf_url</code>)</td><td>646.2 KB</td><td class="hash-cell">2a63f34aeafec7f2c541a531f290f4dc</td><td class="hash-cell">1745417dbe692e91de9bbdc75789225a6c976ae05be2181e89d40d1a6ac2fed9</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin:0.85rem 0 0;font-size:0.86rem;color:var(--ink-soft);">
+        <strong>Licencia del registro (Other (Open)):</strong> Licencia abierta específica declarada en el registro maestro de Zenodo; consulta el DOI para ver los términos exactos.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Miguel Elías Flores</strong> · Investigador independiente, México · <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">ORCID 0009-0006-6405-8422</a></p>
+      <p>Esta ficha actúa como espejo estático indexable con metadatos Highwire Press, Dublin Core y Schema.org. El archivo maestro inmutable (datos, código, ZIPs y sumas de verificación) reside en <a href="https://doi.org/10.5281/zenodo.25606390" rel="noopener noreferrer">Zenodo</a>.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+    (function () {
+      var toast = document.getElementById("toast");
+      var timer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(timer);
+        timer = setTimeout(function () { toast.classList.remove("show"); }, 1800);
+      }
+      document.querySelectorAll("[data-copy-target]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var el = document.getElementById(btn.getAttribute("data-copy-target"));
+          if (!el) return;
+          var text = el.textContent || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast("Copiado al portapapeles");
+            }).catch(function () { fallback(text); });
+          } else {
+            fallback(text);
+          }
+        });
+      });
+      function fallback(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); showToast("Copiado al portapapeles"); } catch (e) { showToast("No se pudo copiar"); }
+        document.body.removeChild(ta);
+      }
+    })();
+  </script>
+</body>
+</html>

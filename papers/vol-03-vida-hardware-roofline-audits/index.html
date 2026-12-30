@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blind Hardware Roofline &amp; Confounding Telemetry Audits — CPU (i5-9300H), GPU (GTX 1650 50 W Cap), DDR4-2667 RAM &amp; Minimal Linux PCI Probe — Miguel Elías Flores</title>
+  <link rel="canonical" href="https://nutmiguelelias-blip.github.io/papers/vol-03-vida-hardware-roofline-audits/">
+  <meta name="description" content="V.I.D.A. Open Science Series — Volume 03 (Track B standalone dataset, INV-12 &amp; INV-13, v1.0.0). Three SHA-256 pre-registered blind hardware roofline and confounding telemetry audits conducted on an ASUS ROG Strix G531GT laptop (Intel Core i5-9300H, NVIDIA GeForce GTX 1650 50 W...">
+  <meta name="citation_title" content="Blind Hardware Roofline &amp; Confounding Telemetry Audits — CPU (i5-9300H), GPU (GTX 1650 50 W Cap), DDR4-2667 RAM &amp; Minimal Linux PCI Probe">
+  <meta name="citation_author" content="Flores, Miguel Elías">
+  <meta name="citation_author_orcid" content="0009-0006-6405-8422">
+  <meta name="citation_author_institution" content="Independent researcher, Mexico">
+  <meta name="citation_publication_date" content="2026/12/24">
+  <meta name="citation_online_date" content="2026/12/24">
+  <meta name="citation_pdf_url" content="https://nutmiguelelias-blip.github.io/papers/vol-03-vida-hardware-roofline-audits/00-Paper-Vol-03-vida-hardware-roofline-audits.pdf">
+  <meta name="citation_abstract_html_url" content="https://nutmiguelelias-blip.github.io/papers/vol-03-vida-hardware-roofline-audits/">
+  <meta name="citation_public_url" content="https://nutmiguelelias-blip.github.io/papers/vol-03-vida-hardware-roofline-audits/">
+  <meta name="citation_doi" content="10.5281/zenodo.25607872">
+  <meta name="citation_language" content="en">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_keywords" content="VIDA-Open-Science-Series; hardware-roofline; confounding-audit; GTX-1650; blind-protocols; reproducible-research">
+  <meta name="citation_abstract" content="V.I.D.A. Open Science Series — Volume 03 (Track B standalone dataset, INV-12 &amp; INV-13, v1.0.0). Three SHA-256 pre-registered blind hardware roofline and confounding telemetry audits conducted on an ASUS ROG Strix G531GT laptop (Intel Core i5-9300H, NVIDIA GeForce GTX 1650 50 W, 16 GiB mixed DDR4-2667 RAM), plus a minimal read-only Linux PCI GPU probe kit (retografica.c, GPL-2.0; leer-msr.py). GPU (GTX 1650 50 W): SW Power Cap active in 44/44 (Run A) &amp; 18/18 (Run B) loaded samples; DRAM copy = 110.74 GB/s (86.49% of 128.03 GB/s); NVML counter frozen at 0.0 s (97.78 pp bug); host CPU steals 8.05% wall time. Preserved failures: H1 &amp; H2 FALLA. CPU (i5-9300H): 94.23% of load variance came from background neighbors (logical thread 2 avg 45.14%); real thermal ceiling ~37.5–40.2 W vs 45 W TDP; Windows ACPI blind on 102/102 samples. Preserved failures: H2 &amp; H4 FALLA. RAM (DDR4-2667): Free-RAM fallacy exposed (R² = 0.019; dur_neto_ms predicts latency r = +0.917, p &lt; 0.0001); single-thread memcpy median 7.15 GiB/s (17.99% nominal; 36–54% bus w/ R+W/RFO); SPD tRFC asymmetry +57.17%; CPU-Z BCLK hypervisor artifact verified. Preserved failure: H2 FALLA. Linux PCI probe (INV-12): Read-only kernel module blocked by UEFI Secure Boot (uncompiled/untested past lock; no .ko bundled). Sanitization: Active user process names, PIDs, event timestamps, user directory paths, private USB folder names, and hardware serial/DMI UUID strings are redacted; PARA-CLAUDE.md, sealed envelope folders, and binaries are excluded. License: MITNC-1.0 (Zenodo: other-open); retografica.c is GPL-2.0. Citation note ·...">
+  <meta name="DC.title" content="Blind Hardware Roofline &amp; Confounding Telemetry Audits — CPU (i5-9300H), GPU (GTX 1650 50 W Cap), DDR4-2667 RAM &amp; Minimal Linux PCI Probe">
+  <meta name="DC.creator" content="Flores, Miguel Elías">
+  <meta name="DC.date" content="2026-12-24">
+  <meta name="DC.identifier" content="doi:10.5281/zenodo.25607872">
+  <meta name="DC.identifier" content="https://nutmiguelelias-blip.github.io/papers/vol-03-vida-hardware-roofline-audits/">
+  <meta name="DC.language" content="en">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.publisher" content="Zenodo">
+  <meta name="DC.format" content="application/pdf">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Blind Hardware Roofline & Confounding Telemetry Audits — CPU (i5-9300H), GPU (GTX 1650 50 W Cap), DDR4-2667 RAM & Minimal Linux PCI Probe",
+  "name": "Blind Hardware Roofline & Confounding Telemetry Audits — CPU (i5-9300H), GPU (GTX 1650 50 W Cap), DDR4-2667 RAM & Minimal Linux PCI Probe",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Miguel Elías Flores",
+      "alternateName": "Flores, Miguel Elías",
+      "identifier": "https://orcid.org/0009-0006-6405-8422",
+      "sameAs": "https://orcid.org/0009-0006-6405-8422",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Independent researcher, Mexico"
+      }
+    }
+  ],
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "en",
+  "description": "V.I.D.A. Open Science Series — Volume 03 (Track B standalone dataset, INV-12 & INV-13, v1.0.0). Three SHA-256 pre-registered blind hardware roofline and confounding telemetry audits conducted on an ASUS ROG Strix G531GT laptop (Intel Core i5-9300H, NVIDIA GeForce GTX 1650 50 W, 16 GiB mixed DDR4-2667 RAM), plus a minimal read-only Linux PCI GPU probe kit (retografica.c, GPL-2.0; leer-msr.py). GPU (GTX 1650 50 W): SW Power Cap active in 44/44 (Run A) & 18/18 (Run B) loaded samples; DRAM copy = 110.74 GB/s (86.49% of 128.03 GB/s); NVML counter frozen at 0.0 s (97.78 pp bug); host CPU steals 8.05% wall time. Preserved failures: H1 & H2 FALLA. CPU (i5-9300H): 94.23% of load variance came from background neighbors (logical thread 2 avg 45.14%); real thermal ceiling ~37.5–40.2 W vs 45 W TDP; Windows ACPI blind on 102/102 samples. Preserved failures: H2 & H4 FALLA. RAM (DDR4-2667): Free-RAM fallacy exposed (R² = 0.019; dur_neto_ms predicts latency r = +0.917, p < 0.0001); single-thread memcpy median 7.15 GiB/s (17.99% nominal; 36–54% bus w/ R+W/RFO); SPD tRFC asymmetry +57.17%; CPU-Z BCLK hypervisor artifact verified. Preserved failure: H2 FALLA. Linux PCI probe (INV-12): Read-only kernel module blocked by UEFI Secure Boot (uncompiled/untested past lock; no .ko bundled). Sanitization: Active user process names, PIDs, event timestamps, user directory paths, private USB folder names, and hardware serial/DMI UUID strings are redacted; PARA-CLAUDE.md, sealed envelope folders, and binaries are excluded. License: MITNC-1.0 (Zenodo: other-open); retografica.c is GPL-2.0. Citation note ·...",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25607872"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "url": "https://zenodo.org/"
+  },
+  "isAccessibleForFree": true,
+  "url": "https://nutmiguelelias-blip.github.io/papers/vol-03-vida-hardware-roofline-audits/",
+  "mainEntityOfPage": "https://nutmiguelelias-blip.github.io/papers/vol-03-vida-hardware-roofline-audits/",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://nutmiguelelias-blip.github.io/papers/vol-03-vida-hardware-roofline-audits/00-Paper-Vol-03-vida-hardware-roofline-audits.pdf",
+    "encodingFormat": "application/pdf",
+    "name": "00-Paper-Vol-03-vida-hardware-roofline-audits.pdf",
+    "contentSize": "2683212"
+  },
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25607872",
+    "https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25607872",
+    "https://openalex.org/W7254247265",
+    "https://zenodo.org/records/25607872"
+  ],
+  "keywords": [
+    "VIDA-Open-Science-Series",
+    "hardware-roofline",
+    "confounding-audit",
+    "GTX-1650",
+    "blind-protocols",
+    "reproducible-research"
+  ],
+  "version": "1.0.0"
+}
+</script>
+</head>
+<body>
+  <header class="article-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Miga de pan">
+        <a href="../../">← Catálogo de publicaciones (Miguel Elías Flores)</a>
+      </nav>
+      <p class="eyebrow">
+        <span class="badge">Vol. 03</span>
+        <span class="badge badge-license">Other (Open)</span>
+        Preprint · 2026-12-24 · Versión <strong>1.0.0</strong>
+      </p>
+      <h1>Blind Hardware Roofline &amp; Confounding Telemetry Audits — CPU (i5-9300H), GPU (GTX 1650 50 W Cap), DDR4-2667 RAM &amp; Minimal Linux PCI Probe</h1>
+      <p class="article-byline">
+        <strong>Miguel Elías Flores</strong> (Independent researcher, Mexico) ·
+        ORCID: <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">0009-0006-6405-8422</a>
+      </p>
+      <p class="article-identifiers">
+        DOI: <a href="https://doi.org/10.5281/zenodo.25607872" rel="noopener noreferrer">10.5281/zenodo.25607872</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25607871" rel="noopener noreferrer">10.5281/zenodo.25607871</a><br>OpenAIRE Graph ID: <code>od______2659::e79111c037198f1011218d10b77cabd2</code> (via <code>10.5281/zenodo.25607872</code>)
+      </p>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="00-Paper-Vol-03-vida-hardware-roofline-audits.pdf">Descargar PDF principal (2.56 MB)</a>
+        
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25607872" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25607872" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254247265" rel="noopener noreferrer">OpenAlex</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-card">
+      <h2>Resumen</h2>
+      <div class="abstract-body">
+        <p><strong>V.I.D.A. Open Science Series — Volume 03 (Track B standalone dataset, INV-12 &amp; INV-13, v1.0.0).</strong></p><p>Three SHA-256 pre-registered blind hardware roofline and confounding telemetry audits conducted on an ASUS ROG Strix G531GT laptop (Intel Core i5-9300H, NVIDIA GeForce GTX 1650 50 W, 16 GiB mixed DDR4-2667 RAM), plus a minimal read-only Linux PCI GPU probe kit (<code>retografica.c</code>, GPL-2.0; <code>leer-msr.py</code>).</p><ul><li><strong>GPU (GTX 1650 50 W):</strong> SW Power Cap active in 44/44 (Run A) &amp; 18/18 (Run B) loaded samples; DRAM copy = 110.74 GB/s (86.49% of 128.03 GB/s); NVML counter frozen at 0.0 s (97.78 pp bug); host CPU steals 8.05% wall time. <em>Preserved failures: H1 &amp; H2 FALLA.</em></li><li><strong>CPU (i5-9300H):</strong> 94.23% of load variance came from background neighbors (logical thread 2 avg 45.14%); real thermal ceiling ~37.5–40.2 W vs 45 W TDP; Windows ACPI blind on 102/102 samples. <em>Preserved failures: H2 &amp; H4 FALLA.</em></li><li><strong>RAM (DDR4-2667):</strong> Free-RAM fallacy exposed (R² = 0.019; <code>dur_neto_ms</code> predicts latency r = +0.917, p &lt; 0.0001); single-thread memcpy median 7.15 GiB/s (17.99% nominal; 36–54% bus w/ R+W/RFO); SPD tRFC asymmetry +57.17%; CPU-Z BCLK hypervisor artifact verified. <em>Preserved failure: H2 FALLA.</em></li><li><strong>Linux PCI probe (INV-12):</strong> Read-only kernel module blocked by UEFI Secure Boot (uncompiled/untested past lock; no .ko bundled).</li></ul><p><strong>Sanitization:</strong> Active user process names, PIDs, event timestamps, user directory paths, private USB folder names, and hardware serial/DMI UUID strings are redacted; <code>PARA-CLAUDE.md</code>, sealed envelope folders, and binaries are excluded. License: MITNC-1.0 (Zenodo: <code>other-open</code>); <code>retografica.c</code> is GPL-2.0.</p><p><strong>Citation note · Volume 03.</strong> Please cite this version using DOI <a href="https://doi.org/10.5281/zenodo.25607872" rel="noopener noreferrer">10.5281/zenodo.25607872</a>. The original release used Volume 19 as a link to the series. The revised metadata identify the collection by its name and this volume by its own DOI. The files and scientific results are unchanged.</p>
+      </div>
+      <div class="keywords" aria-label="Palabras clave"><span class="kw">VIDA-Open-Science-Series</span><span class="kw">hardware-roofline</span><span class="kw">confounding-audit</span><span class="kw">GTX-1650</span><span class="kw">blind-protocols</span><span class="kw">reproducible-research</span></div>
+    </section>
+
+    <section class="section-card">
+      <h2>Cómo citar</h2>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>APA</span>
+          <button type="button" class="btn btn-sm" data-copy-target="apa-text">Copiar APA</button>
+        </div>
+        <p class="apa-box" id="apa-text">Flores, M. E. (2026). Blind Hardware Roofline &amp; Confounding Telemetry Audits — CPU (i5-9300H), GPU (GTX 1650 50 W Cap), DDR4-2667 RAM &amp; Minimal Linux PCI Probe (Version 1.0.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25607872</p>
+      </div>
+      <div class="cite-block">
+        <div class="cite-label-row">
+          <span>BibTeX</span>
+          <button type="button" class="btn btn-sm" data-copy-target="bib-text">Copiar BibTeX</button>
+        </div>
+        <pre class="code-box" id="bib-text">@misc{flores2026_vol03vidahardwarerooflin_7872,
+  author       = {Flores, Miguel Elías},
+  title        = {{Blind Hardware Roofline &amp; Confounding Telemetry Audits — CPU (i5-9300H), GPU (GTX 1650 50 W Cap), DDR4-2667 RAM &amp; Minimal Linux PCI Probe}},
+  year         = {2026},
+  month        = {12},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25607872},
+  url          = {https://nutmiguelelias-blip.github.io/papers/vol-03-vida-hardware-roofline-audits/},
+  howpublished = {Zenodo preprint, \url{https://doi.org/10.5281/zenodo.25607872}},
+  keywords     = {VIDA-Open-Science-Series, hardware-roofline, confounding-audit, GTX-1650, blind-protocols, reproducible-research},
+  note         = {Preprint archived on Zenodo (record 25607872). version 1.0.0. OpenAIRE pid: 10.5281/zenodo.25607872. OpenAlex: https://openalex.org/W7254247265.}
+}</pre>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>Archivos PDF y verificación de integridad</h2>
+      <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">
+        Copias exactas byte a byte del registro maestro en Zenodo. El hash MD5 coincide con el checksum oficial publicado por Zenodo.
+      </p>
+      <div class="table-wrap">
+        <table class="meta-table">
+          <thead>
+            <tr>
+              <th>Archivo</th>
+              <th>Rol</th>
+              <th>Tamaño</th>
+              <th>MD5 (Zenodo)</th>
+              <th>SHA-256</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="00-Paper-Vol-03-vida-hardware-roofline-audits.pdf">00-Paper-Vol-03-vida-hardware-roofline-audits.pdf</a></td><td>Principal (<code>citation_pdf_url</code>)</td><td>2.56 MB</td><td class="hash-cell">35b24bc2679b966811536aaa5cdf61fd</td><td class="hash-cell">5905f9d62f0a2a85f59cbaac5fd3b0d4b15184b8e909336745bff338ab904ce2</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin:0.85rem 0 0;font-size:0.86rem;color:var(--ink-soft);">
+        <strong>Licencia del registro (Other (Open)):</strong> Licencia abierta específica declarada en el registro maestro de Zenodo; consulta el DOI para ver los términos exactos.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Miguel Elías Flores</strong> · Investigador independiente, México · <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">ORCID 0009-0006-6405-8422</a></p>
+      <p>Esta ficha actúa como espejo estático indexable con metadatos Highwire Press, Dublin Core y Schema.org. El archivo maestro inmutable (datos, código, ZIPs y sumas de verificación) reside en <a href="https://doi.org/10.5281/zenodo.25607872" rel="noopener noreferrer">Zenodo</a>.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>
+    (function () {
+      var toast = document.getElementById("toast");
+      var timer;
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(timer);
+        timer = setTimeout(function () { toast.classList.remove("show"); }, 1800);
+      }
+      document.querySelectorAll("[data-copy-target]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var el = document.getElementById(btn.getAttribute("data-copy-target"));
+          if (!el) return;
+          var text = el.textContent || "";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast("Copiado al portapapeles");
+            }).catch(function () { fallback(text); });
+          } else {
+            fallback(text);
+          }
+        });
+      });
+      function fallback(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); showToast("Copiado al portapapeles"); } catch (e) { showToast("No se pudo copiar"); }
+        document.body.removeChild(ta);
+      }
+    })();
+  </script>
+</body>
+</html>
