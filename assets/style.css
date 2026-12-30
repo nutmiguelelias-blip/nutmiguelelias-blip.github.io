@@ -619,3 +619,20 @@ pre.code-box {
     width: 100%;
   }
 }
+
+/* Mostrar el texto científico desde el inicio de la ficha. */
+.article-header { padding: .7rem 0 .8rem }
+.article-header .breadcrumb { margin-bottom: .35rem }
+.article-header .eyebrow { margin: .3rem 0 }
+.article-header h1 { font-size: clamp(1.26rem,2.1vw,1.77rem); line-height: 1.2; margin-bottom:.4rem; overflow-wrap:anywhere }
+.article-byline, .abstract-body, .source-links, .kw { overflow-wrap:anywhere }
+.compact-pdf { margin: .55rem 0 0; gap: .65rem }
+.compact-pdf .btn { font-size: .88rem; padding: .36rem .75rem }
+main > .section-card:first-child { margin-top:.8rem; padding:1rem 1.2rem }
+.first-abstract { font-size: 1rem; line-height:1.46; color: var(--ink) }
+.article-header + main .abstract-body { overflow-x:auto }
+.source-links { margin-top:1rem; border-top: 1px solid var(--border); padding-top:.35rem }
+@media (max-width: 600px) {
+  main > .section-card:first-child { padding: .85rem }
+  .compact-pdf .btn { white-space:normal }
+}

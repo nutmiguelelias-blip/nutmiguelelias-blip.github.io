@@ -19,12 +19,13 @@
   <meta name="citation_language" content="es">
   <meta name="citation_publisher" content="Zenodo">
   <meta name="citation_keywords" content="VIDA-Open-Science-Series; lossless compression; compresión sin pérdida; Lean 4; formal verification; freestanding C11; built-in self-test; Gray code; Rice coding; 2-adic bijection; preregistration; open science">
-  <meta name="citation_abstract" content="Volume 20 · V.I.D.A. Open Science Series EN. VIDA-Wave stores sound and sensor signals without losing a single bit, and watches its own last step while undoing it. It guesses each sample, keeps only the small error of the guess, and passes the result through a mixing step that can always be undone. What is new. Volume 01 defined the family F(h) = ((a·h + c) mod 2^k) XOR (h &gt;&gt; 1) and proved that a = 2c + 1 is enough for it to be reversible. Here it is proved, in Lean 4 with zero sorry, that for natural a and c the condition is also necessary: F is a bijection for every width k if and only if a = 2c + 1. Volume 01 also proved that a number and its complement then always land at a fixed distance; here that relation becomes a per-frame self-test that needs no reference signal. Evidence. A freestanding C11 kernel (no libc, no dynamic memory, no floating point), six predictions sealed with SHA-256 and graded without moving any threshold (six of six held), 576 configurations rebuilt bit for bit, 256 of 256 canary faults located in each of three fault modes, raw CSV data, and an auditor that recomputes every figure in the text. Limits. A flipped payload bit goes unnoticed in 4 % to 63 % of cases, depending on the signal. The arithmetic syndrome does not see a permanent fault in the unit that computes a·h + c; the canary sees it when only the inverse is affected, but misses a flipped bit when the same unit also computes F. It is not encryption or error correction, and it has not been compared with FLAC. Signals are synthetic and faults are software models. Independent human peer...">
+  <meta name="citation_abstract" content="VIDA-Wave comprime sin pérdida audio PCM y telemetría de sensores (de 1 a 16 canales; 16, 24 y 32 bits) e incluye un autodiagnóstico: al decodificar vigila la inversión de su biyección final y verifica un canario de 64 palabras por trama. Usa un núcleo C11 freestanding, sin libc, sin memoria dinámica y sin coma flotante. La pieza central es la familia F_{a,c}(h) = ((ah + c) mod 2^k) ⊕(h≫1), presentada en el Volumen 01 de esta serie. Ese volumen probó que a = 2c+ 1 basta para que sea biyectiva y dejó abierta la condición necesaria. Aquí la probamos: con a y c naturales, F_{a,c} es biyectiva para todo ancho k≥1 si y solo si a = 2c+ 1. La prueba está en Lean 4, con cero sorry y solo axiomas estándar. En ese caso F cumple una simetría espejo que permite el diagnóstico sin señal de referencia. Sellamos seis predicciones y las evaluamos sin cambiar umbrales. Las seis resultaron CUMPLE. El códec reconstruyó sin error 576 configuraciones, y poner la biyección antes del codificador entrópico, en vez de después, elevó la tasa por encima de los 16 bits por muestra del PCM. También medimos lo que el diagnóstico no ve. El síndrome aritmético no detectó ninguna falla persistente en la unidad que calcula ax+ c. El canario sí las descubre si la falla está solo en la inversa; si la misma unidad calcula también F, un bit invertido se le escapa. Y, en una trama por señal, un bit alterado en la carga útil pasó inadvertido en entre 4 % y 63 % de los casos, según la señal. Todas las señales son sintéticas y todas las fallas, modelos por software. La revisión por pares humanos independientes está pendiente.">
   <meta name="DC.title" content="VIDA-Wave — Lossless Waveform Codec with a Mirror-Symmetry Self-Test: Freestanding C11 Kernel, Lean 4 Proof of the a = 2c + 1 Criterion &amp; Sealed Preregistration">
   <meta name="DC.creator" content="Flores, Miguel Elías">
   <meta name="DC.date" content="2026-12-25">
   <meta name="DC.identifier" content="doi:10.5281/zenodo.25641513">
   <meta name="DC.identifier" content="https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/">
+  <meta name="DC.identifier" content="https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/01-Manuscrito-Completo-Vol-20-VIDA-Wave.pdf">
   <meta name="DC.language" content="es">
   <meta name="DC.type" content="Text">
   <meta name="DC.publisher" content="Zenodo">
@@ -42,17 +43,16 @@
       "name": "Miguel Elías Flores",
       "alternateName": "Flores, Miguel Elías",
       "identifier": "https://orcid.org/0009-0006-6405-8422",
-      "sameAs": "https://orcid.org/0009-0006-6405-8422",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "Independent researcher, Mexico"
-      }
+      "sameAs": [
+        "https://orcid.org/0009-0006-6405-8422",
+        "https://scholar.google.com/citations?user=Mg1PDCUAAAAJ"
+      ]
     }
   ],
   "datePublished": "2026-12-25",
   "dateModified": "2026-12-25",
   "inLanguage": "es",
-  "description": "Volume 20 · V.I.D.A. Open Science Series EN. VIDA-Wave stores sound and sensor signals without losing a single bit, and watches its own last step while undoing it. It guesses each sample, keeps only the small error of the guess, and passes the result through a mixing step that can always be undone. What is new. Volume 01 defined the family F(h) = ((a·h + c) mod 2^k) XOR (h >> 1) and proved that a = 2c + 1 is enough for it to be reversible. Here it is proved, in Lean 4 with zero sorry, that for natural a and c the condition is also necessary: F is a bijection for every width k if and only if a = 2c + 1. Volume 01 also proved that a number and its complement then always land at a fixed distance; here that relation becomes a per-frame self-test that needs no reference signal. Evidence. A freestanding C11 kernel (no libc, no dynamic memory, no floating point), six predictions sealed with SHA-256 and graded without moving any threshold (six of six held), 576 configurations rebuilt bit for bit, 256 of 256 canary faults located in each of three fault modes, raw CSV data, and an auditor that recomputes every figure in the text. Limits. A flipped payload bit goes unnoticed in 4 % to 63 % of cases, depending on the signal. The arithmetic syndrome does not see a permanent fault in the unit that computes a·h + c; the canary sees it when only the inverse is affected, but misses a flipped bit when the same unit also computes F. It is not encryption or error correction, and it has not been compared with FLAC. Signals are synthetic and faults are software models. Independent human peer...",
+  "description": "VIDA-Wave comprime sin pérdida audio PCM y telemetría de sensores (de 1 a 16 canales; 16, 24 y 32 bits) e incluye un autodiagnóstico: al decodificar vigila la inversión de su biyección final y verifica un canario de 64 palabras por trama. Usa un núcleo C11 freestanding, sin libc, sin memoria dinámica y sin coma flotante. La pieza central es la familia F_{a,c}(h) = ((ah + c) mod 2^k) ⊕(h≫1), presentada en el Volumen 01 de esta serie. Ese volumen probó que a = 2c+ 1 basta para que sea biyectiva y dejó abierta la condición necesaria. Aquí la probamos: con a y c naturales, F_{a,c} es biyectiva para todo ancho k≥1 si y solo si a = 2c+ 1. La prueba está en Lean 4, con cero sorry y solo axiomas estándar. En ese caso F cumple una simetría espejo que permite el diagnóstico sin señal de referencia. Sellamos seis predicciones y las evaluamos sin cambiar umbrales. Las seis resultaron CUMPLE. El códec reconstruyó sin error 576 configuraciones, y poner la biyección antes del codificador entrópico, en vez de después, elevó la tasa por encima de los 16 bits por muestra del PCM. También medimos lo que el diagnóstico no ve. El síndrome aritmético no detectó ninguna falla persistente en la unidad que calcula ax+ c. El canario sí las descubre si la falla está solo en la inversa; si la misma unidad calcula también F, un bit invertido se le escapa. Y, en una trama por señal, un bit alterado en la carga útil pasó inadvertido en entre 4 % y 63 % de los casos, según la señal. Todas las señales son sintéticas y todas las fallas, modelos por software. La revisión por pares humanos independientes está pendiente.",
   "identifier": {
     "@type": "PropertyValue",
     "propertyID": "DOI",
@@ -66,13 +66,23 @@
   "isAccessibleForFree": true,
   "url": "https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/",
   "mainEntityOfPage": "https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/",
-  "encoding": {
-    "@type": "MediaObject",
-    "contentUrl": "https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/00-Paper-Vol-20-VIDA-Wave.pdf",
-    "encodingFormat": "application/pdf",
-    "name": "00-Paper-Vol-20-VIDA-Wave.pdf",
-    "contentSize": "264296"
-  },
+  "encoding": [
+    {
+      "@type": "MediaObject",
+      "contentUrl": "https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/00-Paper-Vol-20-VIDA-Wave.pdf",
+      "encodingFormat": "application/pdf",
+      "name": "00-Paper-Vol-20-VIDA-Wave.pdf",
+      "contentSize": "264296"
+    },
+    {
+      "@type": "MediaObject",
+      "contentUrl": "https://nutmiguelelias-blip.github.io/papers/vol-20-vida-wave/01-Manuscrito-Completo-Vol-20-VIDA-Wave.pdf",
+      "name": "01-Manuscrito-Completo-Vol-20-VIDA-Wave.pdf",
+      "encodingFormat": "application/pdf",
+      "contentSize": "618095",
+      "inLanguage": "es"
+    }
+  ],
   "sameAs": [
     "https://doi.org/10.5281/zenodo.25641513",
     "https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25641513",
@@ -93,7 +103,8 @@
     "preregistration",
     "open science"
   ],
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "abstract": "VIDA-Wave comprime sin pérdida audio PCM y telemetría de sensores (de 1 a 16 canales; 16, 24 y 32 bits) e incluye un autodiagnóstico: al decodificar vigila la inversión de su biyección final y verifica un canario de 64 palabras por trama. Usa un núcleo C11 freestanding, sin libc, sin memoria dinámica y sin coma flotante. La pieza central es la familia F_{a,c}(h) = ((ah + c) mod 2^k) ⊕(h≫1), presentada en el Volumen 01 de esta serie. Ese volumen probó que a = 2c+ 1 basta para que sea biyectiva y dejó abierta la condición necesaria. Aquí la probamos: con a y c naturales, F_{a,c} es biyectiva para todo ancho k≥1 si y solo si a = 2c+ 1. La prueba está en Lean 4, con cero sorry y solo axiomas estándar. En ese caso F cumple una simetría espejo que permite el diagnóstico sin señal de referencia. Sellamos seis predicciones y las evaluamos sin cambiar umbrales. Las seis resultaron CUMPLE. El códec reconstruyó sin error 576 configuraciones, y poner la biyección antes del codificador entrópico, en vez de después, elevó la tasa por encima de los 16 bits por muestra del PCM. También medimos lo que el diagnóstico no ve. El síndrome aritmético no detectó ninguna falla persistente en la unidad que calcula ax+ c. El canario sí las descubre si la falla está solo en la inversa; si la misma unidad calcula también F, un bit invertido se le escapa. Y, en una trama por señal, un bit alterado en la carga útil pasó inadvertido en entre 4 % y 63 % de los casos, según la señal. Todas las señales son sintéticas y todas las fallas, modelos por software. La revisión por pares humanos independientes está pendiente."
 }
 </script>
 </head>
@@ -113,20 +124,20 @@
         <strong>Miguel Elías Flores</strong> (Independent researcher, Mexico) ·
         ORCID: <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">0009-0006-6405-8422</a>
       </p>
-      <p class="article-identifiers">
-        DOI: <a href="https://doi.org/10.5281/zenodo.25641513" rel="noopener noreferrer">10.5281/zenodo.25641513</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25641512" rel="noopener noreferrer">10.5281/zenodo.25641512</a><br>OpenAIRE Graph ID: <code>od______2659::803fec2df2184ac8d970c8a355bacf44</code> (via <code>10.5281/zenodo.25641513</code>)
-      </p>
-      <div class="paper-actions">
-        <a class="btn btn-primary" href="00-Paper-Vol-20-VIDA-Wave.pdf">Descargar PDF principal (258.1 KB)</a>
-        <a class="btn" href="01-Manuscrito-Completo-Vol-20-VIDA-Wave.pdf">Manuscrito completo (PDF) · 603.6 KB</a>
-        <a class="btn" href="https://doi.org/10.5281/zenodo.25641513" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25641513" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254776454" rel="noopener noreferrer">OpenAlex</a> <a class="btn" href="https://github.com/nutmiguelelias-blip/hz-adaptive-audio" rel="noopener noreferrer">Código en GitHub</a>
-      </div>
+      <div class="paper-actions compact-pdf"><a class="btn btn-primary" href="00-Paper-Vol-20-VIDA-Wave.pdf">Descargar PDF principal (258.1 KB)</a> <a class="btn" href="01-Manuscrito-Completo-Vol-20-VIDA-Wave.pdf">Manuscrito completo (PDF) · 603.6 KB</a></div>
     </div>
   </header>
 
   <main class="container">
     <section class="section-card">
       <h2>Resumen</h2>
+      <div class="abstract-body first-abstract"><p lang="es">VIDA-Wave comprime sin pérdida audio PCM y telemetría de sensores (de 1 a 16 canales; 16, 24 y 32 bits) e incluye un autodiagnóstico: al decodificar vigila la inversión de su biyección final y verifica un canario de 64 palabras por trama. Usa un núcleo C11 freestanding, sin libc, sin memoria dinámica y sin coma flotante. La pieza central es la familia F_{a,c}(h) = ((ah + c) mod 2^k) ⊕(h≫1), presentada en el Volumen 01 de esta serie. Ese volumen probó que a = 2c+ 1 basta para que sea biyectiva y dejó abierta la condición necesaria. Aquí la probamos: con a y c naturales, F_{a,c} es biyectiva para todo ancho k≥1 si y solo si a = 2c+ 1. La prueba está en Lean 4, con cero sorry y solo axiomas estándar. En ese caso F cumple una simetría espejo que permite el diagnóstico sin señal de referencia. Sellamos seis predicciones y las evaluamos sin cambiar umbrales. Las seis resultaron CUMPLE. El códec reconstruyó sin error 576 configuraciones, y poner la biyección antes del codificador entrópico, en vez de después, elevó la tasa por encima de los 16 bits por muestra del PCM. También medimos lo que el diagnóstico no ve. El síndrome aritmético no detectó ninguna falla persistente en la unidad que calcula ax+ c. El canario sí las descubre si la falla está solo en la inversa; si la misma unidad calcula también F, un bit invertido se le escapa. Y, en una trama por señal, un bit alterado en la carga útil pasó inadvertido en entre 4 % y 63 % de los casos, según la señal. Todas las señales son sintéticas y todas las fallas, modelos por software. La revisión por pares humanos independientes está pendiente.</p></div>
+      <div class="source-links"><p class="article-identifiers">
+        DOI: <a href="https://doi.org/10.5281/zenodo.25641513" rel="noopener noreferrer">10.5281/zenodo.25641513</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25641512" rel="noopener noreferrer">10.5281/zenodo.25641512</a><br>OpenAIRE Graph ID: <code>od______2659::803fec2df2184ac8d970c8a355bacf44</code> (via <code>10.5281/zenodo.25641513</code>)
+      </p>
+      <div class="paper-actions"><a class="btn" href="https://doi.org/10.5281/zenodo.25641513" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25641513" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254776454" rel="noopener noreferrer">OpenAlex</a> <a class="btn" href="https://github.com/nutmiguelelias-blip/hz-adaptive-audio" rel="noopener noreferrer">Código en GitHub</a></div></div>
+    </section>
+    <section class="section-card"><h2>Descripción ampliada de Zenodo</h2>
       <div class="abstract-body">
         <p><strong>Volume 20 · V.I.D.A. Open Science Series</strong></p><p><strong>EN.</strong> VIDA-Wave stores sound and sensor signals without losing a single bit, and watches its own last step while undoing it. It guesses each sample, keeps only the small error of the guess, and passes the result through a mixing step that can always be undone.</p><p><strong>What is new.</strong> Volume 01 defined the family F(h) = ((a·h + c) mod 2^k) XOR (h &gt;&gt; 1) and proved that a = 2c + 1 is enough for it to be reversible. Here it is proved, in Lean 4 with zero sorry, that for natural a and c the condition is also necessary: F is a bijection for every width k if and only if a = 2c + 1. Volume 01 also proved that a number and its complement then always land at a fixed distance; here that relation becomes a per-frame self-test that needs no reference signal.</p><p><strong>Evidence.</strong> A freestanding C11 kernel (no libc, no dynamic memory, no floating point), six predictions sealed with SHA-256 and graded without moving any threshold (six of six held), 576 configurations rebuilt bit for bit, 256 of 256 canary faults located in each of three fault modes, raw CSV data, and an auditor that recomputes every figure in the text.</p><p><strong>Limits.</strong> A flipped payload bit goes unnoticed in 4 % to 63 % of cases, depending on the signal. The arithmetic syndrome does not see a permanent fault in the unit that computes a·h + c; the canary sees it when only the inverse is affected, but misses a flipped bit when the same unit also computes F. It is not encryption or error correction, and it has not been compared with FLAC. Signals are synthetic and faults are software models. Independent human peer review is pending.</p><p><strong>ES.</strong> VIDA-Wave comprime audio y señales de sensores sin perder un solo bit, y vigila su último paso al deshacerlo. El Volumen 01 probó que a = 2c + 1 basta para que la receta F se pueda deshacer; aquí se prueba, en Lean 4, que para a y c naturales también es necesario. Un número y su espejo caen siempre a la misma distancia, y esa relación sirve de alarma sin necesitar una señal conocida. Incluye núcleo C11 freestanding, prerregistro sellado, datos crudos y auditoría de cada cifra. No detecta datos corruptos en la carga útil, no es cifrado y no se ha comparado con FLAC. La revisión por pares humanos independientes está pendiente.</p><p><strong>Files / Archivos.</strong> 00: 4-page paper. 01: full manuscript in Spanish, with a hand-checkable example, tables, errors found and glossary. VOL-20: source code, Lean proofs, data, figures and tests.</p><p><strong>Licences / Licencias.</strong> Code: Apache-2.0. Text, data and figures: CC-BY-4.0. Prepared with the assistance of AI models under the author&#x27;s direction; see the transparency section.</p>
       </div>

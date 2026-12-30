@@ -19,7 +19,7 @@
   <meta name="citation_language" content="en">
   <meta name="citation_publisher" content="Zenodo">
   <meta name="citation_keywords" content="Gray code; permutation; 2-adic valuation; T-function; Lean 4; formal proof; bijection; modular arithmetic">
-  <meta name="citation_abstract" content="Mathematics · Preprint 0.1.0 · Not peer reviewed Which multipliers and offsets let us recover every input from its output? Consider all \(2^k\) binary words of length \(k\). Multiply a word by \(a\), add \(c\), keep the lowest \(k\) bits, and take the bitwise exclusive or with the same word shifted right by one bit. \[F_{a,c,k}(h)=\big((ah+c)\bmod 2^k\big)\oplus\lfloor h/2\rfloor\] One test for an odd multiplier For \(a\) odd and \(k\geq 1\), the map is a permutation exactly when \[\color{#075C93}{\boxed{a\equiv 2c+1\pmod{2^k}}}\] For instance, take \(a=3,\ c=1,\ k=3\). The input \(h=2\) gives \(A=(3\cdot 2+1)\bmod 8=7\). The shifted input is 1. In binary, \(111\oplus001=110\), so \(F(2)=6\). Eight inputs, two different outcomes Read the inputs \(h\) from 0 to 7 along the bottom. A filled dot in row \(y\) means \(F(h)=y\). In the first plot each row has one filled dot. In the second, four rows have two each. The output sequences appear below the plots. Permutation a = 3, c = 1Collision a = 5, c = 0 \[\small\color{#075C93}{\begin{array}{r|l}7 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\circ} \\ 6 &amp; {\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 5 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\bullet} \\ 4 &amp; {\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 3 &amp; {\circ}\;{\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ}\;{\circ}\;{\circ} \\ 2 &amp; {\circ}\;{\circ}\;{\circ}\;{\circ}\;{\circ}\;{\bullet}\;{\circ}\;{\circ} \\ 1 &amp;...">
+  <meta name="citation_abstract" content="The binary reflected Gray code h ↦ h ⊕⌊h/2⌋ permutes the k-bit words for every k. We replace its first operand by an affine function and ask when F_{a,c,k}(h) = ((ah + c) mod 2^k) ⊕⌊h/2⌋ is still a permutation of {0, . . . , 2^k −1}. For odd a the answer is a congruence: F_{a,c,k} is a bijection if and only if a ≡2c + 1 (mod 2^k). In that case the map keeps the reflection property of the Gray code, F(2^k −1 −h) = F(h) ⊕2^(k−1), and has a bit-serial inverse. For arbitrary a, the maps F_{a,c,1} and F_{a,c,k} are both bijections exactly under the same congruence, and F_{a,c,k} is a bijection for every k if and only if a = 2c + 1; when a ≠ 2c + 1, the first width at which bijectivity fails is ν₂(a −2c −1) + 1, and there every word collides with its complement. Even multipliers behave differently: for s ≥1, F_{2^s,0,k} is a bijection if and only if s + 1 divides k, and we leave the general even case open. The proofs are elementary. The main theorems are formalised in Lean 4 using the core library only (about 1,500 lines, no Mathlib); we say exactly which statements are machine-checked.">
   <meta name="DC.title" content="When is ((ah+c) mod 2^k) ⊕ ⌊h/2⌋ a permutation? An affine variant of the binary reflected Gray code, with a Lean 4 formalisation">
   <meta name="DC.creator" content="Flores, Miguel Elías">
   <meta name="DC.date" content="2026-12-26">
@@ -42,17 +42,16 @@
       "name": "Miguel Elías Flores",
       "alternateName": "Flores, Miguel Elías",
       "identifier": "https://orcid.org/0009-0006-6405-8422",
-      "sameAs": "https://orcid.org/0009-0006-6405-8422",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "Independent researcher, Mexico"
-      }
+      "sameAs": [
+        "https://orcid.org/0009-0006-6405-8422",
+        "https://scholar.google.com/citations?user=Mg1PDCUAAAAJ"
+      ]
     }
   ],
   "datePublished": "2026-12-26",
   "dateModified": "2026-12-26",
   "inLanguage": "en",
-  "description": "Mathematics · Preprint 0.1.0 · Not peer reviewed Which multipliers and offsets let us recover every input from its output? Consider all \\(2^k\\) binary words of length \\(k\\). Multiply a word by \\(a\\), add \\(c\\), keep the lowest \\(k\\) bits, and take the bitwise exclusive or with the same word shifted right by one bit. \\[F_{a,c,k}(h)=\\big((ah+c)\\bmod 2^k\\big)\\oplus\\lfloor h/2\\rfloor\\] One test for an odd multiplier For \\(a\\) odd and \\(k\\geq 1\\), the map is a permutation exactly when \\[\\color{#075C93}{\\boxed{a\\equiv 2c+1\\pmod{2^k}}}\\] For instance, take \\(a=3,\\ c=1,\\ k=3\\). The input \\(h=2\\) gives \\(A=(3\\cdot 2+1)\\bmod 8=7\\). The shifted input is 1. In binary, \\(111\\oplus001=110\\), so \\(F(2)=6\\). Eight inputs, two different outcomes Read the inputs \\(h\\) from 0 to 7 along the bottom. A filled dot in row \\(y\\) means \\(F(h)=y\\). In the first plot each row has one filled dot. In the second, four rows have two each. The output sequences appear below the plots. Permutation a = 3, c = 1Collision a = 5, c = 0 \\[\\small\\color{#075C93}{\\begin{array}{r|l}7 & {\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\bullet}\\;{\\circ}\\;{\\circ}\\;{\\circ} \\\\ 6 & {\\circ}\\;{\\circ}\\;{\\bullet}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ} \\\\ 5 & {\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\bullet} \\\\ 4 & {\\circ}\\;{\\bullet}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ} \\\\ 3 & {\\circ}\\;{\\circ}\\;{\\circ}\\;{\\bullet}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ} \\\\ 2 & {\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\circ}\\;{\\bullet}\\;{\\circ}\\;{\\circ} \\\\ 1 &...",
+  "description": "The binary reflected Gray code h ↦ h ⊕⌊h/2⌋ permutes the k-bit words for every k. We replace its first operand by an affine function and ask when F_{a,c,k}(h) = ((ah + c) mod 2^k) ⊕⌊h/2⌋ is still a permutation of {0, . . . , 2^k −1}. For odd a the answer is a congruence: F_{a,c,k} is a bijection if and only if a ≡2c + 1 (mod 2^k). In that case the map keeps the reflection property of the Gray code, F(2^k −1 −h) = F(h) ⊕2^(k−1), and has a bit-serial inverse. For arbitrary a, the maps F_{a,c,1} and F_{a,c,k} are both bijections exactly under the same congruence, and F_{a,c,k} is a bijection for every k if and only if a = 2c + 1; when a ≠ 2c + 1, the first width at which bijectivity fails is ν₂(a −2c −1) + 1, and there every word collides with its complement. Even multipliers behave differently: for s ≥1, F_{2^s,0,k} is a bijection if and only if s + 1 divides k, and we leave the general even case open. The proofs are elementary. The main theorems are formalised in Lean 4 using the core library only (about 1,500 lines, no Mathlib); we say exactly which statements are machine-checked.",
   "identifier": {
     "@type": "PropertyValue",
     "propertyID": "DOI",
@@ -89,7 +88,8 @@
     "bijection",
     "modular arithmetic"
   ],
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "abstract": "The binary reflected Gray code h ↦ h ⊕⌊h/2⌋ permutes the k-bit words for every k. We replace its first operand by an affine function and ask when F_{a,c,k}(h) = ((ah + c) mod 2^k) ⊕⌊h/2⌋ is still a permutation of {0, . . . , 2^k −1}. For odd a the answer is a congruence: F_{a,c,k} is a bijection if and only if a ≡2c + 1 (mod 2^k). In that case the map keeps the reflection property of the Gray code, F(2^k −1 −h) = F(h) ⊕2^(k−1), and has a bit-serial inverse. For arbitrary a, the maps F_{a,c,1} and F_{a,c,k} are both bijections exactly under the same congruence, and F_{a,c,k} is a bijection for every k if and only if a = 2c + 1; when a ≠ 2c + 1, the first width at which bijectivity fails is ν₂(a −2c −1) + 1, and there every word collides with its complement. Even multipliers behave differently: for s ≥1, F_{2^s,0,k} is a bijection if and only if s + 1 divides k, and we leave the general even case open. The proofs are elementary. The main theorems are formalised in Lean 4 using the core library only (about 1,500 lines, no Mathlib); we say exactly which statements are machine-checked."
 }
 </script>
 </head>
@@ -109,20 +109,20 @@
         <strong>Miguel Elías Flores</strong> (Independent researcher, Mexico) ·
         ORCID: <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">0009-0006-6405-8422</a>
       </p>
-      <p class="article-identifiers">
-        DOI: <a href="https://doi.org/10.5281/zenodo.25644905" rel="noopener noreferrer">10.5281/zenodo.25644905</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25644904" rel="noopener noreferrer">10.5281/zenodo.25644904</a><br>OpenAIRE Graph ID: <code>od______2659::7f2e3fbc505f95e5f397accb1ffa380c</code> (via <code>10.5281/zenodo.25644905</code>)
-      </p>
-      <div class="paper-actions">
-        <a class="btn btn-primary" href="affine-gray-permutation-paper.pdf">Descargar PDF principal (538.4 KB)</a>
-        
-        <a class="btn" href="https://doi.org/10.5281/zenodo.25644905" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25644905" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254782698" rel="noopener noreferrer">OpenAlex</a> <a class="btn" href="https://github.com/nutmiguelelias-blip/hz-adaptive-audio" rel="noopener noreferrer">Código en GitHub</a>
-      </div>
+      <div class="paper-actions compact-pdf"><a class="btn btn-primary" href="affine-gray-permutation-paper.pdf">Descargar PDF principal (538.4 KB)</a></div>
     </div>
   </header>
 
   <main class="container">
     <section class="section-card">
       <h2>Resumen</h2>
+      <div class="abstract-body first-abstract"><p lang="en">The binary reflected Gray code h ↦ h ⊕⌊h/2⌋ permutes the k-bit words for every k. We replace its first operand by an affine function and ask when F_{a,c,k}(h) = ((ah + c) mod 2^k) ⊕⌊h/2⌋ is still a permutation of {0, . . . , 2^k −1}. For odd a the answer is a congruence: F_{a,c,k} is a bijection if and only if a ≡2c + 1 (mod 2^k). In that case the map keeps the reflection property of the Gray code, F(2^k −1 −h) = F(h) ⊕2^(k−1), and has a bit-serial inverse. For arbitrary a, the maps F_{a,c,1} and F_{a,c,k} are both bijections exactly under the same congruence, and F_{a,c,k} is a bijection for every k if and only if a = 2c + 1; when a ≠ 2c + 1, the first width at which bijectivity fails is ν₂(a −2c −1) + 1, and there every word collides with its complement. Even multipliers behave differently: for s ≥1, F_{2^s,0,k} is a bijection if and only if s + 1 divides k, and we leave the general even case open. The proofs are elementary. The main theorems are formalised in Lean 4 using the core library only (about 1,500 lines, no Mathlib); we say exactly which statements are machine-checked.</p></div>
+      <div class="source-links"><p class="article-identifiers">
+        DOI: <a href="https://doi.org/10.5281/zenodo.25644905" rel="noopener noreferrer">10.5281/zenodo.25644905</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25644904" rel="noopener noreferrer">10.5281/zenodo.25644904</a><br>OpenAIRE Graph ID: <code>od______2659::7f2e3fbc505f95e5f397accb1ffa380c</code> (via <code>10.5281/zenodo.25644905</code>)
+      </p>
+      <div class="paper-actions"><a class="btn" href="https://doi.org/10.5281/zenodo.25644905" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25644905" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254782698" rel="noopener noreferrer">OpenAlex</a> <a class="btn" href="https://github.com/nutmiguelelias-blip/hz-adaptive-audio" rel="noopener noreferrer">Código en GitHub</a></div></div>
+    </section>
+    <section class="section-card"><h2>Descripción ampliada de Zenodo</h2>
       <div class="abstract-body">
         <p><strong>Mathematics · Preprint 0.1.0 · Not peer reviewed</strong></p>
 <p>Which multipliers and offsets let us recover every input from its output? Consider all \(2^k\) binary words of length \(k\). Multiply a word by \(a\), add \(c\), keep the lowest \(k\) bits, and take the bitwise exclusive or with the same word shifted right by one bit.</p>

@@ -19,7 +19,7 @@
   <meta name="citation_language" content="en">
   <meta name="citation_publisher" content="Zenodo">
   <meta name="citation_keywords" content="VIDA-Open-Science-Series; LLM-quantization; source-grounding; hallucination-abstention; Lean-4; reproducible-research">
-  <meta name="citation_abstract" content="Volume 15 of the V.I.D.A. Open Science Series (Track B standalone). Combines INV-25 (Cycles 1-2 blind 4-weight block-quantization CPU audits on 6 real BF16 matrices / 35.68M weights from Qwen4-35B-A3B &amp; Qwen3.5-4B) and INV-27 (VIDA-Turing 9B local C11/AVX2/CUDA pilot for Qwen3.5-9B on 4 GB GTX 1650 + blind evaluations A03, A05, A07, A08, A11, 12, A13, A14). Includes 5 standalone Lean 4.36.0 modules (0 Mathlib, 0 sorryAx, standard axioms only): ContextoVida.lean (20 thms) + TramosVida.lean (10 thms) = 30 pilot decls, Cita.lean (8 thms), pruebas_bloque.lean (19 thms, 5 main #print axioms), and pruebas_ciclo2.lean (8 thms, 5 main #print axioms) = 65 total theorem declarations. Honest limits preserved: Cycle 2 H2 FALLA (+6.974% &gt;= 5.0% under 1% bit-flip, still 68.83% better than VLC +88.887%); quantization is lossy (min NMSE_W = 0.018028 &lt;= 4.00 bpw); Direct beat Revision in both large blind exams (A08: 290/480 60.42% vs 235/480 48.96%; A14: 99/144 68.75% vs 44/144 30.56%); local quality targets missed; A13 astronomy cards achieved 36/36 present facts and 108/108 abstentions after quote filter; A11 SQuAD 2.0 cut hallucinations 57-&gt;5/120 at recall cost 86-&gt;55/120. Zero model weights (5.22 GB Qwen3.5-9B / 68+68 MB BF16 .npy), zero binaries (.dll/.exe/.cubin/.vidatok), zero private notes, and zero LIMITES.csv box stubs redistributed. Original work licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0, see LICENSE). Citation note · Volume 15. Please cite this version using DOI 10.5281/zenodo.25607676. The original release used Volume 19 as a link to the series. The revised metadata...">
+  <meta name="citation_abstract" content="Volume 15 of the V.I.D.A. Open Science Series (Track B standalone). Combines INV-25 (Cycles 1-2 blind 4-weight block-quantization CPU audits on 6 real BF16 matrices / 35.68M weights from Qwen4-35B-A3B &amp; Qwen3.5-4B) and INV-27 (VIDA-Turing 9B local C11/AVX2/CUDA pilot for Qwen3.5-9B on 4 GB GTX 1650 + blind evaluations A03, A05, A07, A08, A11, 12, A13, A14). Includes 5 standalone Lean 4.36.0 modules (0 Mathlib, 0 sorryAx, standard axioms only): ContextoVida.lean (20 thms) + TramosVida.lean (10 thms) = 30 pilot decls, Cita.lean (8 thms), pruebas_bloque.lean (19 thms, 5 main #print axioms), and pruebas_ciclo2.lean (8 thms, 5 main #print axioms) = 65 total theorem declarations. Honest limits preserved: Cycle 2 H2 FALLA (+6.974% &gt;= 5.0% under 1% bit-flip, still 68.83% better than VLC +88.887%); quantization is lossy (min NMSE_W = 0.018028 &lt;= 4.00 bpw); Direct beat Revision in both large blind exams (A08: 290/480 60.42% vs 235/480 48.96%; A14: 99/144 68.75% vs 44/144 30.56%); local quality targets missed; A13 astronomy cards achieved 36/36 present facts and 108/108 abstentions after quote filter; A11 SQuAD 2.0 cut hallucinations 57-&gt;5/120 at recall cost 86-&gt;55/120. Zero model weights (5.22 GB Qwen3.5-9B / 68+68 MB BF16 .npy), zero binaries (.dll/.exe/.cubin/.vidatok), zero private notes, and zero LIMITES.csv box stubs redistributed. Original work licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0, see LICENSE).">
   <meta name="DC.title" content="VIDA-Turing Quantization Foundations (Cycles 1–2) &amp; Local Qwen3.5-9B Reasoning/Source-Grounding Blind Evaluations (A03–A14) with 30 Lean 4 Proofs">
   <meta name="DC.creator" content="Flores, Miguel Elías">
   <meta name="DC.date" content="2026-12-24">
@@ -42,17 +42,16 @@
       "name": "Miguel Elías Flores",
       "alternateName": "Flores, Miguel Elías",
       "identifier": "https://orcid.org/0009-0006-6405-8422",
-      "sameAs": "https://orcid.org/0009-0006-6405-8422",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "Independent researcher, Mexico"
-      }
+      "sameAs": [
+        "https://orcid.org/0009-0006-6405-8422",
+        "https://scholar.google.com/citations?user=Mg1PDCUAAAAJ"
+      ]
     }
   ],
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "en",
-  "description": "Volume 15 of the V.I.D.A. Open Science Series (Track B standalone). Combines INV-25 (Cycles 1-2 blind 4-weight block-quantization CPU audits on 6 real BF16 matrices / 35.68M weights from Qwen4-35B-A3B & Qwen3.5-4B) and INV-27 (VIDA-Turing 9B local C11/AVX2/CUDA pilot for Qwen3.5-9B on 4 GB GTX 1650 + blind evaluations A03, A05, A07, A08, A11, 12, A13, A14). Includes 5 standalone Lean 4.36.0 modules (0 Mathlib, 0 sorryAx, standard axioms only): ContextoVida.lean (20 thms) + TramosVida.lean (10 thms) = 30 pilot decls, Cita.lean (8 thms), pruebas_bloque.lean (19 thms, 5 main #print axioms), and pruebas_ciclo2.lean (8 thms, 5 main #print axioms) = 65 total theorem declarations. Honest limits preserved: Cycle 2 H2 FALLA (+6.974% >= 5.0% under 1% bit-flip, still 68.83% better than VLC +88.887%); quantization is lossy (min NMSE_W = 0.018028 <= 4.00 bpw); Direct beat Revision in both large blind exams (A08: 290/480 60.42% vs 235/480 48.96%; A14: 99/144 68.75% vs 44/144 30.56%); local quality targets missed; A13 astronomy cards achieved 36/36 present facts and 108/108 abstentions after quote filter; A11 SQuAD 2.0 cut hallucinations 57->5/120 at recall cost 86->55/120. Zero model weights (5.22 GB Qwen3.5-9B / 68+68 MB BF16 .npy), zero binaries (.dll/.exe/.cubin/.vidatok), zero private notes, and zero LIMITES.csv box stubs redistributed. Original work licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0, see LICENSE). Citation note · Volume 15. Please cite this version using DOI 10.5281/zenodo.25607676. The original release used Volume 19 as a link to the series. The revised metadata...",
+  "description": "Volume 15 of the V.I.D.A. Open Science Series (Track B standalone). Combines INV-25 (Cycles 1-2 blind 4-weight block-quantization CPU audits on 6 real BF16 matrices / 35.68M weights from Qwen4-35B-A3B & Qwen3.5-4B) and INV-27 (VIDA-Turing 9B local C11/AVX2/CUDA pilot for Qwen3.5-9B on 4 GB GTX 1650 + blind evaluations A03, A05, A07, A08, A11, 12, A13, A14). Includes 5 standalone Lean 4.36.0 modules (0 Mathlib, 0 sorryAx, standard axioms only): ContextoVida.lean (20 thms) + TramosVida.lean (10 thms) = 30 pilot decls, Cita.lean (8 thms), pruebas_bloque.lean (19 thms, 5 main #print axioms), and pruebas_ciclo2.lean (8 thms, 5 main #print axioms) = 65 total theorem declarations. Honest limits preserved: Cycle 2 H2 FALLA (+6.974% >= 5.0% under 1% bit-flip, still 68.83% better than VLC +88.887%); quantization is lossy (min NMSE_W = 0.018028 \u003c= 4.00 bpw); Direct beat Revision in both large blind exams (A08: 290/480 60.42% vs 235/480 48.96%; A14: 99/144 68.75% vs 44/144 30.56%); local quality targets missed; A13 astronomy cards achieved 36/36 present facts and 108/108 abstentions after quote filter; A11 SQuAD 2.0 cut hallucinations 57->5/120 at recall cost 86->55/120. Zero model weights (5.22 GB Qwen3.5-9B / 68+68 MB BF16 .npy), zero binaries (.dll/.exe/.cubin/.vidatok), zero private notes, and zero LIMITES.csv box stubs redistributed. Original work licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0, see LICENSE).",
   "identifier": {
     "@type": "PropertyValue",
     "propertyID": "DOI",
@@ -87,7 +86,8 @@
     "Lean-4",
     "reproducible-research"
   ],
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "abstract": "Volume 15 of the V.I.D.A. Open Science Series (Track B standalone). Combines INV-25 (Cycles 1-2 blind 4-weight block-quantization CPU audits on 6 real BF16 matrices / 35.68M weights from Qwen4-35B-A3B & Qwen3.5-4B) and INV-27 (VIDA-Turing 9B local C11/AVX2/CUDA pilot for Qwen3.5-9B on 4 GB GTX 1650 + blind evaluations A03, A05, A07, A08, A11, 12, A13, A14). Includes 5 standalone Lean 4.36.0 modules (0 Mathlib, 0 sorryAx, standard axioms only): ContextoVida.lean (20 thms) + TramosVida.lean (10 thms) = 30 pilot decls, Cita.lean (8 thms), pruebas_bloque.lean (19 thms, 5 main #print axioms), and pruebas_ciclo2.lean (8 thms, 5 main #print axioms) = 65 total theorem declarations. Honest limits preserved: Cycle 2 H2 FALLA (+6.974% >= 5.0% under 1% bit-flip, still 68.83% better than VLC +88.887%); quantization is lossy (min NMSE_W = 0.018028 \u003c= 4.00 bpw); Direct beat Revision in both large blind exams (A08: 290/480 60.42% vs 235/480 48.96%; A14: 99/144 68.75% vs 44/144 30.56%); local quality targets missed; A13 astronomy cards achieved 36/36 present facts and 108/108 abstentions after quote filter; A11 SQuAD 2.0 cut hallucinations 57->5/120 at recall cost 86->55/120. Zero model weights (5.22 GB Qwen3.5-9B / 68+68 MB BF16 .npy), zero binaries (.dll/.exe/.cubin/.vidatok), zero private notes, and zero LIMITES.csv box stubs redistributed. Original work licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0, see LICENSE)."
 }
 </script>
 </head>
@@ -107,23 +107,20 @@
         <strong>Miguel Elías Flores</strong> (Independent researcher, Mexico) ·
         ORCID: <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">0009-0006-6405-8422</a>
       </p>
-      <p class="article-identifiers">
-        DOI: <a href="https://doi.org/10.5281/zenodo.25607676" rel="noopener noreferrer">10.5281/zenodo.25607676</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25607675" rel="noopener noreferrer">10.5281/zenodo.25607675</a><br>OpenAIRE Graph ID: <code>od______2659::d4d7284f9f64c367ab3acc03ef2635ba</code> (via <code>10.5281/zenodo.25607676</code>)
-      </p>
-      <div class="paper-actions">
-        <a class="btn btn-primary" href="00-Paper-Vol-15-vida-turing-9b-and-quant-audits.pdf">Descargar PDF principal (672.2 KB)</a>
-        
-        <a class="btn" href="https://doi.org/10.5281/zenodo.25607676" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25607676" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254305268" rel="noopener noreferrer">OpenAlex</a>
-      </div>
+      <div class="paper-actions compact-pdf"><a class="btn btn-primary" href="00-Paper-Vol-15-vida-turing-9b-and-quant-audits.pdf">Descargar PDF principal (672.2 KB)</a></div>
     </div>
   </header>
 
   <main class="container">
     <section class="section-card">
       <h2>Resumen</h2>
-      <div class="abstract-body">
+      <div class="abstract-body first-abstract" lang="en">
         <p>Volume 15 of the V.I.D.A. Open Science Series (Track B standalone). Combines INV-25 (Cycles 1-2 blind 4-weight block-quantization CPU audits on 6 real BF16 matrices / 35.68M weights from Qwen4-35B-A3B &amp; Qwen3.5-4B) and INV-27 (VIDA-Turing 9B local C11/AVX2/CUDA pilot for Qwen3.5-9B on 4 GB GTX 1650 + blind evaluations A03, A05, A07, A08, A11, 12, A13, A14). Includes 5 standalone Lean 4.36.0 modules (0 Mathlib, 0 sorryAx, standard axioms only): ContextoVida.lean (20 thms) + TramosVida.lean (10 thms) = 30 pilot decls, Cita.lean (8 thms), pruebas_bloque.lean (19 thms, 5 main #print axioms), and pruebas_ciclo2.lean (8 thms, 5 main #print axioms) = 65 total theorem declarations. Honest limits preserved: Cycle 2 H2 FALLA (+6.974% &gt;= 5.0% under 1% bit-flip, still 68.83% better than VLC +88.887%); quantization is lossy (min NMSE_W = 0.018028 &lt;= 4.00 bpw); Direct beat Revision in both large blind exams (A08: 290/480 60.42% vs 235/480 48.96%; A14: 99/144 68.75% vs 44/144 30.56%); local quality targets missed; A13 astronomy cards achieved 36/36 present facts and 108/108 abstentions after quote filter; A11 SQuAD 2.0 cut hallucinations 57-&gt;5/120 at recall cost 86-&gt;55/120. Zero model weights (5.22 GB Qwen3.5-9B / 68+68 MB BF16 .npy), zero binaries (.dll/.exe/.cubin/.vidatok), zero private notes, and zero LIMITES.csv box stubs redistributed. Original work licensed under MIT + NO CLAUDE (LicenseRef-MITNC-1.0, see LICENSE).</p><p><strong>Citation note · Volume 15.</strong> Please cite this version using DOI <a href="https://doi.org/10.5281/zenodo.25607676" rel="noopener noreferrer">10.5281/zenodo.25607676</a>. The original release used Volume 19 as a link to the series. The revised metadata identify the collection by its name and this volume by its own DOI. The files and scientific results are unchanged.</p>
       </div>
+      <div class="source-links"><p class="article-identifiers">
+        DOI: <a href="https://doi.org/10.5281/zenodo.25607676" rel="noopener noreferrer">10.5281/zenodo.25607676</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25607675" rel="noopener noreferrer">10.5281/zenodo.25607675</a><br>OpenAIRE Graph ID: <code>od______2659::d4d7284f9f64c367ab3acc03ef2635ba</code> (via <code>10.5281/zenodo.25607676</code>)
+      </p>
+      <div class="paper-actions"><a class="btn" href="https://doi.org/10.5281/zenodo.25607676" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25607676" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254305268" rel="noopener noreferrer">OpenAlex</a></div></div>
       <div class="keywords" aria-label="Palabras clave"><span class="kw">VIDA-Open-Science-Series</span><span class="kw">LLM-quantization</span><span class="kw">source-grounding</span><span class="kw">hallucination-abstention</span><span class="kw">Lean-4</span><span class="kw">reproducible-research</span></div>
     </section>
 

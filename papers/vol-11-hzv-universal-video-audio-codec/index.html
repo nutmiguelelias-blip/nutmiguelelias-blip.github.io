@@ -19,7 +19,7 @@
   <meta name="citation_language" content="en">
   <meta name="citation_publisher" content="Zenodo">
   <meta name="citation_keywords" content="VIDA-Open-Science-Series; lossless-audio-codec; lossless-video-codec; HZA2; HZL2; HZV; C99; CUDA">
-  <meta name="citation_abstract" content="VIDA Open Science Series — Volume 11. Lead 4-page Dual-Layer (Child + PhD) visual paper PDF (00-Paper-Vol-11-HZV-Universal-Video-Audio-Codec.pdf) accompanied by the sanitized, binary-free source code, synthetic golden test vectors, and benchmark JSON logs for HZV Universal Codec v2.1: (1) standalone pure-C99 zero-dependency libhz + hz CLI (exact SHA-256 decode on x86_64, i686 32-bit, and wasm32-wasi; clean -Werror cross-compiles for ARM/RISC-V/PowerPC64/s390x BE); (2) HZA2 lossless audio (PCM16/24/32/IEEE-754 Float32, 1..64 ch, &gt;4 GB streaming, HZAI seeking), beating FLAC (-5.85% PCM16, -3.31% PCM24) and WavPack (-17.99% to -5.12%) on real music while honestly noting FLAC/WavPack are faster in raw throughput; (3) HZL2 lossless video (2.73x, beating FFV1 v3 2.70x, 8/10-bit, odd 321x181); (4) explicitly lossy HZV3 2D-FWHT_256 streaming (8.77x shrink from v1.1 to v1.2, 292.26 -&gt; 33.33 MB, 14/14 CUDA sm_75-90 kernels with 0 spills, CUDA==CPU 0 drift, 72/72 CRC-32 tamper attacks rejected, honestly documenting the ~10-12 dB R-D gap below mature x264/x265/VP9/AV1 codecs); and (5) double-blind Avalancha verdict (P1 &amp; P4 PASS, P2 &amp; P3 HONEST FAIL revealing the 1.000 bpc Shannon sign wall). Zero compiled binaries and zero copyrighted media clips are distributed. License: MITNC-1.0 (Zenodo: other-open). Citation note · Volume 11. Please cite this version using DOI 10.5281/zenodo.25605712. The original release used Volume 19 as a link to the series. The revised metadata identify the collection by its name and this volume by its own DOI. The files and scientific results are unchanged.">
+  <meta name="citation_abstract" content="VIDA Open Science Series — Volume 11. Lead 4-page Dual-Layer (Child + PhD) visual paper PDF (00-Paper-Vol-11-HZV-Universal-Video-Audio-Codec.pdf) accompanied by the sanitized, binary-free source code, synthetic golden test vectors, and benchmark JSON logs for HZV Universal Codec v2.1: (1) standalone pure-C99 zero-dependency libhz + hz CLI (exact SHA-256 decode on x86_64, i686 32-bit, and wasm32-wasi; clean -Werror cross-compiles for ARM/RISC-V/PowerPC64/s390x BE); (2) HZA2 lossless audio (PCM16/24/32/IEEE-754 Float32, 1..64 ch, &gt;4 GB streaming, HZAI seeking), beating FLAC (-5.85% PCM16, -3.31% PCM24) and WavPack (-17.99% to -5.12%) on real music while honestly noting FLAC/WavPack are faster in raw throughput; (3) HZL2 lossless video (2.73x, beating FFV1 v3 2.70x, 8/10-bit, odd 321x181); (4) explicitly lossy HZV3 2D-FWHT_256 streaming (8.77x shrink from v1.1 to v1.2, 292.26 -&gt; 33.33 MB, 14/14 CUDA sm_75-90 kernels with 0 spills, CUDA==CPU 0 drift, 72/72 CRC-32 tamper attacks rejected, honestly documenting the ~10-12 dB R-D gap below mature x264/x265/VP9/AV1 codecs); and (5) double-blind Avalancha verdict (P1 &amp; P4 PASS, P2 &amp; P3 HONEST FAIL revealing the 1.000 bpc Shannon sign wall). Zero compiled binaries and zero copyrighted media clips are distributed. License: MITNC-1.0 (Zenodo: other-open).">
   <meta name="DC.title" content="HZV Universal Codec v2.1 — Pure C99 Zero-Dependency libhz, Lossless HZA2 Audio &amp; HZL2 Video, Lossy HZV3 Streaming &amp; Multi-Arch CUDA (sm_75–sm_90)">
   <meta name="DC.creator" content="Flores, Miguel Elías">
   <meta name="DC.date" content="2026-12-24">
@@ -42,17 +42,16 @@
       "name": "Miguel Elías Flores",
       "alternateName": "Flores, Miguel Elías",
       "identifier": "https://orcid.org/0009-0006-6405-8422",
-      "sameAs": "https://orcid.org/0009-0006-6405-8422",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "Independent researcher, Mexico"
-      }
+      "sameAs": [
+        "https://orcid.org/0009-0006-6405-8422",
+        "https://scholar.google.com/citations?user=Mg1PDCUAAAAJ"
+      ]
     }
   ],
   "datePublished": "2026-12-24",
   "dateModified": "2026-12-24",
   "inLanguage": "en",
-  "description": "VIDA Open Science Series — Volume 11. Lead 4-page Dual-Layer (Child + PhD) visual paper PDF (00-Paper-Vol-11-HZV-Universal-Video-Audio-Codec.pdf) accompanied by the sanitized, binary-free source code, synthetic golden test vectors, and benchmark JSON logs for HZV Universal Codec v2.1: (1) standalone pure-C99 zero-dependency libhz + hz CLI (exact SHA-256 decode on x86_64, i686 32-bit, and wasm32-wasi; clean -Werror cross-compiles for ARM/RISC-V/PowerPC64/s390x BE); (2) HZA2 lossless audio (PCM16/24/32/IEEE-754 Float32, 1..64 ch, >4 GB streaming, HZAI seeking), beating FLAC (-5.85% PCM16, -3.31% PCM24) and WavPack (-17.99% to -5.12%) on real music while honestly noting FLAC/WavPack are faster in raw throughput; (3) HZL2 lossless video (2.73x, beating FFV1 v3 2.70x, 8/10-bit, odd 321x181); (4) explicitly lossy HZV3 2D-FWHT_256 streaming (8.77x shrink from v1.1 to v1.2, 292.26 -> 33.33 MB, 14/14 CUDA sm_75-90 kernels with 0 spills, CUDA==CPU 0 drift, 72/72 CRC-32 tamper attacks rejected, honestly documenting the ~10-12 dB R-D gap below mature x264/x265/VP9/AV1 codecs); and (5) double-blind Avalancha verdict (P1 & P4 PASS, P2 & P3 HONEST FAIL revealing the 1.000 bpc Shannon sign wall). Zero compiled binaries and zero copyrighted media clips are distributed. License: MITNC-1.0 (Zenodo: other-open). Citation note · Volume 11. Please cite this version using DOI 10.5281/zenodo.25605712. The original release used Volume 19 as a link to the series. The revised metadata identify the collection by its name and this volume by its own DOI. The files and scientific results are unchanged.",
+  "description": "VIDA Open Science Series — Volume 11. Lead 4-page Dual-Layer (Child + PhD) visual paper PDF (00-Paper-Vol-11-HZV-Universal-Video-Audio-Codec.pdf) accompanied by the sanitized, binary-free source code, synthetic golden test vectors, and benchmark JSON logs for HZV Universal Codec v2.1: (1) standalone pure-C99 zero-dependency libhz + hz CLI (exact SHA-256 decode on x86_64, i686 32-bit, and wasm32-wasi; clean -Werror cross-compiles for ARM/RISC-V/PowerPC64/s390x BE); (2) HZA2 lossless audio (PCM16/24/32/IEEE-754 Float32, 1..64 ch, >4 GB streaming, HZAI seeking), beating FLAC (-5.85% PCM16, -3.31% PCM24) and WavPack (-17.99% to -5.12%) on real music while honestly noting FLAC/WavPack are faster in raw throughput; (3) HZL2 lossless video (2.73x, beating FFV1 v3 2.70x, 8/10-bit, odd 321x181); (4) explicitly lossy HZV3 2D-FWHT_256 streaming (8.77x shrink from v1.1 to v1.2, 292.26 -> 33.33 MB, 14/14 CUDA sm_75-90 kernels with 0 spills, CUDA==CPU 0 drift, 72/72 CRC-32 tamper attacks rejected, honestly documenting the ~10-12 dB R-D gap below mature x264/x265/VP9/AV1 codecs); and (5) double-blind Avalancha verdict (P1 & P4 PASS, P2 & P3 HONEST FAIL revealing the 1.000 bpc Shannon sign wall). Zero compiled binaries and zero copyrighted media clips are distributed. License: MITNC-1.0 (Zenodo: other-open).",
   "identifier": {
     "@type": "PropertyValue",
     "propertyID": "DOI",
@@ -89,7 +88,8 @@
     "C99",
     "CUDA"
   ],
-  "version": "2.1.1"
+  "version": "2.1.1",
+  "abstract": "VIDA Open Science Series — Volume 11. Lead 4-page Dual-Layer (Child + PhD) visual paper PDF (00-Paper-Vol-11-HZV-Universal-Video-Audio-Codec.pdf) accompanied by the sanitized, binary-free source code, synthetic golden test vectors, and benchmark JSON logs for HZV Universal Codec v2.1: (1) standalone pure-C99 zero-dependency libhz + hz CLI (exact SHA-256 decode on x86_64, i686 32-bit, and wasm32-wasi; clean -Werror cross-compiles for ARM/RISC-V/PowerPC64/s390x BE); (2) HZA2 lossless audio (PCM16/24/32/IEEE-754 Float32, 1..64 ch, >4 GB streaming, HZAI seeking), beating FLAC (-5.85% PCM16, -3.31% PCM24) and WavPack (-17.99% to -5.12%) on real music while honestly noting FLAC/WavPack are faster in raw throughput; (3) HZL2 lossless video (2.73x, beating FFV1 v3 2.70x, 8/10-bit, odd 321x181); (4) explicitly lossy HZV3 2D-FWHT_256 streaming (8.77x shrink from v1.1 to v1.2, 292.26 -> 33.33 MB, 14/14 CUDA sm_75-90 kernels with 0 spills, CUDA==CPU 0 drift, 72/72 CRC-32 tamper attacks rejected, honestly documenting the ~10-12 dB R-D gap below mature x264/x265/VP9/AV1 codecs); and (5) double-blind Avalancha verdict (P1 & P4 PASS, P2 & P3 HONEST FAIL revealing the 1.000 bpc Shannon sign wall). Zero compiled binaries and zero copyrighted media clips are distributed. License: MITNC-1.0 (Zenodo: other-open)."
 }
 </script>
 </head>
@@ -109,23 +109,20 @@
         <strong>Miguel Elías Flores</strong> (Independent researcher, Mexico) ·
         ORCID: <a href="https://orcid.org/0009-0006-6405-8422" rel="noopener noreferrer">0009-0006-6405-8422</a>
       </p>
-      <p class="article-identifiers">
-        DOI: <a href="https://doi.org/10.5281/zenodo.25605712" rel="noopener noreferrer">10.5281/zenodo.25605712</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25605711" rel="noopener noreferrer">10.5281/zenodo.25605711</a><br>OpenAIRE Graph ID: <code>od______2659::d8a0c92696771e22fdc276122d89f981</code> (via <code>10.5281/zenodo.25605712</code>)
-      </p>
-      <div class="paper-actions">
-        <a class="btn btn-primary" href="00-Paper-Vol-11-HZV-Universal-Video-Audio-Codec.pdf">Descargar PDF principal (2.66 MB)</a>
-        
-        <a class="btn" href="https://doi.org/10.5281/zenodo.25605712" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25605712" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254339875" rel="noopener noreferrer">OpenAlex</a> <a class="btn" href="https://github.com/nutmiguelelias-blip/hzv-video-codec" rel="noopener noreferrer">Código en GitHub</a>
-      </div>
+      <div class="paper-actions compact-pdf"><a class="btn btn-primary" href="00-Paper-Vol-11-HZV-Universal-Video-Audio-Codec.pdf">Descargar PDF principal (2.66 MB)</a></div>
     </div>
   </header>
 
   <main class="container">
     <section class="section-card">
       <h2>Resumen</h2>
-      <div class="abstract-body">
+      <div class="abstract-body first-abstract" lang="en">
         <p>VIDA Open Science Series — Volume 11. Lead 4-page Dual-Layer (Child + PhD) visual paper PDF (00-Paper-Vol-11-HZV-Universal-Video-Audio-Codec.pdf) accompanied by the sanitized, binary-free source code, synthetic golden test vectors, and benchmark JSON logs for HZV Universal Codec v2.1: (1) standalone pure-C99 zero-dependency libhz + hz CLI (exact SHA-256 decode on x86_64, i686 32-bit, and wasm32-wasi; clean -Werror cross-compiles for ARM/RISC-V/PowerPC64/s390x BE); (2) HZA2 lossless audio (PCM16/24/32/IEEE-754 Float32, 1..64 ch, &gt;4 GB streaming, HZAI seeking), beating FLAC (-5.85% PCM16, -3.31% PCM24) and WavPack (-17.99% to -5.12%) on real music while honestly noting FLAC/WavPack are faster in raw throughput; (3) HZL2 lossless video (2.73x, beating FFV1 v3 2.70x, 8/10-bit, odd 321x181); (4) explicitly lossy HZV3 2D-FWHT_256 streaming (8.77x shrink from v1.1 to v1.2, 292.26 -&gt; 33.33 MB, 14/14 CUDA sm_75-90 kernels with 0 spills, CUDA==CPU 0 drift, 72/72 CRC-32 tamper attacks rejected, honestly documenting the ~10-12 dB R-D gap below mature x264/x265/VP9/AV1 codecs); and (5) double-blind Avalancha verdict (P1 &amp; P4 PASS, P2 &amp; P3 HONEST FAIL revealing the 1.000 bpc Shannon sign wall). Zero compiled binaries and zero copyrighted media clips are distributed. License: MITNC-1.0 (Zenodo: other-open).</p><p><strong>Citation note · Volume 11.</strong> Please cite this version using DOI <a href="https://doi.org/10.5281/zenodo.25605712" rel="noopener noreferrer">10.5281/zenodo.25605712</a>. The original release used Volume 19 as a link to the series. The revised metadata identify the collection by its name and this volume by its own DOI. The files and scientific results are unchanged.</p>
       </div>
+      <div class="source-links"><p class="article-identifiers">
+        DOI: <a href="https://doi.org/10.5281/zenodo.25605712" rel="noopener noreferrer">10.5281/zenodo.25605712</a> · Concept DOI: <a href="https://doi.org/10.5281/zenodo.25605711" rel="noopener noreferrer">10.5281/zenodo.25605711</a><br>OpenAIRE Graph ID: <code>od______2659::d8a0c92696771e22fdc276122d89f981</code> (via <code>10.5281/zenodo.25605712</code>)
+      </p>
+      <div class="paper-actions"><a class="btn" href="https://doi.org/10.5281/zenodo.25605712" rel="noopener noreferrer">Zenodo DOI (archivo maestro)</a> <a class="btn" href="https://explore.openaire.eu/search/result?pid=10.5281/zenodo.25605712" rel="noopener noreferrer">OpenAIRE Explore</a> <a class="btn" href="https://openalex.org/W7254339875" rel="noopener noreferrer">OpenAlex</a> <a class="btn" href="https://github.com/nutmiguelelias-blip/hzv-video-codec" rel="noopener noreferrer">Código en GitHub</a></div></div>
       <div class="keywords" aria-label="Palabras clave"><span class="kw">VIDA-Open-Science-Series</span><span class="kw">lossless-audio-codec</span><span class="kw">lossless-video-codec</span><span class="kw">HZA2</span><span class="kw">HZL2</span><span class="kw">HZV</span><span class="kw">C99</span><span class="kw">CUDA</span></div>
     </section>
 
